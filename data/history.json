@@ -3914,5 +3914,38 @@
     "odds": 1.53,
     "prob": 64.3,
     "result": "W"
+  },
+  {
+    "id": "af3432ca724da03d38f0ff4e62045e4c|h2h|home|",
+    "date": "2026-11-28",
+    "league": "SERIE A",
+    "home": "Frosinone",
+    "away": "Parma",
+    "selection": "Frosinone to win",
+    "odds": 1.53,
+    "prob": 64.2,
+    "result": "W"
+  },
+  {
+    "id": "c81520b9a9794749cfdab57f89bdeb16|h2h|home|",
+    "date": "2026-11-28",
+    "league": "LA LIGA",
+    "home": "Real Betis",
+    "away": "Rayo Vallecano",
+    "selection": "Real Betis to win",
+    "odds": 1.65,
+    "prob": 60.1,
+    "result": "L"
+  },
+  {
+    "id": "40236ab976955345ebd1edb72abf6b22|h2h|away|",
+    "date": "2026-11-28",
+    "league": "LA LIGA",
+    "home": "Elche CF",
+    "away": "Atlético Madrid",
+    "selection": "Atlético Madrid to win",
+    "odds": 1.52,
+    "prob": 65.1,
+    "result": "W"
   }
 ]

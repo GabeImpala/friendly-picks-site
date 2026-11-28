@@ -363,5 +363,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "40236ab976955345ebd1edb72abf6b22|golden|h2h|away|",
+    "date": "2026-11-28",
+    "league": "LA LIGA",
+    "home": "Elche CF",
+    "away": "Atlético Madrid",
+    "selection": "Atlético Madrid to win",
+    "odds": 1.54,
+    "prob": 64.1,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]
