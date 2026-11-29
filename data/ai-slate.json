@@ -14,5 +14,21 @@
     "odds": 1.68,
     "prob": 62.6,
     "live": false
+  },
+  {
+    "id": "eaa993c3d62d6b5aeb6142cdd7862fd5|ai",
+    "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+    "league": "NFL",
+    "kickoff": "2026-11-30T01:20:00Z",
+    "home": "Cleveland Browns",
+    "away": "Las Vegas Raiders",
+    "selection": "Cleveland Browns ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.43,
+    "prob": 59,
+    "live": false
   }
 ]

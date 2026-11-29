@@ -3969,5 +3969,16 @@
     "odds": 1.74,
     "prob": 56.4,
     "result": "W"
+  },
+  {
+    "id": "d3d47b94324eb7cde85bd93993437d1c|total|over|2.5",
+    "date": "2026-11-29",
+    "league": "SERIE A",
+    "home": "Udinese",
+    "away": "Fiorentina",
+    "selection": "Over 2.5 goals",
+    "odds": 1.79,
+    "prob": 55.3,
+    "result": "L"
   }
 ]
