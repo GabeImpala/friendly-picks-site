@@ -3980,5 +3980,27 @@
     "odds": 1.79,
     "prob": 55.3,
     "result": "L"
+  },
+  {
+    "id": "69fc06d019491be2aa1bf69b8f8041e3|total|over|3.5",
+    "date": "2026-11-29",
+    "league": "LA LIGA",
+    "home": "Deportivo La Coruña",
+    "away": "Barcelona",
+    "selection": "Over 3.5 goals",
+    "odds": 1.74,
+    "prob": 58,
+    "result": "W"
+  },
+  {
+    "id": "dc63586a1b1d938a461d71bf5b36d982|total|under|3.5",
+    "date": "2026-11-29",
+    "league": "SERIE A",
+    "home": "Sassuolo",
+    "away": "Napoli",
+    "selection": "Under 3.5 goals",
+    "odds": 1.66,
+    "prob": 59.5,
+    "result": "W"
   }
 ]
