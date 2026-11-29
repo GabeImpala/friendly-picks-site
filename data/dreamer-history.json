@@ -5197,5 +5197,143 @@
     "publishedAt": "2026-11-27T15:15:21.633Z",
     "result": "L",
     "settledAt": "2026-11-28T06:00:26.382Z"
+  },
+  {
+    "day": "2026-11-28",
+    "legs": [
+      {
+        "eventId": "5b55930ad4bc2fc98ab0d37fa53d7a59",
+        "league": "NHL",
+        "kickoff": "2026-11-29T00:10:00Z",
+        "home": "Detroit Red Wings",
+        "away": "Nashville Predators",
+        "market": "Spread",
+        "selection": "Nashville Predators +1.5",
+        "odds": 1.4,
+        "prob": 70.3,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "c7d8345f0df3b99a79c00eefada5673a",
+        "league": "NHL",
+        "kickoff": "2026-11-29T01:10:00Z",
+        "home": "Dallas Stars",
+        "away": "Utah Mammoth",
+        "market": "Spread",
+        "selection": "Utah Mammoth +1.5",
+        "odds": 1.53,
+        "prob": 64.2,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 7,
+        "awayScore": 4,
+        "result": "L"
+      },
+      {
+        "eventId": "af3432ca724da03d38f0ff4e62045e4c",
+        "league": "SERIE A",
+        "kickoff": "2026-11-28T14:00:00Z",
+        "home": "Frosinone",
+        "away": "Parma",
+        "market": "Match result",
+        "selection": "Frosinone to win",
+        "odds": 1.53,
+        "prob": 64.2,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 3,
+        "awayScore": 0,
+        "result": "W"
+      },
+      {
+        "eventId": "40236ab976955345ebd1edb72abf6b22",
+        "league": "LA LIGA",
+        "kickoff": "2026-11-28T17:30:00Z",
+        "home": "Elche CF",
+        "away": "Atlético Madrid",
+        "market": "Match result",
+        "selection": "Atlético Madrid to win",
+        "odds": 1.54,
+        "prob": 64.1,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "79a04197d6f55ccaf3fbccea1207874b",
+        "league": "NHL",
+        "kickoff": "2026-11-29T00:10:00Z",
+        "home": "New York Rangers",
+        "away": "Calgary Flames",
+        "market": "Moneyline",
+        "selection": "New York Rangers ML",
+        "odds": 1.57,
+        "prob": 61.6,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 1,
+        "awayScore": 0,
+        "result": "W"
+      },
+      {
+        "eventId": "c81520b9a9794749cfdab57f89bdeb16",
+        "league": "LA LIGA",
+        "kickoff": "2026-11-28T13:00:00Z",
+        "home": "Real Betis",
+        "away": "Rayo Vallecano",
+        "market": "Match result",
+        "selection": "Real Betis to win",
+        "odds": 1.65,
+        "prob": 60.1,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 0,
+        "awayScore": 1,
+        "result": "L"
+      },
+      {
+        "eventId": "b593db6702ca42144f478008ba894214",
+        "league": "NHL",
+        "kickoff": "2026-11-29T02:10:00Z",
+        "home": "Los Angeles Kings",
+        "away": "Anaheim Ducks",
+        "market": "Moneyline",
+        "selection": "Los Angeles Kings ML",
+        "odds": 1.71,
+        "prob": 56.9,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 5,
+        "awayScore": 4,
+        "result": "W"
+      }
+    ],
+    "odds": 22.356886661801997,
+    "hitChance": 3.91,
+    "publishedAt": "2026-11-28T15:15:21.113Z",
+    "result": "L",
+    "settledAt": "2026-11-29T06:00:27.041Z"
   }
 ]

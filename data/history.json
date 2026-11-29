@@ -3958,5 +3958,16 @@
     "odds": 1.56,
     "prob": 63,
     "result": "W"
+  },
+  {
+    "id": "b593db6702ca42144f478008ba894214|h2h|home|",
+    "date": "2026-11-28",
+    "league": "NHL",
+    "home": "Los Angeles Kings",
+    "away": "Anaheim Ducks",
+    "selection": "Los Angeles Kings ML",
+    "odds": 1.74,
+    "prob": 56.4,
+    "result": "W"
   }
 ]

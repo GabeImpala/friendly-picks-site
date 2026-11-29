@@ -548,26 +548,6 @@
     "publishedOdds": 1.77
   },
   {
-    "id": "94344b740781b59e4e387c487269635a",
-    "league": "NHL",
-    "kickoff": "2026-11-29T03:10:00Z",
-    "venue": "",
-    "home": "Seattle Kraken",
-    "away": "Edmonton Oilers",
-    "market": "Moneyline",
-    "selection": "Seattle Kraken ML",
-    "odds": 2.47,
-    "openOdds": 2.45,
-    "baseProb": 39.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "2e9a7d84e410bdc748e3ae873274abe8",
     "league": "NHL",
     "kickoff": "2026-11-29T19:10:00Z",
@@ -606,27 +586,5 @@
       "type": "h2h",
       "side": "away"
     }
-  },
-  {
-    "id": "b593db6702ca42144f478008ba894214",
-    "league": "NHL",
-    "kickoff": "2026-11-29T02:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "Anaheim Ducks",
-    "market": "Moneyline",
-    "selection": "Los Angeles Kings ML",
-    "odds": 1.74,
-    "openOdds": 1.74,
-    "baseProb": 56.4,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.74,
-    "live": true
   }
 ]
