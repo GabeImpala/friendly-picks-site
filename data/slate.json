@@ -312,26 +312,6 @@
     "aiHomeProb": 51.2
   },
   {
-    "id": "1ab9541320cecbe9f043565fd4a141e0",
-    "league": "LA LIGA",
-    "kickoff": "2026-11-29T13:00:00Z",
-    "venue": "",
-    "home": "Valencia",
-    "away": "CA Osasuna",
-    "market": "Match result",
-    "selection": "CA Osasuna to win",
-    "odds": 3.95,
-    "openOdds": 3.8,
-    "baseProb": 26.4,
-    "baselineNote": "Consensus of 21 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "69fc06d019491be2aa1bf69b8f8041e3",
     "league": "LA LIGA",
     "kickoff": "2026-11-29T15:15:00Z",
@@ -414,29 +394,6 @@
       "type": "h2h",
       "side": "away"
     }
-  },
-  {
-    "id": "d3d47b94324eb7cde85bd93993437d1c",
-    "league": "SERIE A",
-    "kickoff": "2026-11-29T11:30:00Z",
-    "venue": "",
-    "home": "Udinese",
-    "away": "Fiorentina",
-    "market": "Total",
-    "selection": "Over 2.5 goals",
-    "odds": 1.79,
-    "openOdds": 1.79,
-    "baseProb": 55.5,
-    "baselineNote": "Consensus of 15 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 2.5
-    },
-    "locked": true,
-    "publishedOdds": 1.79
   },
   {
     "id": "dc63586a1b1d938a461d71bf5b36d982",
@@ -586,5 +543,28 @@
       "type": "h2h",
       "side": "away"
     }
+  },
+  {
+    "id": "d3d47b94324eb7cde85bd93993437d1c",
+    "league": "SERIE A",
+    "kickoff": "2026-11-29T11:30:00Z",
+    "venue": "",
+    "home": "Udinese",
+    "away": "Fiorentina",
+    "market": "Total",
+    "selection": "Over 2.5 goals",
+    "odds": 1.79,
+    "openOdds": 1.79,
+    "baseProb": 55.3,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 2.5
+    },
+    "locked": true,
+    "publishedOdds": 1.79,
+    "live": true
   }
 ]
