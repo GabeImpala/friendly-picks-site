@@ -3947,5 +3947,16 @@
     "odds": 1.52,
     "prob": 65.1,
     "result": "W"
+  },
+  {
+    "id": "79a04197d6f55ccaf3fbccea1207874b|h2h|home|",
+    "date": "2026-11-28",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "Calgary Flames",
+    "selection": "New York Rangers ML",
+    "odds": 1.56,
+    "prob": 63,
+    "result": "W"
   }
 ]

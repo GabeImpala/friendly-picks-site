@@ -312,68 +312,6 @@
     "aiHomeProb": 51.2
   },
   {
-    "id": "1ef1f5b9c8c88c584772f64a0d9a9435",
-    "league": "NBA",
-    "kickoff": "2026-11-29T01:10:00Z",
-    "venue": "",
-    "home": "Chicago Bulls",
-    "away": "Indiana Pacers",
-    "market": "Moneyline",
-    "selection": "Indiana Pacers ML",
-    "odds": 1.88,
-    "openOdds": 2.27,
-    "baseProb": 52.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "638cefeed67cdd691e1686e024981563",
-    "league": "NBA",
-    "kickoff": "2026-11-29T01:10:00Z",
-    "venue": "",
-    "home": "Milwaukee Bucks",
-    "away": "Oklahoma City Thunder",
-    "market": "Spread",
-    "selection": "Milwaukee Bucks +13",
-    "odds": 1.94,
-    "openOdds": 1.94,
-    "baseProb": 50.2,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 13
-    }
-  },
-  {
-    "id": "c4b53c6aebbd7b81fd821526ad9503e8",
-    "league": "NBA",
-    "kickoff": "2026-11-29T01:40:00Z",
-    "venue": "",
-    "home": "Houston Rockets",
-    "away": "Philadelphia 76ers",
-    "market": "Total",
-    "selection": "Over 220",
-    "odds": 1.98,
-    "openOdds": 1.98,
-    "baseProb": 49.5,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 220
-    }
-  },
-  {
     "id": "1ab9541320cecbe9f043565fd4a141e0",
     "league": "LA LIGA",
     "kickoff": "2026-11-29T13:00:00Z",
@@ -610,212 +548,6 @@
     "publishedOdds": 1.77
   },
   {
-    "id": "79a04197d6f55ccaf3fbccea1207874b",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "New York Rangers",
-    "away": "Calgary Flames",
-    "market": "Moneyline",
-    "selection": "New York Rangers ML",
-    "odds": 1.65,
-    "openOdds": 1.56,
-    "baseProb": 59.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.56
-  },
-  {
-    "id": "e52a03fb10019b305f480dbb4b76f824",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "Carolina Hurricanes",
-    "away": "Ottawa Senators",
-    "market": "Spread",
-    "selection": "Ottawa Senators +1.5",
-    "odds": 1.91,
-    "openOdds": 1.91,
-    "baseProb": 51.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    }
-  },
-  {
-    "id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "Detroit Red Wings",
-    "away": "Nashville Predators",
-    "market": "Spread",
-    "selection": "Nashville Predators +1.5",
-    "odds": 1.4,
-    "openOdds": 1.39,
-    "baseProb": 70.3,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    }
-  },
-  {
-    "id": "274d3542bf8eff313ed96f04ff26e743",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "New Jersey Devils",
-    "away": "Winnipeg Jets",
-    "market": "Moneyline",
-    "selection": "Winnipeg Jets ML",
-    "odds": 2.65,
-    "openOdds": 2.8,
-    "baseProb": 37.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "2eb8dba3fd1115cc292ba861af377253",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "Pittsburgh Penguins",
-    "away": "Toronto Maple Leafs",
-    "market": "Moneyline",
-    "selection": "Toronto Maple Leafs ML",
-    "odds": 2.14,
-    "openOdds": 2.08,
-    "baseProb": 46.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "13c3edd2c9dc19cce0a916e9db43cc44",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:10:00Z",
-    "venue": "",
-    "home": "St Louis Blues",
-    "away": "Washington Capitals",
-    "market": "Moneyline",
-    "selection": "St Louis Blues ML",
-    "odds": 2.07,
-    "openOdds": 1.93,
-    "baseProb": 47.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "2b6e5d5ff42cf859e0a34051ee14caf2",
-    "league": "NHL",
-    "kickoff": "2026-11-29T00:40:00Z",
-    "venue": "",
-    "home": "Philadelphia Flyers",
-    "away": "New York Islanders",
-    "market": "Moneyline",
-    "selection": "Philadelphia Flyers ML",
-    "odds": 2.07,
-    "openOdds": 2.04,
-    "baseProb": 47.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "c7d8345f0df3b99a79c00eefada5673a",
-    "league": "NHL",
-    "kickoff": "2026-11-29T01:10:00Z",
-    "venue": "",
-    "home": "Dallas Stars",
-    "away": "Utah Mammoth",
-    "market": "Moneyline",
-    "selection": "Utah Mammoth ML",
-    "odds": 2.35,
-    "openOdds": 2.33,
-    "baseProb": 42.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "b593db6702ca42144f478008ba894214",
-    "league": "NHL",
-    "kickoff": "2026-11-29T02:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "Anaheim Ducks",
-    "market": "Moneyline",
-    "selection": "Los Angeles Kings ML",
-    "odds": 1.71,
-    "openOdds": 1.74,
-    "baseProb": 56.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.74
-  },
-  {
-    "id": "b23cbb8c5378e792e7ac624fec34b7f5",
-    "league": "NHL",
-    "kickoff": "2026-11-29T02:10:00Z",
-    "venue": "",
-    "home": "Colorado Avalanche",
-    "away": "San Jose Sharks",
-    "market": "Moneyline",
-    "selection": "San Jose Sharks ML",
-    "odds": 3.05,
-    "openOdds": 3.3,
-    "baseProb": 32.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "94344b740781b59e4e387c487269635a",
     "league": "NHL",
     "kickoff": "2026-11-29T03:10:00Z",
@@ -874,5 +606,27 @@
       "type": "h2h",
       "side": "away"
     }
+  },
+  {
+    "id": "b593db6702ca42144f478008ba894214",
+    "league": "NHL",
+    "kickoff": "2026-11-29T02:10:00Z",
+    "venue": "",
+    "home": "Los Angeles Kings",
+    "away": "Anaheim Ducks",
+    "market": "Moneyline",
+    "selection": "Los Angeles Kings ML",
+    "odds": 1.74,
+    "openOdds": 1.74,
+    "baseProb": 56.4,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.74,
+    "live": true
   }
 ]
