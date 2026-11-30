@@ -4057,5 +4057,38 @@
     "odds": 1.74,
     "prob": 56.4,
     "result": "L"
+  },
+  {
+    "id": "f1d2a6064d1452074570bbc656d36a20|total|over|2.5",
+    "date": "2026-11-30",
+    "league": "SERIE A",
+    "home": "Lecce",
+    "away": "Atalanta BC",
+    "selection": "Over 2.5 goals",
+    "odds": 1.68,
+    "prob": 58.8,
+    "result": "W"
+  },
+  {
+    "id": "f1d2a6064d1452074570bbc656d36a20|h2h|home|",
+    "date": "2026-11-30",
+    "league": "SERIE A",
+    "home": "Lecce",
+    "away": "Atalanta BC",
+    "selection": "Lecce to win",
+    "odds": 4.5,
+    "prob": 23.6,
+    "result": "L"
+  },
+  {
+    "id": "ca5adb5a5f74083e71eef04bfd6315bc|spread|home|1.5",
+    "date": "2026-11-30",
+    "league": "NHL",
+    "home": "Nashville Predators",
+    "away": "Ottawa Senators",
+    "selection": "Nashville Predators +1.5",
+    "odds": 1.48,
+    "prob": 66.3,
+    "result": "W"
   }
 ]
