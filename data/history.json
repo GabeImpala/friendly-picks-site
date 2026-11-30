@@ -4002,5 +4002,16 @@
     "odds": 1.66,
     "prob": 59.5,
     "result": "W"
+  },
+  {
+    "id": "f892ea6d5eca105c36ca9468b12857f2|total|over|2.5",
+    "date": "2026-11-29",
+    "league": "LA LIGA",
+    "home": "Real Sociedad",
+    "away": "Sevilla",
+    "selection": "Over 2.5 goals",
+    "odds": 1.79,
+    "prob": 56,
+    "result": "W"
   }
 ]
