@@ -5335,5 +5335,144 @@
     "publishedAt": "2026-11-28T15:15:21.113Z",
     "result": "L",
     "settledAt": "2026-11-29T06:00:27.041Z"
+  },
+  {
+    "day": "2026-11-29",
+    "legs": [
+      {
+        "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+        "league": "NFL",
+        "kickoff": "2026-11-30T01:20:00Z",
+        "home": "Cleveland Browns",
+        "away": "Las Vegas Raiders",
+        "market": "Moneyline",
+        "selection": "Cleveland Browns ML",
+        "odds": 1.43,
+        "prob": 69.1,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 13,
+        "awayScore": 16,
+        "result": "L"
+      },
+      {
+        "eventId": "e9da808e36e1b7475698a57465ad4519",
+        "league": "NFL",
+        "kickoff": "2026-11-29T18:00:00Z",
+        "home": "Indianapolis Colts",
+        "away": "New York Giants",
+        "market": "Moneyline",
+        "selection": "New York Giants ML",
+        "odds": 1.45,
+        "prob": 68,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 30,
+        "awayScore": 34,
+        "result": "W"
+      },
+      {
+        "eventId": "9e8c8437d6a8b9db51a082a9005f28a1",
+        "league": "NBA",
+        "kickoff": "2026-11-29T23:10:00Z",
+        "home": "New York Knicks",
+        "away": "Atlanta Hawks",
+        "market": "Moneyline",
+        "selection": "New York Knicks ML",
+        "odds": 1.5,
+        "prob": 65.8,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 108,
+        "awayScore": 132,
+        "result": "L"
+      },
+      {
+        "eventId": "c64ceba13ede564e8658693e3171e7f9",
+        "league": "NFL",
+        "kickoff": "2026-11-29T21:05:00Z",
+        "home": "Los Angeles Chargers",
+        "away": "New England Patriots",
+        "market": "Moneyline",
+        "selection": "New England Patriots ML",
+        "odds": 1.57,
+        "prob": 62,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 10,
+        "awayScore": 35,
+        "result": "W"
+      },
+      {
+        "eventId": "dc63586a1b1d938a461d71bf5b36d982",
+        "league": "SERIE A",
+        "kickoff": "2026-11-29T14:00:00Z",
+        "home": "Sassuolo",
+        "away": "Napoli",
+        "market": "Total",
+        "selection": "Under 3.5 goals",
+        "odds": 1.66,
+        "prob": 59.5,
+        "bet": {
+          "type": "total",
+          "side": "under",
+          "line": 3.5
+        },
+        "homeScore": 0,
+        "awayScore": 0,
+        "result": "W"
+      },
+      {
+        "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
+        "league": "LA LIGA",
+        "kickoff": "2026-11-29T15:15:00Z",
+        "home": "Deportivo La Coruña",
+        "away": "Barcelona",
+        "market": "Total",
+        "selection": "Over 3.5 goals",
+        "odds": 1.74,
+        "prob": 58,
+        "bet": {
+          "type": "total",
+          "side": "over",
+          "line": 3.5
+        },
+        "homeScore": 1,
+        "awayScore": 5,
+        "result": "W"
+      },
+      {
+        "eventId": "f892ea6d5eca105c36ca9468b12857f2",
+        "league": "LA LIGA",
+        "kickoff": "2026-11-29T20:00:00Z",
+        "home": "Real Sociedad",
+        "away": "Sevilla",
+        "market": "Total",
+        "selection": "Over 2.5 goals",
+        "odds": 1.79,
+        "prob": 56,
+        "bet": {
+          "type": "total",
+          "side": "over",
+          "line": 2.5
+        },
+        "homeScore": 2,
+        "awayScore": 4,
+        "result": "W"
+      }
+    ],
+    "odds": 25.24674063483,
+    "hitChance": 3.7,
+    "publishedAt": "2026-11-29T15:15:20.563Z",
+    "result": "L",
+    "settledAt": "2026-11-30T06:00:25.666Z"
   }
 ]

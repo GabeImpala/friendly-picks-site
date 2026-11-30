@@ -273,28 +273,5 @@
       "side": "away",
       "line": 1.5
     }
-  },
-  {
-    "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-    "league": "NFL",
-    "kickoff": "2026-11-30T01:20:00Z",
-    "venue": "",
-    "home": "Cleveland Browns",
-    "away": "Las Vegas Raiders",
-    "market": "Moneyline",
-    "selection": "Cleveland Browns ML",
-    "odds": 1.43,
-    "openOdds": 1.44,
-    "baseProb": 69.1,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.43,
-    "live": true,
-    "aiHomeProb": 59
   }
 ]
