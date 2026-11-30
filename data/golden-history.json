@@ -377,5 +377,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "9e8c8437d6a8b9db51a082a9005f28a1|golden|h2h|home|",
+    "date": "2026-11-29",
+    "league": "NBA",
+    "home": "New York Knicks",
+    "away": "Atlanta Hawks",
+    "selection": "New York Knicks ML",
+    "odds": 1.5,
+    "prob": 65.8,
+    "result": "L",
+    "models": [
+      "rules"
+    ]
   }
 ]

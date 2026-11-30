@@ -4004,6 +4004,17 @@
     "result": "W"
   },
   {
+    "id": "c64ceba13ede564e8658693e3171e7f9|h2h|away|",
+    "date": "2026-11-29",
+    "league": "NFL",
+    "home": "Los Angeles Chargers",
+    "away": "New England Patriots",
+    "selection": "New England Patriots ML",
+    "odds": 1.68,
+    "prob": 58.4,
+    "result": "W"
+  },
+  {
     "id": "f892ea6d5eca105c36ca9468b12857f2|total|over|2.5",
     "date": "2026-11-29",
     "league": "LA LIGA",
@@ -4013,5 +4024,27 @@
     "odds": 1.79,
     "prob": 56,
     "result": "W"
+  },
+  {
+    "id": "9e8c8437d6a8b9db51a082a9005f28a1|h2h|home|",
+    "date": "2026-11-29",
+    "league": "NBA",
+    "home": "New York Knicks",
+    "away": "Atlanta Hawks",
+    "selection": "New York Knicks ML",
+    "odds": 1.5,
+    "prob": 65.8,
+    "result": "L"
+  },
+  {
+    "id": "f66a6f648547af78d03e6650d6d7ccc6|h2h|away|",
+    "date": "2026-11-29",
+    "league": "NBA",
+    "home": "Toronto Raptors",
+    "away": "Denver Nuggets",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.74,
+    "prob": 56.4,
+    "result": "L"
   }
 ]

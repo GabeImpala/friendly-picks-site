@@ -1,28 +1,5 @@
 [
   {
-    "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-    "league": "NFL",
-    "kickoff": "2026-11-30T01:20:00Z",
-    "venue": "",
-    "home": "Cleveland Browns",
-    "away": "Las Vegas Raiders",
-    "market": "Moneyline",
-    "selection": "Cleveland Browns ML",
-    "odds": 1.41,
-    "openOdds": 1.44,
-    "baseProb": 68.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.43,
-    "aiHomeProb": 59
-  },
-  {
     "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
     "league": "NFL",
     "kickoff": "2026-12-01T01:15:00Z",
@@ -42,46 +19,6 @@
       "side": "home"
     },
     "aiHomeProb": 51.2
-  },
-  {
-    "id": "077041bb6b66ea722682979bcf86f66e",
-    "league": "NBA",
-    "kickoff": "2026-11-30T01:40:00Z",
-    "venue": "",
-    "home": "Golden State Warriors",
-    "away": "Los Angeles Clippers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Clippers ML",
-    "odds": 2.33,
-    "openOdds": 2.35,
-    "baseProb": 42,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "99e180a053ac5458a110ad902fa0dd6e",
-    "league": "NBA",
-    "kickoff": "2026-11-30T02:10:00Z",
-    "venue": "",
-    "home": "Sacramento Kings",
-    "away": "Minnesota Timberwolves",
-    "market": "Moneyline",
-    "selection": "Sacramento Kings ML",
-    "odds": 4.2,
-    "openOdds": 3.93,
-    "baseProb": 23.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
   },
   {
     "id": "b648a7246af1d3a839b0fcd212849a7c",
@@ -338,40 +275,17 @@
     }
   },
   {
-    "id": "c64ceba13ede564e8658693e3171e7f9",
+    "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
     "league": "NFL",
-    "kickoff": "2026-11-29T21:05:00Z",
+    "kickoff": "2026-11-30T01:20:00Z",
     "venue": "",
-    "home": "Los Angeles Chargers",
-    "away": "New England Patriots",
+    "home": "Cleveland Browns",
+    "away": "Las Vegas Raiders",
     "market": "Moneyline",
-    "selection": "New England Patriots ML",
-    "odds": 1.68,
-    "openOdds": 1.83,
-    "baseProb": 58.4,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.68,
-    "live": true,
-    "aiHomeProb": 37.4
-  },
-  {
-    "id": "9e8c8437d6a8b9db51a082a9005f28a1",
-    "league": "NBA",
-    "kickoff": "2026-11-29T23:10:00Z",
-    "venue": "",
-    "home": "New York Knicks",
-    "away": "Atlanta Hawks",
-    "market": "Moneyline",
-    "selection": "New York Knicks ML",
-    "odds": 1.5,
-    "openOdds": 1.5,
-    "baseProb": 65.8,
+    "selection": "Cleveland Browns ML",
+    "odds": 1.43,
+    "openOdds": 1.44,
+    "baseProb": 69.1,
     "factors": [],
     "injuries": [],
     "bet": {
@@ -379,29 +293,8 @@
       "side": "home"
     },
     "locked": true,
-    "publishedOdds": 1.5,
-    "live": true
-  },
-  {
-    "id": "f66a6f648547af78d03e6650d6d7ccc6",
-    "league": "NBA",
-    "kickoff": "2026-11-29T23:10:00Z",
-    "venue": "",
-    "home": "Toronto Raptors",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Denver Nuggets ML",
-    "odds": 1.74,
-    "openOdds": 1.69,
-    "baseProb": 56.4,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.74,
-    "live": true
+    "publishedOdds": 1.43,
+    "live": true,
+    "aiHomeProb": 59
   }
 ]

@@ -1,21 +1,5 @@
 [
   {
-    "id": "c64ceba13ede564e8658693e3171e7f9|ai",
-    "eventId": "c64ceba13ede564e8658693e3171e7f9",
-    "league": "NFL",
-    "kickoff": "2026-11-29T21:05:00Z",
-    "home": "Los Angeles Chargers",
-    "away": "New England Patriots",
-    "selection": "New England Patriots ML",
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "odds": 1.68,
-    "prob": 62.6,
-    "live": true
-  },
-  {
     "id": "eaa993c3d62d6b5aeb6142cdd7862fd5|ai",
     "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
     "league": "NFL",
@@ -29,7 +13,7 @@
     },
     "odds": 1.43,
     "prob": 59,
-    "live": false
+    "live": true
   },
   {
     "id": "2cdaecba7c0bff9b58a48a82e6ee17a7|ai",
