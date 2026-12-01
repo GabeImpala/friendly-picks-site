@@ -4101,5 +4101,27 @@
     "odds": 1.48,
     "prob": 66.3,
     "result": "W"
+  },
+  {
+    "id": "e57f7eecd0a73bcdc59c19bbfac0a67e|spread|home|1.5",
+    "date": "2026-11-30",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "Carolina Hurricanes",
+    "selection": "New York Rangers +1.5",
+    "odds": 1.71,
+    "prob": 57.5,
+    "result": "L"
+  },
+  {
+    "id": "162f2ba4faa79fcb40684730850ad756|h2h|home|",
+    "date": "2026-11-30",
+    "league": "NBA",
+    "home": "Charlotte Hornets",
+    "away": "Washington Wizards",
+    "selection": "Charlotte Hornets ML",
+    "odds": 1.67,
+    "prob": 59.1,
+    "result": "W"
   }
 ]

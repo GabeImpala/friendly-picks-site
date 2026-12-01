@@ -1,156 +1,5 @@
 [
   {
-    "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "league": "NFL",
-    "kickoff": "2026-12-01T01:15:00Z",
-    "venue": "",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Carolina Panthers",
-    "market": "Moneyline",
-    "selection": "Tampa Bay Buccaneers ML",
-    "odds": 1.56,
-    "openOdds": 1.63,
-    "baseProb": 62.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "weather": {
-      "tempF": 69.2,
-      "windMph": 4.5,
-      "precip": "None",
-      "roof": "open"
-    },
-    "locked": true,
-    "publishedOdds": 1.62,
-    "aiHomeProb": 51.2
-  },
-  {
-    "id": "162f2ba4faa79fcb40684730850ad756",
-    "league": "NBA",
-    "kickoff": "2026-12-01T00:10:00Z",
-    "venue": "",
-    "home": "Charlotte Hornets",
-    "away": "Washington Wizards",
-    "market": "Moneyline",
-    "selection": "Charlotte Hornets ML",
-    "odds": 1.67,
-    "openOdds": 1.67,
-    "baseProb": 59.1,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "de9f19b83a0f6edafafcecfa5b541362",
-    "league": "NBA",
-    "kickoff": "2026-12-01T00:10:00Z",
-    "venue": "",
-    "home": "Detroit Pistons",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Detroit Pistons ML",
-    "odds": 1.8,
-    "openOdds": 1.8,
-    "baseProb": 54.1,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
-    "league": "NBA",
-    "kickoff": "2026-12-01T00:40:00Z",
-    "venue": "",
-    "home": "Brooklyn Nets",
-    "away": "Oklahoma City Thunder",
-    "market": "Spread",
-    "selection": "Brooklyn Nets +9",
-    "odds": 1.94,
-    "openOdds": 1.94,
-    "baseProb": 50.4,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 9
-    }
-  },
-  {
-    "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
-    "league": "NBA",
-    "kickoff": "2026-12-01T00:40:00Z",
-    "venue": "",
-    "home": "Houston Rockets",
-    "away": "Los Angeles Lakers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Lakers ML",
-    "odds": 3.2,
-    "openOdds": 3.2,
-    "baseProb": 31.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "31e81e4a50181633553a1cc4f91472de",
-    "league": "NBA",
-    "kickoff": "2026-12-01T01:10:00Z",
-    "venue": "",
-    "home": "Dallas Mavericks",
-    "away": "Boston Celtics",
-    "market": "Moneyline",
-    "selection": "Boston Celtics ML",
-    "odds": 1.74,
-    "openOdds": 1.74,
-    "baseProb": 56.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "8d7d3f1801bfae92801ef12a01683623",
-    "league": "NBA",
-    "kickoff": "2026-12-01T01:10:00Z",
-    "venue": "",
-    "home": "Milwaukee Bucks",
-    "away": "San Antonio Spurs",
-    "market": "Spread",
-    "selection": "Milwaukee Bucks +13.5",
-    "odds": 1.92,
-    "openOdds": 1.92,
-    "baseProb": 50.4,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 13.5
-    }
-  },
-  {
     "id": "6f9f1ab05990653e8c9b6dc806d9ecae",
     "league": "NBA",
     "kickoff": "2026-12-01T03:10:00Z",
@@ -214,109 +63,48 @@
     "publishedOdds": 1.47
   },
   {
-    "id": "e57f7eecd0a73bcdc59c19bbfac0a67e",
-    "league": "NHL",
-    "kickoff": "2026-12-01T00:09:00Z",
+    "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+    "league": "NFL",
+    "kickoff": "2026-12-01T01:15:00Z",
     "venue": "",
-    "home": "New York Rangers",
-    "away": "Carolina Hurricanes",
-    "market": "Spread",
-    "selection": "New York Rangers +1.5",
-    "odds": 1.71,
-    "openOdds": 1.71,
-    "baseProb": 57.1,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Carolina Panthers",
+    "market": "Moneyline",
+    "selection": "Tampa Bay Buccaneers ML",
+    "odds": 1.62,
+    "openOdds": 1.63,
+    "baseProb": 60.7,
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
+      "type": "h2h",
+      "side": "home"
     },
     "locked": true,
-    "publishedOdds": 1.71
+    "publishedOdds": 1.62,
+    "live": true,
+    "aiHomeProb": 51.2
   },
   {
-    "id": "92e7c1d160b09ee3dd29c68a141d2029",
-    "league": "NHL",
-    "kickoff": "2026-12-01T00:10:00Z",
+    "id": "31e81e4a50181633553a1cc4f91472de",
+    "league": "NBA",
+    "kickoff": "2026-12-01T01:10:00Z",
     "venue": "",
-    "home": "Pittsburgh Penguins",
-    "away": "Columbus Blue Jackets",
-    "market": "Spread",
-    "selection": "Pittsburgh Penguins -1.5",
-    "odds": 3.12,
-    "openOdds": 3.1,
-    "baseProb": 31.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
-  },
-  {
-    "id": "c4b95270452b6b1f7d3e24b0ebbc92a6",
-    "league": "NHL",
-    "kickoff": "2026-12-01T00:39:00Z",
-    "venue": "",
-    "home": "Toronto Maple Leafs",
-    "away": "Philadelphia Flyers",
-    "market": "Spread",
-    "selection": "Toronto Maple Leafs -1.5",
-    "odds": 2.9,
-    "openOdds": 2.95,
-    "baseProb": 34,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
-  },
-  {
-    "id": "e50f9ea415b1d9ac72776dc7b15ecdc2",
-    "league": "NHL",
-    "kickoff": "2026-12-01T00:40:00Z",
-    "venue": "",
-    "home": "Winnipeg Jets",
-    "away": "Chicago Blackhawks",
+    "home": "Dallas Mavericks",
+    "away": "Boston Celtics",
     "market": "Moneyline",
-    "selection": "Chicago Blackhawks ML",
-    "odds": 3.35,
-    "openOdds": 3.5,
-    "baseProb": 29.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "Boston Celtics ML",
+    "odds": 1.74,
+    "openOdds": 1.74,
+    "baseProb": 56.6,
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
       "side": "away"
-    }
-  },
-  {
-    "id": "0c0256e4976c6cc2f31e529e734f2831",
-    "league": "NHL",
-    "kickoff": "2026-12-01T02:40:00Z",
-    "venue": "",
-    "home": "Utah Mammoth",
-    "away": "Montréal Canadiens",
-    "market": "Spread",
-    "selection": "Utah Mammoth -1.5",
-    "odds": 3.2,
-    "openOdds": 3.2,
-    "baseProb": 30.6,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
+    },
+    "locked": true,
+    "publishedOdds": 1.74,
+    "live": true
   }
 ]
