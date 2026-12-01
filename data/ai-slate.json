@@ -1,18 +1,1 @@
-[
-  {
-    "id": "2cdaecba7c0bff9b58a48a82e6ee17a7|ai",
-    "eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "league": "NFL",
-    "kickoff": "2026-12-01T01:15:00Z",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Carolina Panthers",
-    "selection": "Tampa Bay Buccaneers ML",
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "odds": 1.62,
-    "prob": 51.2,
-    "live": true
-  }
-]
+[]

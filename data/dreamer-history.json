@@ -5474,5 +5474,144 @@
     "publishedAt": "2026-11-29T15:15:20.563Z",
     "result": "L",
     "settledAt": "2026-11-30T06:00:25.666Z"
+  },
+  {
+    "day": "2026-11-30",
+    "legs": [
+      {
+        "eventId": "ca5adb5a5f74083e71eef04bfd6315bc",
+        "league": "NHL",
+        "kickoff": "2026-11-30T18:10:00Z",
+        "home": "Nashville Predators",
+        "away": "Ottawa Senators",
+        "market": "Spread",
+        "selection": "Nashville Predators +1.5",
+        "odds": 1.45,
+        "prob": 66.4,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+        "league": "NFL",
+        "kickoff": "2026-12-01T01:15:00Z",
+        "home": "Tampa Bay Buccaneers",
+        "away": "Carolina Panthers",
+        "market": "Moneyline",
+        "selection": "Tampa Bay Buccaneers ML",
+        "odds": 1.56,
+        "prob": 62.7,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 20,
+        "awayScore": 38,
+        "result": "L"
+      },
+      {
+        "eventId": "162f2ba4faa79fcb40684730850ad756",
+        "league": "NBA",
+        "kickoff": "2026-12-01T00:10:00Z",
+        "home": "Charlotte Hornets",
+        "away": "Washington Wizards",
+        "market": "Moneyline",
+        "selection": "Charlotte Hornets ML",
+        "odds": 1.67,
+        "prob": 59.1,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 115,
+        "awayScore": 103,
+        "result": "W"
+      },
+      {
+        "eventId": "e57f7eecd0a73bcdc59c19bbfac0a67e",
+        "league": "NHL",
+        "kickoff": "2026-12-01T00:09:00Z",
+        "home": "New York Rangers",
+        "away": "Carolina Hurricanes",
+        "market": "Spread",
+        "selection": "New York Rangers +1.5",
+        "odds": 1.71,
+        "prob": 57.1,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 0,
+        "awayScore": 5,
+        "result": "L"
+      },
+      {
+        "eventId": "31e81e4a50181633553a1cc4f91472de",
+        "league": "NBA",
+        "kickoff": "2026-12-01T01:10:00Z",
+        "home": "Dallas Mavericks",
+        "away": "Boston Celtics",
+        "market": "Moneyline",
+        "selection": "Boston Celtics ML",
+        "odds": 1.74,
+        "prob": 56.6,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 101,
+        "awayScore": 125,
+        "result": "W"
+      },
+      {
+        "eventId": "3d57da6bdb20b65145bc2479ee5f2ae7",
+        "league": "SERIE A",
+        "kickoff": "2026-11-30T19:45:00Z",
+        "home": "Cagliari",
+        "away": "AC Milan",
+        "market": "Match result",
+        "selection": "AC Milan to win",
+        "odds": 1.83,
+        "prob": 54,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 0,
+        "awayScore": 1,
+        "result": "W"
+      },
+      {
+        "eventId": "f1d2a6064d1452074570bbc656d36a20",
+        "league": "SERIE A",
+        "kickoff": "2026-11-30T17:30:00Z",
+        "home": "Lecce",
+        "away": "Atalanta BC",
+        "market": "Total",
+        "selection": "Over 2.5 goals",
+        "odds": 1.68,
+        "prob": 41.4,
+        "bet": {
+          "type": "total",
+          "side": "over",
+          "line": 3.5
+        },
+        "homeScore": 1,
+        "awayScore": 2,
+        "result": "L"
+      }
+    ],
+    "odds": 34.55531067119039,
+    "hitChance": 1.78,
+    "publishedAt": "2026-11-30T15:15:18.242Z",
+    "result": "L",
+    "settledAt": "2026-12-01T06:00:36.947Z"
   }
 ]

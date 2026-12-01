@@ -515,5 +515,16 @@
     "odds": 1.43,
     "prob": 59,
     "result": "L"
+  },
+  {
+    "id": "2cdaecba7c0bff9b58a48a82e6ee17a7|ai",
+    "date": "2026-11-30",
+    "league": "NFL",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Carolina Panthers",
+    "selection": "Tampa Bay Buccaneers ML",
+    "odds": 1.62,
+    "prob": 51.2,
+    "result": "L"
   }
 ]

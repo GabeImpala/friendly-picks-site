@@ -161,6 +161,49 @@
     }
   },
   {
+    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-02T18:00:00Z",
+    "venue": "",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "market": "Total",
+    "selection": "Over 3.5 goals",
+    "odds": 1.87,
+    "openOdds": 1.86,
+    "baseProb": 53,
+    "baselineNote": "Consensus of 10 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 3.5
+    }
+  },
+  {
+    "id": "b8a455b28ca30fd95640228161c7c5c5",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-02T20:30:00Z",
+    "venue": "",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "market": "Match result",
+    "selection": "Barcelona to win",
+    "odds": 1.47,
+    "openOdds": 1.47,
+    "baseProb": 68.2,
+    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.47
+  },
+  {
     "id": "18f5021e317bfc92f99f41354a3004ae",
     "league": "NHL",
     "kickoff": "2026-12-02T00:10:00Z",
@@ -345,71 +388,5 @@
       "side": "away",
       "line": -1.5
     }
-  },
-  {
-    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-02T18:00:00Z",
-    "venue": "",
-    "home": "Real Sociedad",
-    "away": "Real Madrid",
-    "market": "Total",
-    "selection": "Over 3.5 goals",
-    "odds": 1.87,
-    "openOdds": 1.86,
-    "baseProb": 53,
-    "baselineNote": "Consensus of 10 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 3.5
-    }
-  },
-  {
-    "id": "b8a455b28ca30fd95640228161c7c5c5",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-02T20:30:00Z",
-    "venue": "",
-    "home": "Barcelona",
-    "away": "Atlético Madrid",
-    "market": "Match result",
-    "selection": "Barcelona to win",
-    "odds": 1.47,
-    "openOdds": 1.47,
-    "baseProb": 68.2,
-    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.47
-  },
-  {
-    "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "league": "NFL",
-    "kickoff": "2026-12-01T01:15:00Z",
-    "venue": "",
-    "home": "Tampa Bay Buccaneers",
-    "away": "Carolina Panthers",
-    "market": "Moneyline",
-    "selection": "Tampa Bay Buccaneers ML",
-    "odds": 1.62,
-    "openOdds": 1.63,
-    "baseProb": 60.7,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.62,
-    "live": true,
-    "aiHomeProb": 51.2
   }
 ]
