@@ -4123,5 +4123,16 @@
     "odds": 1.67,
     "prob": 59.1,
     "result": "W"
+  },
+  {
+    "id": "31e81e4a50181633553a1cc4f91472de|h2h|away|",
+    "date": "2026-11-30",
+    "league": "NBA",
+    "home": "Dallas Mavericks",
+    "away": "Boston Celtics",
+    "selection": "Boston Celtics ML",
+    "odds": 1.74,
+    "prob": 56.6,
+    "result": "W"
   }
 ]
