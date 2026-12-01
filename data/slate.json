@@ -166,6 +166,48 @@
     }
   },
   {
+    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-02T18:00:00Z",
+    "venue": "",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "market": "Match result",
+    "selection": "Real Madrid to win",
+    "odds": 1.46,
+    "openOdds": 1.5,
+    "baseProb": 67.4,
+    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
+    "id": "b8a455b28ca30fd95640228161c7c5c5",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-02T20:30:00Z",
+    "venue": "",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "market": "Match result",
+    "selection": "Barcelona to win",
+    "odds": 1.46,
+    "openOdds": 1.47,
+    "baseProb": 67.8,
+    "baselineNote": "Consensus of 19 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.47
+  },
+  {
     "id": "18f5021e317bfc92f99f41354a3004ae",
     "league": "NHL",
     "kickoff": "2026-12-02T00:10:00Z",
@@ -353,47 +395,5 @@
       "side": "away",
       "line": -1.5
     }
-  },
-  {
-    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-02T18:00:00Z",
-    "venue": "",
-    "home": "Real Sociedad",
-    "away": "Real Madrid",
-    "market": "Match result",
-    "selection": "Real Madrid to win",
-    "odds": 1.46,
-    "openOdds": 1.5,
-    "baseProb": 67.4,
-    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "b8a455b28ca30fd95640228161c7c5c5",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-02T20:30:00Z",
-    "venue": "",
-    "home": "Barcelona",
-    "away": "Atlético Madrid",
-    "market": "Match result",
-    "selection": "Barcelona to win",
-    "odds": 1.46,
-    "openOdds": 1.47,
-    "baseProb": 67.8,
-    "baselineNote": "Consensus of 19 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.47
   }
 ]
