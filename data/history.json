@@ -4189,5 +4189,16 @@
     "odds": 1.61,
     "prob": 61.2,
     "result": "L"
+  },
+  {
+    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa|h2h|away|",
+    "date": "2026-12-02",
+    "league": "LA LIGA",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "selection": "Real Madrid to win",
+    "odds": 1.46,
+    "prob": 67.4,
+    "result": "W"
   }
 ]
