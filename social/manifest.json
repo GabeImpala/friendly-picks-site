@@ -2,10 +2,19 @@
   "day": "2026-12-02",
   "posts": [
     {
-      "id": "golden-result",
-      "key": "golden-result-f20ffee436df5e851cd1a97a25a087e4|golden|spread|home|1.5",
-      "file": "2026-12-02-golden-result-f20ffee436df5e851cd1a97a25a087e4-golden-.png",
-      "caption": "Developer's Choice result: LOST\nSeattle Kraken +1.5 (Dallas Stars at Seattle Kraken, NHL)\nWe said 61% chance at 1.62. -1.00u (1u flat).\nDeveloper's Choice record: 22-8 (+4.9u).\nWin or lose, every result is public on the site.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+      "id": "recap",
+      "file": "2026-12-02-recap.png",
+      "caption": "Yesterday's results - Tuesday, December 1\n- Philadelphia 76ers ML (Memphis Grizzlies at Philadelphia 76ers) @ 1.51: WON +0.51u\n- Golden State Warriors ML (Utah Jazz at Golden State Warriors) @ 1.65: LOST -1.00u\n- Calgary Flames +1.5 (Calgary Flames at Detroit Red Wings) @ 1.53: WON +0.53u\n- Seattle Kraken +1.5 (Dallas Stars at Seattle Kraken) @ 1.61: LOST -1.00u\nThe day: 2-2 (-1.0u).\nOriginal model record: 222-155-4 (+18.7u). Wins and losses are all public.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "golden",
+      "file": "2026-12-02-golden.png",
+      "caption": "Developer's Choice for Wednesday, December 2\nBarcelona to win (Match result) - Atlético Madrid at Barcelona, La Liga, 2:30 PM CT\nBest price found: 1.43 | Chance: 69% | 1 of 3 methods agree\nRecord so far: 22-8 (+4.9u). Wins and losses are all public on the site.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "summary",
+      "file": "2026-12-02-summary.png",
+      "caption": "Today's picks - Wednesday, December 2\n- Barcelona to win (Atlético Madrid at Barcelona) @ 1.43, 69%\n- Real Madrid to win (Real Madrid at Real Sociedad) @ 1.46, 68%\n- Denver Nuggets ML (Denver Nuggets at Philadelphia 76ers) @ 1.45, 68%\n- Tampa Bay Lightning +1.5 (Tampa Bay Lightning at Montréal Canadiens) @ 1.48, 67%\n- Winnipeg Jets +1.5 (Winnipeg Jets at Utah Mammoth) @ 1.48, 66%\nOriginal model record: 222-155-4 (+18.7u). Wins and losses are all public.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
     }
   ]
 }
