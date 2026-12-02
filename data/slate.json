@@ -1,47 +1,5 @@
 [
   {
-    "id": "91ed2dba95756398ec7febd3bf857aab",
-    "league": "NBA",
-    "kickoff": "2026-12-02T03:10:00Z",
-    "venue": "",
-    "home": "Golden State Warriors",
-    "away": "Utah Jazz",
-    "market": "Moneyline",
-    "selection": "Golden State Warriors ML",
-    "odds": 1.57,
-    "openOdds": 1.65,
-    "baseProb": 62.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.65
-  },
-  {
-    "id": "88fb69b40d4a7179985fb13ef4952d2e",
-    "league": "NBA",
-    "kickoff": "2026-12-02T04:10:00Z",
-    "venue": "",
-    "home": "Portland Trail Blazers",
-    "away": "Minnesota Timberwolves",
-    "market": "Moneyline",
-    "selection": "Minnesota Timberwolves ML",
-    "odds": 2.28,
-    "openOdds": 2.28,
-    "baseProb": 43.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
     "league": "LA LIGA",
     "kickoff": "2026-12-02T18:00:00Z",
@@ -82,70 +40,5 @@
     },
     "locked": true,
     "publishedOdds": 1.47
-  },
-  {
-    "id": "d54abe02837015c791eca34685669b40",
-    "league": "NHL",
-    "kickoff": "2026-12-02T03:10:00Z",
-    "venue": "",
-    "home": "Anaheim Ducks",
-    "away": "Minnesota Wild",
-    "market": "Spread",
-    "selection": "Minnesota Wild -1.5",
-    "odds": 2.58,
-    "openOdds": 2.57,
-    "baseProb": 38.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": -1.5
-    }
-  },
-  {
-    "id": "50ca2b6f2d713f0d49bced9241511f5c",
-    "league": "NHL",
-    "kickoff": "2026-12-02T03:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "Vegas Golden Knights",
-    "market": "Spread",
-    "selection": "Vegas Golden Knights -1.5",
-    "odds": 3.05,
-    "openOdds": 3,
-    "baseProb": 32.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": -1.5
-    }
-  },
-  {
-    "id": "f20ffee436df5e851cd1a97a25a087e4",
-    "league": "NHL",
-    "kickoff": "2026-12-02T02:50:00Z",
-    "venue": "",
-    "home": "Seattle Kraken",
-    "away": "Dallas Stars",
-    "market": "Spread",
-    "selection": "Seattle Kraken +1.5",
-    "odds": 1.61,
-    "openOdds": 1.61,
-    "baseProb": 61.2,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.61,
-    "live": true
   }
 ]

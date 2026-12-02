@@ -4158,6 +4158,17 @@
     "result": "W"
   },
   {
+    "id": "91ed2dba95756398ec7febd3bf857aab|h2h|home|",
+    "date": "2026-12-01",
+    "league": "NBA",
+    "home": "Golden State Warriors",
+    "away": "Utah Jazz",
+    "selection": "Golden State Warriors ML",
+    "odds": 1.65,
+    "prob": 59.8,
+    "result": "L"
+  },
+  {
     "id": "18f5021e317bfc92f99f41354a3004ae|spread|away|1.5",
     "date": "2026-12-01",
     "league": "NHL",
@@ -4167,5 +4178,16 @@
     "odds": 1.53,
     "prob": 64.3,
     "result": "W"
+  },
+  {
+    "id": "f20ffee436df5e851cd1a97a25a087e4|spread|home|1.5",
+    "date": "2026-12-01",
+    "league": "NHL",
+    "home": "Seattle Kraken",
+    "away": "Dallas Stars",
+    "selection": "Seattle Kraken +1.5",
+    "odds": 1.61,
+    "prob": 61.2,
+    "result": "L"
   }
 ]

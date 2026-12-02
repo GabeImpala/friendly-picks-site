@@ -405,5 +405,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "f20ffee436df5e851cd1a97a25a087e4|golden|spread|home|1.5",
+    "date": "2026-12-01",
+    "league": "NHL",
+    "home": "Seattle Kraken",
+    "away": "Dallas Stars",
+    "selection": "Seattle Kraken +1.5",
+    "odds": 1.62,
+    "prob": 61,
+    "result": "L",
+    "models": [
+      "rules"
+    ]
   }
 ]

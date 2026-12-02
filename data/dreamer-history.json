@@ -5613,5 +5613,107 @@
     "publishedAt": "2026-11-30T15:15:18.242Z",
     "result": "L",
     "settledAt": "2026-12-01T06:00:36.947Z"
+  },
+  {
+    "day": "2026-12-01",
+    "legs": [
+      {
+        "eventId": "18f5021e317bfc92f99f41354a3004ae",
+        "league": "NHL",
+        "kickoff": "2026-12-02T00:10:00Z",
+        "home": "Detroit Red Wings",
+        "away": "Calgary Flames",
+        "market": "Spread",
+        "selection": "Calgary Flames +1.5",
+        "odds": 1.54,
+        "prob": 63.2,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 1,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "3247d10b995acdf0f33dcc9a9a41b199",
+        "league": "NBA",
+        "kickoff": "2026-12-02T00:10:00Z",
+        "home": "Philadelphia 76ers",
+        "away": "Memphis Grizzlies",
+        "market": "Moneyline",
+        "selection": "Philadelphia 76ers ML",
+        "odds": 1.56,
+        "prob": 62.6,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 103,
+        "awayScore": 97,
+        "result": "W"
+      },
+      {
+        "eventId": "91ed2dba95756398ec7febd3bf857aab",
+        "league": "NBA",
+        "kickoff": "2026-12-02T03:10:00Z",
+        "home": "Golden State Warriors",
+        "away": "Utah Jazz",
+        "market": "Moneyline",
+        "selection": "Golden State Warriors ML",
+        "odds": 1.57,
+        "prob": 62.3,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 110,
+        "awayScore": 114,
+        "result": "L"
+      },
+      {
+        "eventId": "f20ffee436df5e851cd1a97a25a087e4",
+        "league": "NHL",
+        "kickoff": "2026-12-02T02:50:00Z",
+        "home": "Seattle Kraken",
+        "away": "Dallas Stars",
+        "market": "Spread",
+        "selection": "Seattle Kraken +1.5",
+        "odds": 1.62,
+        "prob": 61,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 4,
+        "result": "L"
+      },
+      {
+        "eventId": "b2ab1be5c7d687498cac7c541dcc4d74",
+        "league": "NHL",
+        "kickoff": "2026-12-02T01:10:00Z",
+        "home": "Edmonton Oilers",
+        "away": "Buffalo Sabres",
+        "market": "Moneyline",
+        "selection": "Edmonton Oilers ML",
+        "odds": 1.74,
+        "prob": 56.6,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 3,
+        "awayScore": 2,
+        "result": "W"
+      }
+    ],
+    "odds": 10.631859638400002,
+    "hitChance": 8.51,
+    "publishedAt": "2026-12-01T15:15:21.920Z",
+    "result": "L",
+    "settledAt": "2026-12-02T06:00:28.477Z"
   }
 ]
