@@ -4145,5 +4145,27 @@
     "odds": 1.74,
     "prob": 56.6,
     "result": "W"
+  },
+  {
+    "id": "3247d10b995acdf0f33dcc9a9a41b199|h2h|home|",
+    "date": "2026-12-01",
+    "league": "NBA",
+    "home": "Philadelphia 76ers",
+    "away": "Memphis Grizzlies",
+    "selection": "Philadelphia 76ers ML",
+    "odds": 1.51,
+    "prob": 65.3,
+    "result": "W"
+  },
+  {
+    "id": "18f5021e317bfc92f99f41354a3004ae|spread|away|1.5",
+    "date": "2026-12-01",
+    "league": "NHL",
+    "home": "Detroit Red Wings",
+    "away": "Calgary Flames",
+    "selection": "Calgary Flames +1.5",
+    "odds": 1.53,
+    "prob": 64.3,
+    "result": "W"
   }
 ]
