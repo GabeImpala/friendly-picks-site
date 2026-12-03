@@ -4211,5 +4211,16 @@
     "odds": 1.46,
     "prob": 67.4,
     "result": "W"
+  },
+  {
+    "id": "553f927b33101f213f02080af0b0aa8f|h2h|away|",
+    "date": "2026-12-02",
+    "league": "NBA",
+    "home": "Philadelphia 76ers",
+    "away": "Denver Nuggets",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.45,
+    "prob": 67.8,
+    "result": "L"
   }
 ]
