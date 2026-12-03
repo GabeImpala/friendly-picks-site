@@ -419,5 +419,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "b8a455b28ca30fd95640228161c7c5c5|golden|h2h|home|",
+    "date": "2026-12-02",
+    "league": "LA LIGA",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "selection": "Barcelona to win",
+    "odds": 1.43,
+    "prob": 69,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]

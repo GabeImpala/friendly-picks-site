@@ -345,27 +345,5 @@
       "side": "away",
       "line": 1.5
     }
-  },
-  {
-    "id": "b8a455b28ca30fd95640228161c7c5c5",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-02T20:30:00Z",
-    "venue": "",
-    "home": "Barcelona",
-    "away": "Atlético Madrid",
-    "market": "Match result",
-    "selection": "Barcelona to win",
-    "odds": 1.47,
-    "openOdds": 1.47,
-    "baseProb": 67.6,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.47,
-    "live": true
   }
 ]
