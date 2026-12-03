@@ -4222,5 +4222,16 @@
     "odds": 1.45,
     "prob": 67.8,
     "result": "L"
+  },
+  {
+    "id": "81a0c36038e6d89ebe4df0fcce190466|spread|away|1.5",
+    "date": "2026-12-02",
+    "league": "NHL",
+    "home": "Montréal Canadiens",
+    "away": "Tampa Bay Lightning",
+    "selection": "Tampa Bay Lightning +1.5",
+    "odds": 1.48,
+    "prob": 67,
+    "result": "W"
   }
 ]

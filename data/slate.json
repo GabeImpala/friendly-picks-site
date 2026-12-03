@@ -81,29 +81,6 @@
     }
   },
   {
-    "id": "81a0c36038e6d89ebe4df0fcce190466",
-    "league": "NHL",
-    "kickoff": "2026-12-03T00:40:00Z",
-    "venue": "",
-    "home": "Montréal Canadiens",
-    "away": "Tampa Bay Lightning",
-    "market": "Spread",
-    "selection": "Tampa Bay Lightning +1.5",
-    "odds": 1.48,
-    "openOdds": 1.48,
-    "baseProb": 67,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.48,
-    "live": true
-  },
-  {
     "id": "acc75cbc94e4d331aecc8fbaef409406",
     "league": "NHL",
     "kickoff": "2026-12-03T02:40:00Z",
