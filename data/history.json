@@ -4233,5 +4233,16 @@
     "odds": 1.48,
     "prob": 67,
     "result": "W"
+  },
+  {
+    "id": "acc75cbc94e4d331aecc8fbaef409406|spread|away|1.5",
+    "date": "2026-12-02",
+    "league": "NHL",
+    "home": "Utah Mammoth",
+    "away": "Winnipeg Jets",
+    "selection": "Winnipeg Jets +1.5",
+    "odds": 1.48,
+    "prob": 66.3,
+    "result": "W"
   }
 ]

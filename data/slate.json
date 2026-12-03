@@ -1,25 +1,5 @@
 [
   {
-    "id": "5766d2e354a9bec31d848846edcf899e",
-    "league": "NBA",
-    "kickoff": "2026-12-03T03:40:00Z",
-    "venue": "",
-    "home": "Los Angeles Clippers",
-    "away": "Minnesota Timberwolves",
-    "market": "Moneyline",
-    "selection": "Los Angeles Clippers ML",
-    "odds": 2.75,
-    "openOdds": 2.75,
-    "baseProb": 35.9,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "9a5909940102f54ed4492ad19236373b",
     "league": "NBA",
     "kickoff": "2026-12-05T00:10:00Z",
@@ -79,28 +59,5 @@
       "type": "h2h",
       "side": "away"
     }
-  },
-  {
-    "id": "acc75cbc94e4d331aecc8fbaef409406",
-    "league": "NHL",
-    "kickoff": "2026-12-03T02:40:00Z",
-    "venue": "",
-    "home": "Utah Mammoth",
-    "away": "Winnipeg Jets",
-    "market": "Spread",
-    "selection": "Winnipeg Jets +1.5",
-    "odds": 1.48,
-    "openOdds": 1.48,
-    "baseProb": 66.3,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.48,
-    "live": true
   }
 ]

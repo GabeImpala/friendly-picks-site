@@ -5715,5 +5715,126 @@
     "publishedAt": "2026-12-01T15:15:21.920Z",
     "result": "L",
     "settledAt": "2026-12-02T06:00:28.477Z"
+  },
+  {
+    "day": "2026-12-02",
+    "legs": [
+      {
+        "eventId": "b8a455b28ca30fd95640228161c7c5c5",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-02T20:30:00Z",
+        "home": "Barcelona",
+        "away": "Atlético Madrid",
+        "market": "Match result",
+        "selection": "Barcelona to win",
+        "odds": 1.43,
+        "prob": 69,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 2,
+        "awayScore": 1,
+        "result": "W"
+      },
+      {
+        "eventId": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-02T18:00:00Z",
+        "home": "Real Sociedad",
+        "away": "Real Madrid",
+        "market": "Match result",
+        "selection": "Real Madrid to win",
+        "odds": 1.46,
+        "prob": 67.8,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 0,
+        "awayScore": 4,
+        "result": "W"
+      },
+      {
+        "eventId": "553f927b33101f213f02080af0b0aa8f",
+        "league": "NBA",
+        "kickoff": "2026-12-03T00:10:00Z",
+        "home": "Philadelphia 76ers",
+        "away": "Denver Nuggets",
+        "market": "Moneyline",
+        "selection": "Denver Nuggets ML",
+        "odds": 1.45,
+        "prob": 67.8,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 119,
+        "awayScore": 103,
+        "result": "L"
+      },
+      {
+        "eventId": "81a0c36038e6d89ebe4df0fcce190466",
+        "league": "NHL",
+        "kickoff": "2026-12-03T00:40:00Z",
+        "home": "Montréal Canadiens",
+        "away": "Tampa Bay Lightning",
+        "market": "Spread",
+        "selection": "Tampa Bay Lightning +1.5",
+        "odds": 1.48,
+        "prob": 67,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 1,
+        "awayScore": 2,
+        "result": "W"
+      },
+      {
+        "eventId": "acc75cbc94e4d331aecc8fbaef409406",
+        "league": "NHL",
+        "kickoff": "2026-12-03T02:40:00Z",
+        "home": "Utah Mammoth",
+        "away": "Winnipeg Jets",
+        "market": "Spread",
+        "selection": "Winnipeg Jets +1.5",
+        "odds": 1.48,
+        "prob": 66.3,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 6,
+        "awayScore": 5,
+        "result": "W"
+      },
+      {
+        "eventId": "8a7c76b3c978cbf6c99ae29602b9aae8",
+        "league": "NHL",
+        "kickoff": "2026-12-03T01:10:00Z",
+        "home": "St Louis Blues",
+        "away": "Pittsburgh Penguins",
+        "market": "Spread",
+        "selection": "Pittsburgh Penguins +1.5",
+        "odds": 1.5,
+        "prob": 65.5,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      }
+    ],
+    "odds": 9.946529735999997,
+    "hitChance": 9.23,
+    "publishedAt": "2026-12-02T12:37:05.662Z",
+    "result": "L",
+    "settledAt": "2026-12-03T06:00:28.538Z"
   }
 ]
