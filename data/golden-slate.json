@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "b0d35d8982ac56723695d78784afab02|golden|spread|away|1.5",
+    "day": "2026-12-03",
+    "league": "NHL",
+    "kickoff": "2026-12-04T00:40:00Z",
+    "home": "Philadelphia Flyers",
+    "away": "New York Islanders",
+    "market": "Spread",
+    "selection": "New York Islanders +1.5",
+    "bet": {
+      "type": "spread",
+      "side": "away",
+      "line": 1.5
+    },
+    "odds": 1.4,
+    "prob": 70.3,
+    "ev": -0.016,
+    "edge": -1.1,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
