@@ -1,4 +1,32 @@
 {
   "day": "2026-12-04",
-  "posts": []
+  "posts": [
+    {
+      "id": "recap",
+      "file": "2026-12-04-recap.png",
+      "caption": "Yesterday's results - Thursday, December 3\n- New York Islanders +1.5 (New York Islanders at Philadelphia Flyers) @ 1.40: WON +0.40u\n- Los Angeles Kings +1.5 (Minnesota Wild at Los Angeles Kings) @ 1.50: LOST -1.00u\n- Cleveland Cavaliers ML (Cleveland Cavaliers at Chicago Bulls) @ 1.65: WON +0.65u\nThe day: 2-1 (+0.0u).\nOriginal model record: 228-157-4 (+19.7u). Wins and losses are all public.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "golden",
+      "file": "2026-12-04-golden.png",
+      "caption": "Developer's Choice for Friday, December 4\nNew York Islanders ML (Moneyline) - San Jose Sharks at New York Islanders, NHL, 6:10 PM CT\nBest price found: 1.61 | Chance: 61% | 1 of 3 methods agree\nRecord so far: 24-8 (+5.7u). Wins and losses are all public on the site.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "summary",
+      "file": "2026-12-04-summary.png",
+      "caption": "Today's picks - Friday, December 4\n- New York Islanders ML (San Jose Sharks at New York Islanders) @ 1.61, 61%\n- AS Roma to win (AS Roma at Bologna) @ 1.81, 55%\nOriginal model record: 228-157-4 (+19.7u). Wins and losses are all public.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "learn",
+      "key": "edu-2026-12-04",
+      "file": "2026-12-04-learn-sample-1.png",
+      "files": [
+        "2026-12-04-learn-sample-1.png",
+        "2026-12-04-learn-sample-2.png",
+        "2026-12-04-learn-sample-3.png",
+        "2026-12-04-learn-sample-4.png"
+      ],
+      "caption": "Learn: Small samples lie\n10 picks tell you almost nothing.\n\nLuck dominates short runs.\nPicks that win 60% will still win 4 or fewer out of 10 about 17% of the time.\nOut of 20 picks, 9 or fewer wins still happens about 13% of the time.\n\nWhat to look at instead.\nHundreds of picks, not dozens.\nActual win rate versus the chance we said.\nROI, not just the record.\n\nThat is why the site shows what the model said next to the actual win rate.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    }
+  ]
 }
