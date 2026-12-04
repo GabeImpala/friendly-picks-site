@@ -4244,5 +4244,27 @@
     "odds": 1.48,
     "prob": 66.3,
     "result": "W"
+  },
+  {
+    "id": "b0d35d8982ac56723695d78784afab02|spread|away|1.5",
+    "date": "2026-12-03",
+    "league": "NHL",
+    "home": "Philadelphia Flyers",
+    "away": "New York Islanders",
+    "selection": "New York Islanders +1.5",
+    "odds": 1.4,
+    "prob": 70.3,
+    "result": "W"
+  },
+  {
+    "id": "3501807d08043d51846c1b0560635af4|h2h|away|",
+    "date": "2026-12-03",
+    "league": "NBA",
+    "home": "Chicago Bulls",
+    "away": "Cleveland Cavaliers",
+    "selection": "Cleveland Cavaliers ML",
+    "odds": 1.65,
+    "prob": 59.5,
+    "result": "W"
   }
 ]

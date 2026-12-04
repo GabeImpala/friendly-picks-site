@@ -433,5 +433,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "b0d35d8982ac56723695d78784afab02|golden|spread|away|1.5",
+    "date": "2026-12-03",
+    "league": "NHL",
+    "home": "Philadelphia Flyers",
+    "away": "New York Islanders",
+    "selection": "New York Islanders +1.5",
+    "odds": 1.4,
+    "prob": 70.3,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]
