@@ -4257,6 +4257,17 @@
     "result": "W"
   },
   {
+    "id": "be46d52cc91b6cd762b10638d00b664e|spread|home|1.5",
+    "date": "2026-12-03",
+    "league": "NHL",
+    "home": "Los Angeles Kings",
+    "away": "Minnesota Wild",
+    "selection": "Los Angeles Kings +1.5",
+    "odds": 1.5,
+    "prob": 65.4,
+    "result": "L"
+  },
+  {
     "id": "3501807d08043d51846c1b0560635af4|h2h|away|",
     "date": "2026-12-03",
     "league": "NBA",

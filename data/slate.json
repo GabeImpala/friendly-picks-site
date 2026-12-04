@@ -345,28 +345,5 @@
       "side": "under",
       "line": 3.5
     }
-  },
-  {
-    "id": "be46d52cc91b6cd762b10638d00b664e",
-    "league": "NHL",
-    "kickoff": "2026-12-04T03:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "Minnesota Wild",
-    "market": "Spread",
-    "selection": "Los Angeles Kings +1.5",
-    "odds": 1.5,
-    "openOdds": 1.5,
-    "baseProb": 65.4,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.5,
-    "live": true
   }
 ]
