@@ -44,29 +44,6 @@
     "publishedOdds": 1.53
   },
   {
-    "id": "48c892928774ec33befa04f76c52cb4a",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-05T13:00:00Z",
-    "venue": "",
-    "home": "Real Racing Club de Santander",
-    "away": "Deportivo La Coruña",
-    "market": "Total",
-    "selection": "Under 3.5 goals",
-    "odds": 1.69,
-    "openOdds": 1.69,
-    "baseProb": 59,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 3.5
-    },
-    "locked": true,
-    "publishedOdds": 1.69
-  },
-  {
     "id": "188e30796d25595e117480df1cfb19b8",
     "league": "LA LIGA",
     "kickoff": "2026-12-05T15:15:00Z",
@@ -692,5 +669,28 @@
       "side": "over",
       "line": 6.5
     }
+  },
+  {
+    "id": "48c892928774ec33befa04f76c52cb4a",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-05T13:00:00Z",
+    "venue": "",
+    "home": "Real Racing Club de Santander",
+    "away": "Deportivo La Coruña",
+    "market": "Total",
+    "selection": "Under 3.5 goals",
+    "odds": 1.69,
+    "openOdds": 1.69,
+    "baseProb": 59,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "under",
+      "line": 3.5
+    },
+    "locked": true,
+    "publishedOdds": 1.69,
+    "live": true
   }
 ]
