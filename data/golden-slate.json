@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "11e1b8546651036ec5c70eb8e91bb622|golden|h2h|away|",
+    "day": "2026-12-05",
+    "league": "SERIE A",
+    "kickoff": "2026-12-05T17:00:00Z",
+    "home": "Frosinone",
+    "away": "Inter Milan",
+    "market": "Match result",
+    "selection": "Inter Milan to win",
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "odds": 1.57,
+    "prob": 63.4,
+    "ev": -0.005,
+    "edge": -0.3,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
