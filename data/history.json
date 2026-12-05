@@ -4288,5 +4288,16 @@
     "odds": 1.74,
     "prob": 56.9,
     "result": "L"
+  },
+  {
+    "id": "218a62ec819ad6431dd5dc200d9159ff|h2h|home|",
+    "date": "2026-12-04",
+    "league": "NHL",
+    "home": "New York Islanders",
+    "away": "San Jose Sharks",
+    "selection": "New York Islanders ML",
+    "odds": 1.61,
+    "prob": 60.9,
+    "result": "L"
   }
 ]
