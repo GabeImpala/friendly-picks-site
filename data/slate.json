@@ -449,26 +449,6 @@
     }
   },
   {
-    "id": "e3f669dd03b3990212177a5202480869",
-    "league": "NHL",
-    "kickoff": "2026-12-05T03:10:00Z",
-    "venue": "",
-    "home": "Anaheim Ducks",
-    "away": "Seattle Kraken",
-    "market": "Moneyline",
-    "selection": "Seattle Kraken ML",
-    "odds": 2.75,
-    "openOdds": 2.68,
-    "baseProb": 36,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "52ae2e941683c481406b9de58cd3baa3",
     "league": "NHL",
     "kickoff": "2026-12-05T18:10:00Z",
