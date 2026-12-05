@@ -461,5 +461,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "11e1b8546651036ec5c70eb8e91bb622|golden|h2h|away|",
+    "date": "2026-12-05",
+    "league": "SERIE A",
+    "home": "Frosinone",
+    "away": "Inter Milan",
+    "selection": "Inter Milan to win",
+    "odds": 1.57,
+    "prob": 63.4,
+    "result": "L",
+    "models": [
+      "rules"
+    ]
   }
 ]

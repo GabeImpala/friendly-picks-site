@@ -4299,5 +4299,49 @@
     "odds": 1.61,
     "prob": 60.9,
     "result": "L"
+  },
+  {
+    "id": "a57d8cacc423d2a63545b240790dcdba|h2h|away|",
+    "date": "2026-12-05",
+    "league": "SERIE A",
+    "home": "Monza",
+    "away": "Como",
+    "selection": "Como to win",
+    "odds": 1.49,
+    "prob": 67,
+    "result": "L"
+  },
+  {
+    "id": "11e1b8546651036ec5c70eb8e91bb622|h2h|away|",
+    "date": "2026-12-05",
+    "league": "SERIE A",
+    "home": "Frosinone",
+    "away": "Inter Milan",
+    "selection": "Inter Milan to win",
+    "odds": 1.55,
+    "prob": 63.9,
+    "result": "L"
+  },
+  {
+    "id": "188e30796d25595e117480df1cfb19b8|total|over|2.5",
+    "date": "2026-12-05",
+    "league": "LA LIGA",
+    "home": "Rayo Vallecano",
+    "away": "Levante",
+    "selection": "Over 2.5 goals",
+    "odds": 1.79,
+    "prob": 55.6,
+    "result": "W"
+  },
+  {
+    "id": "48c892928774ec33befa04f76c52cb4a|total|under|3.5",
+    "date": "2026-12-05",
+    "league": "LA LIGA",
+    "home": "Real Racing Club de Santander",
+    "away": "Deportivo La Coruña",
+    "selection": "Under 3.5 goals",
+    "odds": 1.69,
+    "prob": 59,
+    "result": "W"
   }
 ]
