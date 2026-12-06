@@ -4301,6 +4301,28 @@
     "result": "L"
   },
   {
+    "id": "660e53501179ad96e6e960f9b259529e|h2h|away|",
+    "date": "2026-12-05",
+    "league": "NBA",
+    "home": "Detroit Pistons",
+    "away": "Boston Celtics",
+    "selection": "Boston Celtics ML",
+    "odds": 1.71,
+    "prob": 57.6,
+    "result": "W"
+  },
+  {
+    "id": "c831f17ecf92e2899770e70dd077daad|h2h|home|",
+    "date": "2026-12-05",
+    "league": "NBA",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "selection": "Portland Trail Blazers ML",
+    "odds": 1.53,
+    "prob": 64.2,
+    "result": "L"
+  },
+  {
     "id": "a57d8cacc423d2a63545b240790dcdba|h2h|away|",
     "date": "2026-12-05",
     "league": "SERIE A",

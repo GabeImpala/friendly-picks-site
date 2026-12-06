@@ -5920,5 +5920,162 @@
     "publishedAt": "2026-12-03T15:15:23.950Z",
     "result": "L",
     "settledAt": "2026-12-04T06:00:25.658Z"
+  },
+  {
+    "day": "2026-12-05",
+    "legs": [
+      {
+        "eventId": "a57d8cacc423d2a63545b240790dcdba",
+        "league": "SERIE A",
+        "kickoff": "2026-12-05T14:00:00Z",
+        "home": "Monza",
+        "away": "Como",
+        "market": "Match result",
+        "selection": "Como to win",
+        "odds": 1.49,
+        "prob": 67,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 2,
+        "awayScore": 0,
+        "result": "L"
+      },
+      {
+        "eventId": "660e53501179ad96e6e960f9b259529e",
+        "league": "NBA",
+        "kickoff": "2026-12-06T00:40:00Z",
+        "home": "Detroit Pistons",
+        "away": "Boston Celtics",
+        "market": "Moneyline",
+        "selection": "Boston Celtics ML",
+        "odds": 1.49,
+        "prob": 65.2,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 103,
+        "awayScore": 117,
+        "result": "W"
+      },
+      {
+        "eventId": "11e1b8546651036ec5c70eb8e91bb622",
+        "league": "SERIE A",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "home": "Frosinone",
+        "away": "Inter Milan",
+        "market": "Match result",
+        "selection": "Inter Milan to win",
+        "odds": 1.57,
+        "prob": 63.4,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 4,
+        "awayScore": 4,
+        "result": "L"
+      },
+      {
+        "eventId": "67ab241d8f91e2f712554f3b544ebd0b",
+        "league": "NHL",
+        "kickoff": "2026-12-05T20:40:00Z",
+        "home": "Calgary Flames",
+        "away": "Washington Capitals",
+        "market": "Spread",
+        "selection": "Calgary Flames +1.5",
+        "odds": 1.6,
+        "prob": 61.8,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 3,
+        "awayScore": 10,
+        "result": "L"
+      },
+      {
+        "eventId": "c831f17ecf92e2899770e70dd077daad",
+        "league": "NBA",
+        "kickoff": "2026-12-06T03:10:00Z",
+        "home": "Portland Trail Blazers",
+        "away": "Memphis Grizzlies",
+        "market": "Moneyline",
+        "selection": "Portland Trail Blazers ML",
+        "odds": 1.59,
+        "prob": 61.3,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 88,
+        "awayScore": 102,
+        "result": "L"
+      },
+      {
+        "eventId": "48c892928774ec33befa04f76c52cb4a",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-05T13:00:00Z",
+        "home": "Real Racing Club de Santander",
+        "away": "Deportivo La Coruña",
+        "market": "Total",
+        "selection": "Under 3.5 goals",
+        "odds": 1.69,
+        "prob": 59,
+        "bet": {
+          "type": "total",
+          "side": "under",
+          "line": 3.5
+        },
+        "homeScore": 1,
+        "awayScore": 2,
+        "result": "W"
+      },
+      {
+        "eventId": "6d3f9778321f30aca5cbf1682c7967f5",
+        "league": "NHL",
+        "kickoff": "2026-12-06T00:10:00Z",
+        "home": "New York Rangers",
+        "away": "Colorado Avalanche",
+        "market": "Moneyline",
+        "selection": "Colorado Avalanche ML",
+        "odds": 1.71,
+        "prob": 56.6,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 3,
+        "awayScore": 4,
+        "result": "W"
+      },
+      {
+        "eventId": "7d32e6e9bbd769e7d505467971c4d7ca",
+        "league": "SERIE A",
+        "kickoff": "2026-12-05T19:45:00Z",
+        "home": "Napoli",
+        "away": "Lecce",
+        "market": "Total",
+        "selection": "Under 3.5 goals",
+        "odds": 1.75,
+        "prob": 56.4,
+        "bet": {
+          "type": "total",
+          "side": "under",
+          "line": 3.5
+        },
+        "homeScore": 0,
+        "awayScore": 1,
+        "result": "W"
+      }
+    ],
+    "odds": 44.8446005479836,
+    "hitChance": 1.98,
+    "publishedAt": "2026-12-05T15:15:25.800Z",
+    "result": "L",
+    "settledAt": "2026-12-06T06:00:26.536Z"
   }
 ]

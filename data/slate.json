@@ -362,28 +362,6 @@
     }
   },
   {
-    "id": "c831f17ecf92e2899770e70dd077daad",
-    "league": "NBA",
-    "kickoff": "2026-12-06T03:10:00Z",
-    "venue": "",
-    "home": "Portland Trail Blazers",
-    "away": "Memphis Grizzlies",
-    "market": "Moneyline",
-    "selection": "Portland Trail Blazers ML",
-    "odds": 1.61,
-    "openOdds": 1.53,
-    "baseProb": 60.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.53
-  },
-  {
     "id": "028e5ee425462599c489905e1781f155",
     "league": "NBA",
     "kickoff": "2026-12-06T20:40:00Z",
@@ -810,47 +788,6 @@
     "publishedOdds": 1.74
   },
   {
-    "id": "1b08f39f06abe1bee984e48e7724214d",
-    "league": "NHL",
-    "kickoff": "2026-12-06T03:10:00Z",
-    "venue": "",
-    "home": "Vancouver Canucks",
-    "away": "Dallas Stars",
-    "market": "Moneyline",
-    "selection": "Vancouver Canucks ML",
-    "odds": 4.1,
-    "openOdds": 3.8,
-    "baseProb": 24.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "4c584428a1d2fa3d88888188f308bf85",
-    "league": "NHL",
-    "kickoff": "2026-12-06T03:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "Utah Mammoth",
-    "market": "Spread",
-    "selection": "Los Angeles Kings -1.5",
-    "odds": 3.28,
-    "openOdds": 3.2,
-    "baseProb": 30.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
-  },
-  {
     "id": "b844ec87c470bca9d95415c4a378cde7",
     "league": "NHL",
     "kickoff": "2026-12-06T20:10:00Z",
@@ -973,27 +910,5 @@
       "type": "h2h",
       "side": "home"
     }
-  },
-  {
-    "id": "660e53501179ad96e6e960f9b259529e",
-    "league": "NBA",
-    "kickoff": "2026-12-06T00:40:00Z",
-    "venue": "",
-    "home": "Detroit Pistons",
-    "away": "Boston Celtics",
-    "market": "Moneyline",
-    "selection": "Boston Celtics ML",
-    "odds": 1.71,
-    "openOdds": 1.71,
-    "baseProb": 57.6,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.71,
-    "live": true
   }
 ]
