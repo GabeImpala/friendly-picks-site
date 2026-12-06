@@ -526,5 +526,16 @@
     "odds": 1.62,
     "prob": 51.2,
     "result": "L"
+  },
+  {
+    "id": "0236f9aa68d65ea03bd1ca025b749c20|ai",
+    "date": "2026-12-06",
+    "league": "NFL",
+    "home": "Chicago Bears",
+    "away": "Jacksonville Jaguars",
+    "selection": "Jacksonville Jaguars ML",
+    "odds": 2.47,
+    "prob": 63.7,
+    "result": "L"
   }
 ]

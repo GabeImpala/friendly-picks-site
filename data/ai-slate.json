@@ -1,21 +1,5 @@
 [
   {
-    "id": "0236f9aa68d65ea03bd1ca025b749c20|ai",
-    "eventId": "0236f9aa68d65ea03bd1ca025b749c20",
-    "league": "NFL",
-    "kickoff": "2026-12-06T18:00:00Z",
-    "home": "Chicago Bears",
-    "away": "Jacksonville Jaguars",
-    "selection": "Jacksonville Jaguars ML",
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "odds": 2.47,
-    "prob": 63.7,
-    "live": true
-  },
-  {
     "id": "f4897f48a5351881280f7598bd826408|ai",
     "eventId": "f4897f48a5351881280f7598bd826408",
     "league": "NFL",
@@ -29,6 +13,6 @@
     },
     "odds": 1.55,
     "prob": 56.8,
-    "live": false
+    "live": true
   }
 ]
