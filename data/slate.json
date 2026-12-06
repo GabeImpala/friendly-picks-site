@@ -506,26 +506,6 @@
     }
   },
   {
-    "id": "b3ecf4f05571a5c613459857c9b3f7b0",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-06T13:00:00Z",
-    "venue": "",
-    "home": "CA Osasuna",
-    "away": "Elche CF",
-    "market": "Match result",
-    "selection": "Elche CF to win",
-    "odds": 4.1,
-    "openOdds": 3.8,
-    "baseProb": 25,
-    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "59e9722830fbf906910c1526eddf110c",
     "league": "LA LIGA",
     "kickoff": "2026-12-06T15:15:00Z",
@@ -634,52 +614,6 @@
     },
     "locked": true,
     "publishedOdds": 1.51
-  },
-  {
-    "id": "388c70bbc3bc49af4a2245b4caebd730",
-    "league": "SERIE A",
-    "kickoff": "2026-12-06T11:30:00Z",
-    "venue": "",
-    "home": "Genoa",
-    "away": "Torino",
-    "market": "Total",
-    "selection": "Under 2.5 goals",
-    "odds": 1.71,
-    "openOdds": 1.71,
-    "baseProb": 57.5,
-    "baselineNote": "Consensus of 14 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 2.5
-    },
-    "locked": true,
-    "publishedOdds": 1.71
-  },
-  {
-    "id": "388c70bbc3bc49af4a2245b4caebd730",
-    "league": "SERIE A",
-    "kickoff": "2026-12-06T11:30:00Z",
-    "venue": "",
-    "home": "Genoa",
-    "away": "Torino",
-    "market": "Match result",
-    "selection": "Torino to win",
-    "odds": 3.75,
-    "openOdds": 3.7,
-    "baseProb": 27.7,
-    "baselineNote": "Consensus of 24 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 3.75,
-    "role": "upset"
   },
   {
     "id": "7b643abf36a551631acaae1f1a8e01f6",
@@ -910,5 +844,51 @@
       "type": "h2h",
       "side": "home"
     }
+  },
+  {
+    "id": "388c70bbc3bc49af4a2245b4caebd730",
+    "league": "SERIE A",
+    "kickoff": "2026-12-06T11:30:00Z",
+    "venue": "",
+    "home": "Genoa",
+    "away": "Torino",
+    "market": "Total",
+    "selection": "Under 2.5 goals",
+    "odds": 1.71,
+    "openOdds": 1.71,
+    "baseProb": 57.7,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "under",
+      "line": 2.5
+    },
+    "locked": true,
+    "publishedOdds": 1.71,
+    "live": true
+  },
+  {
+    "id": "388c70bbc3bc49af4a2245b4caebd730",
+    "league": "SERIE A",
+    "kickoff": "2026-12-06T11:30:00Z",
+    "venue": "",
+    "home": "Genoa",
+    "away": "Torino",
+    "market": "Match result",
+    "selection": "Torino to win",
+    "odds": 3.75,
+    "openOdds": 3.7,
+    "baseProb": 27.7,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "role": "upset",
+    "locked": true,
+    "publishedOdds": 3.75,
+    "live": true
   }
 ]
