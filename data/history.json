@@ -4387,5 +4387,27 @@
     "odds": 1.6,
     "prob": 61.8,
     "result": "L"
+  },
+  {
+    "id": "388c70bbc3bc49af4a2245b4caebd730|total|under|2.5",
+    "date": "2026-12-06",
+    "league": "SERIE A",
+    "home": "Genoa",
+    "away": "Torino",
+    "selection": "Under 2.5 goals",
+    "odds": 1.71,
+    "prob": 57.7,
+    "result": "L"
+  },
+  {
+    "id": "388c70bbc3bc49af4a2245b4caebd730|h2h|away|",
+    "date": "2026-12-06",
+    "league": "SERIE A",
+    "home": "Genoa",
+    "away": "Torino",
+    "selection": "Torino to win",
+    "odds": 3.75,
+    "prob": 27.7,
+    "result": "L"
   }
 ]
