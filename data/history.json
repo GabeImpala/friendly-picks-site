@@ -4343,5 +4343,16 @@
     "odds": 1.69,
     "prob": 59,
     "result": "W"
+  },
+  {
+    "id": "67ab241d8f91e2f712554f3b544ebd0b|spread|home|1.5",
+    "date": "2026-12-05",
+    "league": "NHL",
+    "home": "Calgary Flames",
+    "away": "Washington Capitals",
+    "selection": "Calgary Flames +1.5",
+    "odds": 1.6,
+    "prob": 61.8,
+    "result": "L"
   }
 ]
