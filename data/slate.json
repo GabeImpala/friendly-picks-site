@@ -362,28 +362,6 @@
     }
   },
   {
-    "id": "660e53501179ad96e6e960f9b259529e",
-    "league": "NBA",
-    "kickoff": "2026-12-06T00:40:00Z",
-    "venue": "",
-    "home": "Detroit Pistons",
-    "away": "Boston Celtics",
-    "market": "Moneyline",
-    "selection": "Boston Celtics ML",
-    "odds": 1.5,
-    "openOdds": 1.71,
-    "baseProb": 64.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.71
-  },
-  {
     "id": "c831f17ecf92e2899770e70dd077daad",
     "league": "NBA",
     "kickoff": "2026-12-06T03:10:00Z",
@@ -832,88 +810,6 @@
     "publishedOdds": 1.74
   },
   {
-    "id": "61e8f0aa571c9388ce40cbe7af43b54b",
-    "league": "NHL",
-    "kickoff": "2026-12-06T00:10:00Z",
-    "venue": "",
-    "home": "Carolina Hurricanes",
-    "away": "Toronto Maple Leafs",
-    "market": "Moneyline",
-    "selection": "Toronto Maple Leafs ML",
-    "odds": 3.35,
-    "openOdds": 3.4,
-    "baseProb": 29.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "6d3f9778321f30aca5cbf1682c7967f5",
-    "league": "NHL",
-    "kickoff": "2026-12-06T00:10:00Z",
-    "venue": "",
-    "home": "New York Rangers",
-    "away": "Colorado Avalanche",
-    "market": "Moneyline",
-    "selection": "Colorado Avalanche ML",
-    "odds": 1.66,
-    "openOdds": 1.73,
-    "baseProb": 58.5,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.73
-  },
-  {
-    "id": "04739240b7624d53dc2a21983d7f536b",
-    "league": "NHL",
-    "kickoff": "2026-12-06T00:10:00Z",
-    "venue": "",
-    "home": "Vegas Golden Knights",
-    "away": "Winnipeg Jets",
-    "market": "Moneyline",
-    "selection": "Winnipeg Jets ML",
-    "odds": 2.45,
-    "openOdds": 2.4,
-    "baseProb": 40.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "445739ead4aa8b65c0b90c9f6d47b0c6",
-    "league": "NHL",
-    "kickoff": "2026-12-06T01:10:00Z",
-    "venue": "",
-    "home": "Minnesota Wild",
-    "away": "Philadelphia Flyers",
-    "market": "Moneyline",
-    "selection": "Philadelphia Flyers ML",
-    "odds": 2.8,
-    "openOdds": 2.98,
-    "baseProb": 36.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "1b08f39f06abe1bee984e48e7724214d",
     "league": "NHL",
     "kickoff": "2026-12-06T03:10:00Z",
@@ -1077,5 +973,27 @@
       "type": "h2h",
       "side": "home"
     }
+  },
+  {
+    "id": "660e53501179ad96e6e960f9b259529e",
+    "league": "NBA",
+    "kickoff": "2026-12-06T00:40:00Z",
+    "venue": "",
+    "home": "Detroit Pistons",
+    "away": "Boston Celtics",
+    "market": "Moneyline",
+    "selection": "Boston Celtics ML",
+    "odds": 1.71,
+    "openOdds": 1.71,
+    "baseProb": 57.6,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "locked": true,
+    "publishedOdds": 1.71,
+    "live": true
   }
 ]
