@@ -4400,6 +4400,28 @@
     "result": "L"
   },
   {
+    "id": "7b643abf36a551631acaae1f1a8e01f6|total|under|3.5",
+    "date": "2026-12-06",
+    "league": "SERIE A",
+    "home": "Lazio",
+    "away": "Atalanta BC",
+    "selection": "Under 3.5 goals",
+    "odds": 1.74,
+    "prob": 57.8,
+    "result": "L"
+  },
+  {
+    "id": "59e9722830fbf906910c1526eddf110c|h2h|away|",
+    "date": "2026-12-06",
+    "league": "LA LIGA",
+    "home": "Athletic Bilbao",
+    "away": "Real Madrid",
+    "selection": "Real Madrid to win",
+    "odds": 1.65,
+    "prob": 60.1,
+    "result": "L"
+  },
+  {
     "id": "388c70bbc3bc49af4a2245b4caebd730|h2h|away|",
     "date": "2026-12-06",
     "league": "SERIE A",
@@ -4409,5 +4431,38 @@
     "odds": 3.75,
     "prob": 27.7,
     "result": "L"
+  },
+  {
+    "id": "93deed2cc6f80d75270abbb13437c51c|total|over|1.5",
+    "date": "2026-12-06",
+    "league": "LA LIGA",
+    "home": "Getafe",
+    "away": "Valencia",
+    "selection": "Over 1.5 goals",
+    "odds": 1.63,
+    "prob": 61.6,
+    "result": "W"
+  },
+  {
+    "id": "93deed2cc6f80d75270abbb13437c51c|h2h|home|",
+    "date": "2026-12-06",
+    "league": "LA LIGA",
+    "home": "Getafe",
+    "away": "Valencia",
+    "selection": "Getafe to win",
+    "odds": 2.82,
+    "prob": 36.5,
+    "result": "L"
+  },
+  {
+    "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|h2h|home|",
+    "date": "2026-12-06",
+    "league": "SERIE A",
+    "home": "Juventus",
+    "away": "Udinese",
+    "selection": "Juventus to win",
+    "odds": 1.53,
+    "prob": 64.3,
+    "result": "W"
   }
 ]
