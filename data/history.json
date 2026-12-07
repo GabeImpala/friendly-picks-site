@@ -4466,6 +4466,17 @@
     "result": "W"
   },
   {
+    "id": "f4897f48a5351881280f7598bd826408|h2h|away|",
+    "date": "2026-12-06",
+    "league": "NFL",
+    "home": "Arizona Cardinals",
+    "away": "Philadelphia Eagles",
+    "selection": "Philadelphia Eagles ML",
+    "odds": 1.55,
+    "prob": 64.5,
+    "result": "L"
+  },
+  {
     "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|h2h|home|",
     "date": "2026-12-06",
     "league": "SERIE A",
@@ -4475,5 +4486,16 @@
     "odds": 1.53,
     "prob": 64.3,
     "result": "W"
+  },
+  {
+    "id": "fc29626a06f77b9446666bdf1a483756|spread|home|1.5",
+    "date": "2026-12-06",
+    "league": "NHL",
+    "home": "Chicago Blackhawks",
+    "away": "Edmonton Oilers",
+    "selection": "Chicago Blackhawks +1.5",
+    "odds": 1.74,
+    "prob": 56.4,
+    "result": "L"
   }
 ]

@@ -1,18 +1,1 @@
-[
-  {
-    "id": "f4897f48a5351881280f7598bd826408|ai",
-    "eventId": "f4897f48a5351881280f7598bd826408",
-    "league": "NFL",
-    "kickoff": "2026-12-06T21:05:00Z",
-    "home": "Arizona Cardinals",
-    "away": "Philadelphia Eagles",
-    "selection": "Philadelphia Eagles ML",
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "odds": 1.55,
-    "prob": 56.8,
-    "live": true
-  }
-]
+[]
