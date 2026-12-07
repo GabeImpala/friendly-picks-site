@@ -1,63 +1,63 @@
 [
   {
-    "id": "98ce6561f79a35dda6053e2004aa78fc",
-    "league": "NBA",
-    "kickoff": "2026-12-06T22:10:00Z",
+    "id": "26bf8e165d2d273ed0772a355f07ab16",
+    "league": "NFL",
+    "kickoff": "2026-12-07T01:20:00Z",
     "venue": "",
-    "home": "Utah Jazz",
-    "away": "Milwaukee Bucks",
-    "market": "Moneyline",
-    "selection": "Milwaukee Bucks ML",
-    "odds": 2.19,
-    "openOdds": 2.34,
-    "baseProb": 45,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
+    "home": "Pittsburgh Steelers",
+    "away": "Houston Texans",
+    "market": "Total",
+    "selection": "Under 36.5",
+    "odds": 1.93,
+    "openOdds": 1.94,
+    "baseProb": 50.2,
+    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [
+      {
+        "kind": "weather",
+        "label": "Light rain at kickoff",
+        "detail": "Wet conditions tend to lower scoring slightly.",
+        "points": 1
+      }
+    ],
     "injuries": [],
     "bet": {
-      "type": "h2h",
-      "side": "away"
+      "type": "total",
+      "side": "under",
+      "line": 36.5
+    },
+    "weather": {
+      "tempF": 56.2,
+      "windMph": 12.7,
+      "precip": "Light rain",
+      "roof": "open"
     }
   },
   {
-    "id": "a0f9e8fe2bf16915a30b5f5033b2a519",
-    "league": "NBA",
-    "kickoff": "2026-12-06T23:10:00Z",
+    "id": "0db4646c964ecdff19957373fe707546",
+    "league": "NFL",
+    "kickoff": "2026-12-08T01:15:00Z",
     "venue": "",
-    "home": "Cleveland Cavaliers",
-    "away": "Orlando Magic",
+    "home": "Seattle Seahawks",
+    "away": "Dallas Cowboys",
     "market": "Spread",
-    "selection": "Cleveland Cavaliers -1",
-    "odds": 2.02,
-    "openOdds": 1.95,
-    "baseProb": 49.1,
-    "baselineNote": "Consensus of 4 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "Seattle Seahawks -7",
+    "odds": 2.01,
+    "openOdds": 2,
+    "baseProb": 48.8,
+    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "spread",
       "side": "home",
-      "line": -1
-    }
-  },
-  {
-    "id": "882987ed4060bb57d0b0e2304d93d5fd",
-    "league": "NBA",
-    "kickoff": "2026-12-06T23:10:00Z",
-    "venue": "",
-    "home": "New York Knicks",
-    "away": "Washington Wizards",
-    "market": "Moneyline",
-    "selection": "Washington Wizards ML",
-    "odds": 4.1,
-    "openOdds": 5.25,
-    "baseProb": 24.1,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
+      "line": -7
+    },
+    "weather": {
+      "tempF": 47.6,
+      "windMph": 11.2,
+      "precip": "None",
+      "roof": "open"
     }
   },
   {
@@ -164,25 +164,69 @@
     }
   },
   {
-    "id": "255113db19ec8c1f5e1c45d16b7e2469",
-    "league": "NHL",
-    "kickoff": "2026-12-06T22:10:00Z",
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-07T20:00:00Z",
     "venue": "",
-    "home": "St Louis Blues",
-    "away": "Nashville Predators",
-    "market": "Spread",
-    "selection": "St Louis Blues -1.5",
-    "odds": 3,
-    "openOdds": 2.7,
-    "baseProb": 33,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "market": "Match result",
+    "selection": "Sevilla to win",
+    "odds": 1.5,
+    "openOdds": 1.51,
+    "baseProb": 65.8,
+    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.51
+  },
+  {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "league": "SERIE A",
+    "kickoff": "2026-12-07T17:30:00Z",
+    "venue": "",
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "market": "Total",
+    "selection": "Over 2.5 goals",
+    "odds": 1.93,
+    "openOdds": 1.81,
+    "baseProb": 52.8,
+    "baselineNote": "Consensus of 16 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 2.5
     }
+  },
+  {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "league": "SERIE A",
+    "kickoff": "2026-12-07T19:45:00Z",
+    "venue": "",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "market": "Match result",
+    "selection": "Fiorentina to win",
+    "odds": 1.76,
+    "openOdds": 1.74,
+    "baseProb": 56.3,
+    "baselineNote": "Consensus of 24 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.74
   },
   {
     "id": "fc29626a06f77b9446666bdf1a483756",
@@ -353,132 +397,6 @@
       "side": "home",
       "line": 1.5
     }
-  },
-  {
-    "id": "26bf8e165d2d273ed0772a355f07ab16",
-    "league": "NFL",
-    "kickoff": "2026-12-07T01:20:00Z",
-    "venue": "",
-    "home": "Pittsburgh Steelers",
-    "away": "Houston Texans",
-    "market": "Total",
-    "selection": "Under 36.5",
-    "odds": 1.93,
-    "openOdds": 1.94,
-    "baseProb": 50.2,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [
-      {
-        "kind": "weather",
-        "label": "Light rain at kickoff",
-        "detail": "Wet conditions tend to lower scoring slightly.",
-        "points": 1
-      }
-    ],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 36.5
-    },
-    "weather": {
-      "tempF": 56.2,
-      "windMph": 12.7,
-      "precip": "Light rain",
-      "roof": "open"
-    }
-  },
-  {
-    "id": "0db4646c964ecdff19957373fe707546",
-    "league": "NFL",
-    "kickoff": "2026-12-08T01:15:00Z",
-    "venue": "",
-    "home": "Seattle Seahawks",
-    "away": "Dallas Cowboys",
-    "market": "Spread",
-    "selection": "Seattle Seahawks -7",
-    "odds": 2.01,
-    "openOdds": 2,
-    "baseProb": 48.8,
-    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -7
-    },
-    "weather": {
-      "tempF": 47.6,
-      "windMph": 11.2,
-      "precip": "None",
-      "roof": "open"
-    }
-  },
-  {
-    "id": "b179b898dfd55412a2e75dfe42752adc",
-    "league": "SERIE A",
-    "kickoff": "2026-12-07T17:30:00Z",
-    "venue": "",
-    "home": "Venezia",
-    "away": "Sassuolo",
-    "market": "Total",
-    "selection": "Over 2.5 goals",
-    "odds": 1.93,
-    "openOdds": 1.81,
-    "baseProb": 52.8,
-    "baselineNote": "Consensus of 16 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 2.5
-    }
-  },
-  {
-    "id": "e14f8c52d44db0f33abb0c108145fb09",
-    "league": "SERIE A",
-    "kickoff": "2026-12-07T19:45:00Z",
-    "venue": "",
-    "home": "Fiorentina",
-    "away": "Cagliari",
-    "market": "Match result",
-    "selection": "Fiorentina to win",
-    "odds": 1.76,
-    "openOdds": 1.74,
-    "baseProb": 56.3,
-    "baselineNote": "Consensus of 24 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.74
-  },
-  {
-    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-07T20:00:00Z",
-    "venue": "",
-    "home": "Sevilla",
-    "away": "Málaga",
-    "market": "Match result",
-    "selection": "Sevilla to win",
-    "odds": 1.5,
-    "openOdds": 1.51,
-    "baseProb": 65.8,
-    "baselineNote": "Consensus of 20 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.51
   },
   {
     "id": "f4897f48a5351881280f7598bd826408",

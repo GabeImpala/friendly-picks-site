@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-06T22:01:17.220Z",
+  "updatedAt": "2026-12-07T00:00:28.494Z",
   "modelVersion": "heuristic-v0",
   "timezone": "America/Chicago",
   "fullRunAt": "2026-12-06T22:01:17.220Z",
   "notice": "Experimental model. The factor weights are simple rules that have not been tested against past results.",
   "creditsRemaining": 379,
   "info": [
-    "This run could spend up to 21 credits (367 left this cycle).",
-    "Used 13 credits this run."
+    "This run could spend up to 21 credits (354 left this cycle).",
+    "Settle-only run: skipped fetching new odds.",
+    "Used 0 credits this run."
   ]
 }
