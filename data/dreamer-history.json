@@ -6077,5 +6077,162 @@
     "publishedAt": "2026-12-05T15:15:25.800Z",
     "result": "L",
     "settledAt": "2026-12-06T06:00:26.536Z"
+  },
+  {
+    "day": "2026-12-06",
+    "legs": [
+      {
+        "eventId": "f4897f48a5351881280f7598bd826408",
+        "league": "NFL",
+        "kickoff": "2026-12-06T21:05:00Z",
+        "home": "Arizona Cardinals",
+        "away": "Philadelphia Eagles",
+        "market": "Moneyline",
+        "selection": "Philadelphia Eagles ML",
+        "odds": 1.48,
+        "prob": 65.2,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 39,
+        "awayScore": 38,
+        "result": "L"
+      },
+      {
+        "eventId": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+        "league": "SERIE A",
+        "kickoff": "2026-12-06T17:00:00Z",
+        "home": "Juventus",
+        "away": "Udinese",
+        "market": "Match result",
+        "selection": "Juventus to win",
+        "odds": 1.53,
+        "prob": 64.3,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 4,
+        "awayScore": 0,
+        "result": "W"
+      },
+      {
+        "eventId": "24d5861f7f820bd4e070deaaa063fac9",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-06T20:00:00Z",
+        "home": "Atlético Madrid",
+        "away": "Real Betis",
+        "market": "Match result",
+        "selection": "Atlético Madrid to win",
+        "odds": 1.56,
+        "prob": 63.1,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 5,
+        "awayScore": 6,
+        "result": "L"
+      },
+      {
+        "eventId": "cf6055f70698c0f9d6223f6a4dc1302e",
+        "league": "NHL",
+        "kickoff": "2026-12-07T01:10:00Z",
+        "home": "Seattle Kraken",
+        "away": "Buffalo Sabres",
+        "market": "Spread",
+        "selection": "Seattle Kraken +1.5",
+        "odds": 1.59,
+        "prob": 62.1,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 5,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "93deed2cc6f80d75270abbb13437c51c",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-06T17:30:00Z",
+        "home": "Getafe",
+        "away": "Valencia",
+        "market": "Total",
+        "selection": "Over 1.5 goals",
+        "odds": 1.67,
+        "prob": 61,
+        "bet": {
+          "type": "total",
+          "side": "over",
+          "line": 1.5
+        },
+        "homeScore": 0,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "0236f9aa68d65ea03bd1ca025b749c20",
+        "league": "NFL",
+        "kickoff": "2026-12-06T18:00:00Z",
+        "home": "Chicago Bears",
+        "away": "Jacksonville Jaguars",
+        "market": "Moneyline",
+        "selection": "Chicago Bears ML",
+        "odds": 1.62,
+        "prob": 60.6,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 27,
+        "awayScore": 9,
+        "result": "W"
+      },
+      {
+        "eventId": "59e9722830fbf906910c1526eddf110c",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-06T15:15:00Z",
+        "home": "Athletic Bilbao",
+        "away": "Real Madrid",
+        "market": "Match result",
+        "selection": "Real Madrid to win",
+        "odds": 1.65,
+        "prob": 60.1,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 1,
+        "awayScore": 1,
+        "result": "L"
+      },
+      {
+        "eventId": "7b643abf36a551631acaae1f1a8e01f6",
+        "league": "SERIE A",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "home": "Lazio",
+        "away": "Atalanta BC",
+        "market": "Total",
+        "selection": "Under 3.5 goals",
+        "odds": 1.74,
+        "prob": 57.8,
+        "bet": {
+          "type": "total",
+          "side": "under",
+          "line": 3.5
+        },
+        "homeScore": 2,
+        "awayScore": 2,
+        "result": "L"
+      }
+    ],
+    "odds": 43.6254125619724,
+    "hitChance": 2.11,
+    "publishedAt": "2026-12-06T15:15:19.226Z",
+    "result": "L",
+    "settledAt": "2026-12-07T06:00:22.821Z"
   }
 ]

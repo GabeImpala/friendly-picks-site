@@ -215,28 +215,5 @@
       "side": "home",
       "line": 1.5
     }
-  },
-  {
-    "id": "cf6055f70698c0f9d6223f6a4dc1302e",
-    "league": "NHL",
-    "kickoff": "2026-12-07T01:10:00Z",
-    "venue": "",
-    "home": "Seattle Kraken",
-    "away": "Buffalo Sabres",
-    "market": "Spread",
-    "selection": "Seattle Kraken +1.5",
-    "odds": 1.59,
-    "openOdds": 1.56,
-    "baseProb": 62.1,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.59,
-    "live": true
   }
 ]
