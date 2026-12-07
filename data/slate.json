@@ -1,151 +1,30 @@
 [
   {
-    "id": "b179b898dfd55412a2e75dfe42752adc",
-    "league": "SERIE A",
-    "kickoff": "2026-12-07T17:30:00Z",
+    "id": "0db4646c964ecdff19957373fe707546",
+    "league": "NFL",
+    "kickoff": "2026-12-08T01:15:00Z",
     "venue": "",
-    "home": "Venezia",
-    "away": "Sassuolo",
-    "market": "Total",
-    "selection": "Under 2.5 goals",
-    "odds": 2.02,
-    "openOdds": 2.19,
-    "baseProb": 50.7,
-    "baselineNote": "Consensus of 16 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 2.5
-    }
-  },
-  {
-    "id": "e14f8c52d44db0f33abb0c108145fb09",
-    "league": "SERIE A",
-    "kickoff": "2026-12-07T19:45:00Z",
-    "venue": "",
-    "home": "Fiorentina",
-    "away": "Cagliari",
-    "market": "Match result",
-    "selection": "Fiorentina to win",
-    "odds": 1.78,
-    "openOdds": 1.74,
-    "baseProb": 55.7,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.74
-  },
-  {
-    "id": "c45695f1811358f446d3279241687219",
-    "league": "NHL",
-    "kickoff": "2026-12-07T18:10:00Z",
-    "venue": "",
-    "home": "New York Islanders",
-    "away": "Colorado Avalanche",
+    "home": "Seattle Seahawks",
+    "away": "Dallas Cowboys",
     "market": "Moneyline",
-    "selection": "New York Islanders ML",
-    "odds": 2.4,
-    "openOdds": 2.28,
-    "baseProb": 41.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "ff0a8c2b49b00276753ddd05aeb56f7e",
-    "league": "NHL",
-    "kickoff": "2026-12-08T00:10:00Z",
-    "venue": "",
-    "home": "Tampa Bay Lightning",
-    "away": "Columbus Blue Jackets",
-    "market": "Moneyline",
-    "selection": "Columbus Blue Jackets ML",
-    "odds": 2.3,
-    "openOdds": 2.36,
-    "baseProb": 42.8,
+    "selection": "Dallas Cowboys ML",
+    "odds": 3.4,
+    "openOdds": 3.65,
+    "baseProb": 29.6,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
       "side": "away"
-    }
-  },
-  {
-    "id": "9d93c623423eec36efdac5ce24a6d018",
-    "league": "NHL",
-    "kickoff": "2026-12-08T00:10:00Z",
-    "venue": "",
-    "home": "New York Rangers",
-    "away": "New Jersey Devils",
-    "market": "Spread",
-    "selection": "New York Rangers +1.5",
-    "odds": 1.53,
-    "openOdds": 1.53,
-    "baseProb": 63.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
     },
-    "locked": true,
-    "publishedOdds": 1.53
-  },
-  {
-    "id": "573d9b8ae3e2f618032243b97266ea81",
-    "league": "NHL",
-    "kickoff": "2026-12-08T02:10:00Z",
-    "venue": "",
-    "home": "Vancouver Canucks",
-    "away": "Washington Capitals",
-    "market": "Moneyline",
-    "selection": "Vancouver Canucks ML",
-    "odds": 3.5,
-    "openOdds": 3.36,
-    "baseProb": 28.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-07T20:00:00Z",
-    "venue": "",
-    "home": "Sevilla",
-    "away": "Málaga",
-    "market": "Match result",
-    "selection": "Sevilla to win",
-    "odds": 1.5,
-    "openOdds": 1.51,
-    "baseProb": 66.3,
-    "baselineNote": "Consensus of 21 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
+    "weather": {
+      "tempF": 48.4,
+      "windMph": 13.3,
+      "precip": "None",
+      "roof": "open"
     },
-    "locked": true,
-    "publishedOdds": 1.51
+    "aiHomeProb": 73.7
   },
   {
     "id": "940d19d7badf9ce2d7ed05d9a8554024",
@@ -270,30 +149,110 @@
     }
   },
   {
-    "id": "0db4646c964ecdff19957373fe707546",
-    "league": "NFL",
-    "kickoff": "2026-12-08T01:15:00Z",
+    "id": "ff0a8c2b49b00276753ddd05aeb56f7e",
+    "league": "NHL",
+    "kickoff": "2026-12-08T00:10:00Z",
     "venue": "",
-    "home": "Seattle Seahawks",
-    "away": "Dallas Cowboys",
+    "home": "Tampa Bay Lightning",
+    "away": "Columbus Blue Jackets",
     "market": "Moneyline",
-    "selection": "Dallas Cowboys ML",
-    "odds": 3.4,
-    "openOdds": 3.65,
-    "baseProb": 29.6,
+    "selection": "Columbus Blue Jackets ML",
+    "odds": 2.3,
+    "openOdds": 2.36,
+    "baseProb": 42.8,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
       "side": "away"
+    }
+  },
+  {
+    "id": "9d93c623423eec36efdac5ce24a6d018",
+    "league": "NHL",
+    "kickoff": "2026-12-08T00:10:00Z",
+    "venue": "",
+    "home": "New York Rangers",
+    "away": "New Jersey Devils",
+    "market": "Spread",
+    "selection": "New York Rangers +1.5",
+    "odds": 1.53,
+    "openOdds": 1.53,
+    "baseProb": 63.4,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": 1.5
     },
-    "weather": {
-      "tempF": 48.4,
-      "windMph": 13.3,
-      "precip": "None",
-      "roof": "open"
+    "locked": true,
+    "publishedOdds": 1.53
+  },
+  {
+    "id": "573d9b8ae3e2f618032243b97266ea81",
+    "league": "NHL",
+    "kickoff": "2026-12-08T02:10:00Z",
+    "venue": "",
+    "home": "Vancouver Canucks",
+    "away": "Washington Capitals",
+    "market": "Moneyline",
+    "selection": "Vancouver Canucks ML",
+    "odds": 3.5,
+    "openOdds": 3.36,
+    "baseProb": 28.3,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "venue": "",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "market": "Match result",
+    "selection": "Sevilla to win",
+    "odds": 1.51,
+    "openOdds": 1.51,
+    "baseProb": 66.1,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
     },
-    "aiHomeProb": 73.7
+    "locked": true,
+    "publishedOdds": 1.51,
+    "live": true
+  },
+  {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "league": "SERIE A",
+    "kickoff": "2026-12-07T19:45:00Z",
+    "venue": "",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "market": "Match result",
+    "selection": "Fiorentina to win",
+    "odds": 1.74,
+    "openOdds": 1.74,
+    "baseProb": 57.6,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.74,
+    "live": true
   }
 ]
