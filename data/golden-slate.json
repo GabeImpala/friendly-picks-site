@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f|golden|h2h|home|",
+    "day": "2026-12-07",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-07T20:00:00Z",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "market": "Match result",
+    "selection": "Sevilla to win",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.5,
+    "prob": 66.3,
+    "ev": -0.006,
+    "edge": -0.4,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
