@@ -4530,5 +4530,16 @@
     "odds": 1.74,
     "prob": 57.6,
     "result": "W"
+  },
+  {
+    "id": "9d93c623423eec36efdac5ce24a6d018|spread|home|1.5",
+    "date": "2026-12-07",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "New Jersey Devils",
+    "selection": "New York Rangers +1.5",
+    "odds": 1.53,
+    "prob": 64.1,
+    "result": "L"
   }
 ]
