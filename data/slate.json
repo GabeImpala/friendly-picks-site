@@ -210,49 +210,5 @@
       "type": "h2h",
       "side": "home"
     }
-  },
-  {
-    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-07T20:00:00Z",
-    "venue": "",
-    "home": "Sevilla",
-    "away": "Málaga",
-    "market": "Match result",
-    "selection": "Sevilla to win",
-    "odds": 1.51,
-    "openOdds": 1.51,
-    "baseProb": 66.1,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.51,
-    "live": true
-  },
-  {
-    "id": "e14f8c52d44db0f33abb0c108145fb09",
-    "league": "SERIE A",
-    "kickoff": "2026-12-07T19:45:00Z",
-    "venue": "",
-    "home": "Fiorentina",
-    "away": "Cagliari",
-    "market": "Match result",
-    "selection": "Fiorentina to win",
-    "odds": 1.74,
-    "openOdds": 1.74,
-    "baseProb": 57.6,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.74,
-    "live": true
   }
 ]

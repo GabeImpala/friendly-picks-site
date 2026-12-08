@@ -489,5 +489,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f|golden|h2h|home|",
+    "date": "2026-12-07",
+    "league": "LA LIGA",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "selection": "Sevilla to win",
+    "odds": 1.5,
+    "prob": 66.3,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]

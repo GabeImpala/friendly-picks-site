@@ -4508,5 +4508,27 @@
     "odds": 1.74,
     "prob": 56.4,
     "result": "L"
+  },
+  {
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f|h2h|home|",
+    "date": "2026-12-07",
+    "league": "LA LIGA",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "selection": "Sevilla to win",
+    "odds": 1.51,
+    "prob": 66.1,
+    "result": "W"
+  },
+  {
+    "id": "e14f8c52d44db0f33abb0c108145fb09|h2h|home|",
+    "date": "2026-12-07",
+    "league": "SERIE A",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "selection": "Fiorentina to win",
+    "odds": 1.74,
+    "prob": 57.6,
+    "result": "W"
   }
 ]
