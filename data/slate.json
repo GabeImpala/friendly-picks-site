@@ -1,63 +1,29 @@
 [
   {
-    "id": "1d1338a5a4c07d81b0447543512eebc0",
-    "league": "NHL",
-    "kickoff": "2026-12-10T00:10:00Z",
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "league": "NFL",
+    "kickoff": "2026-12-11T01:15:00Z",
     "venue": "",
-    "home": "New Jersey Devils",
-    "away": "Detroit Red Wings",
+    "home": "New England Patriots",
+    "away": "Minnesota Vikings",
     "market": "Spread",
-    "selection": "New Jersey Devils -1.5",
-    "odds": 2.22,
-    "openOdds": 2.22,
-    "baseProb": 44,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "Minnesota Vikings -4.5",
+    "odds": 1.98,
+    "openOdds": 1.98,
+    "baseProb": 50.4,
+    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
-  },
-  {
-    "id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "league": "NHL",
-    "kickoff": "2026-12-10T00:40:00Z",
-    "venue": "",
-    "home": "Dallas Stars",
-    "away": "Toronto Maple Leafs",
-    "market": "Moneyline",
-    "selection": "Toronto Maple Leafs ML",
-    "odds": 2.65,
-    "openOdds": 2.65,
-    "baseProb": 37.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "9d1fd3f54c81ab258ef6e2ffb752b346",
-    "league": "NHL",
-    "kickoff": "2026-12-10T02:40:00Z",
-    "venue": "",
-    "home": "Los Angeles Kings",
-    "away": "San Jose Sharks",
-    "market": "Moneyline",
-    "selection": "San Jose Sharks ML",
-    "odds": 2.85,
-    "openOdds": 2.8,
-    "baseProb": 34.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
+      "side": "away",
+      "line": -4.5
+    },
+    "weather": {
+      "tempF": 39.4,
+      "windMph": 3.8,
+      "precip": "None",
+      "roof": "open"
     }
   },
   {
@@ -183,30 +149,64 @@
     }
   },
   {
-    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
-    "league": "NFL",
-    "kickoff": "2026-12-11T01:15:00Z",
+    "id": "1d1338a5a4c07d81b0447543512eebc0",
+    "league": "NHL",
+    "kickoff": "2026-12-10T00:10:00Z",
     "venue": "",
-    "home": "New England Patriots",
-    "away": "Minnesota Vikings",
+    "home": "New Jersey Devils",
+    "away": "Detroit Red Wings",
     "market": "Spread",
-    "selection": "Minnesota Vikings -4.5",
-    "odds": 1.98,
-    "openOdds": 1.98,
-    "baseProb": 50.4,
-    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "New Jersey Devils -1.5",
+    "odds": 2.22,
+    "openOdds": 2.22,
+    "baseProb": 44,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "spread",
-      "side": "away",
-      "line": -4.5
-    },
-    "weather": {
-      "tempF": 39.4,
-      "windMph": 3.8,
-      "precip": "None",
-      "roof": "open"
+      "side": "home",
+      "line": -1.5
+    }
+  },
+  {
+    "id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "league": "NHL",
+    "kickoff": "2026-12-10T00:40:00Z",
+    "venue": "",
+    "home": "Dallas Stars",
+    "away": "Toronto Maple Leafs",
+    "market": "Moneyline",
+    "selection": "Toronto Maple Leafs ML",
+    "odds": 2.65,
+    "openOdds": 2.65,
+    "baseProb": 37.2,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
+    "id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "league": "NHL",
+    "kickoff": "2026-12-10T02:40:00Z",
+    "venue": "",
+    "home": "Los Angeles Kings",
+    "away": "San Jose Sharks",
+    "market": "Moneyline",
+    "selection": "San Jose Sharks ML",
+    "odds": 2.85,
+    "openOdds": 2.8,
+    "baseProb": 34.4,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
     }
   }
 ]
