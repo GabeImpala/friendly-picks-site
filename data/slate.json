@@ -6,17 +6,18 @@
     "venue": "",
     "home": "New Jersey Devils",
     "away": "Detroit Red Wings",
-    "market": "Moneyline",
-    "selection": "Detroit Red Wings ML",
-    "odds": 2.87,
-    "openOdds": 2.87,
-    "baseProb": 34.2,
+    "market": "Spread",
+    "selection": "New Jersey Devils -1.5",
+    "odds": 2.22,
+    "openOdds": 2.22,
+    "baseProb": 44,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "h2h",
-      "side": "away"
+      "type": "spread",
+      "side": "home",
+      "line": -1.5
     }
   },
   {
@@ -30,7 +31,7 @@
     "selection": "Toronto Maple Leafs ML",
     "odds": 2.65,
     "openOdds": 2.65,
-    "baseProb": 37.6,
+    "baseProb": 37.2,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
@@ -48,15 +49,164 @@
     "away": "San Jose Sharks",
     "market": "Moneyline",
     "selection": "San Jose Sharks ML",
-    "odds": 2.8,
+    "odds": 2.85,
     "openOdds": 2.8,
-    "baseProb": 35.4,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "baseProb": 34.4,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
       "side": "away"
+    }
+  },
+  {
+    "id": "9cfc9baa9752f981c0113b26b79b944b",
+    "league": "NBA",
+    "kickoff": "2026-12-11T00:10:00Z",
+    "venue": "",
+    "home": "Charlotte Hornets",
+    "away": "New York Knicks",
+    "market": "Spread",
+    "selection": "Charlotte Hornets +5.5",
+    "odds": 1.99,
+    "openOdds": 1.99,
+    "baseProb": 49,
+    "baselineNote": "Consensus of 6 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": 5.5
+    }
+  },
+  {
+    "id": "97c753cd144d320869fe16855811442c",
+    "league": "NBA",
+    "kickoff": "2026-12-11T00:10:00Z",
+    "venue": "",
+    "home": "Washington Wizards",
+    "away": "Indiana Pacers",
+    "market": "Moneyline",
+    "selection": "Washington Wizards ML",
+    "odds": 2.6,
+    "openOdds": 2.6,
+    "baseProb": 37.9,
+    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
+    "id": "b7805ab7469f9b223ebcc6617187b894",
+    "league": "NBA",
+    "kickoff": "2026-12-11T00:40:00Z",
+    "venue": "",
+    "home": "Brooklyn Nets",
+    "away": "New Orleans Pelicans",
+    "market": "Moneyline",
+    "selection": "New Orleans Pelicans ML",
+    "odds": 2.02,
+    "openOdds": 2.02,
+    "baseProb": 48.5,
+    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
+    "id": "88c22bc043ecfdd25c812ef826078964",
+    "league": "NBA",
+    "kickoff": "2026-12-11T02:10:00Z",
+    "venue": "",
+    "home": "Phoenix Suns",
+    "away": "Oklahoma City Thunder",
+    "market": "Moneyline",
+    "selection": "Phoenix Suns ML",
+    "odds": 2.3,
+    "openOdds": 2.3,
+    "baseProb": 42.8,
+    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
+    "id": "34ff61dda661c447d568b9cfa765c26d",
+    "league": "NBA",
+    "kickoff": "2026-12-11T03:40:00Z",
+    "venue": "",
+    "home": "Los Angeles Clippers",
+    "away": "Houston Rockets",
+    "market": "Moneyline",
+    "selection": "Los Angeles Clippers ML",
+    "odds": 4.15,
+    "openOdds": 4.15,
+    "baseProb": 23.9,
+    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
+    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+    "league": "NBA",
+    "kickoff": "2026-12-12T01:10:00Z",
+    "venue": "",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "market": "Spread",
+    "selection": "Boston Celtics +2.5",
+    "odds": 1.99,
+    "openOdds": 1.99,
+    "baseProb": 49,
+    "baselineNote": "Consensus of 6 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": 2.5
+    }
+  },
+  {
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "league": "NFL",
+    "kickoff": "2026-12-11T01:15:00Z",
+    "venue": "",
+    "home": "New England Patriots",
+    "away": "Minnesota Vikings",
+    "market": "Spread",
+    "selection": "Minnesota Vikings -4.5",
+    "odds": 1.98,
+    "openOdds": 1.98,
+    "baseProb": 50.4,
+    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "away",
+      "line": -4.5
+    },
+    "weather": {
+      "tempF": 39.4,
+      "windMph": 3.8,
+      "precip": "None",
+      "roof": "open"
     }
   }
 ]
