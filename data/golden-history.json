@@ -503,5 +503,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "a9d633ad4335af2e4abfae217304bf20|golden|spread|away|1.5",
+    "date": "2026-12-08",
+    "league": "NHL",
+    "home": "Winnipeg Jets",
+    "away": "Philadelphia Flyers",
+    "selection": "Philadelphia Flyers +1.5",
+    "odds": 1.47,
+    "prob": 66.3,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]

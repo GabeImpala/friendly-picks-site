@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-09T00:55:07.792Z",
+  "updatedAt": "2026-12-09T03:00:23.163Z",
   "modelVersion": "heuristic-v0",
   "timezone": "America/Chicago",
   "fullRunAt": "2026-12-09T00:55:07.792Z",
   "notice": "Experimental model. The factor weights are simple rules that have not been tested against past results.",
   "creditsRemaining": 348,
   "info": [
-    "This run could spend up to 21 credits (329 left this cycle).",
-    "NFL: no games in the next 36 hours, no credits used.",
-    "LA LIGA: no games in the next 36 hours, no credits used.",
-    "SERIE A: no games in the next 36 hours, no credits used.",
-    "Used 6 credits this run."
+    "This run could spend up to 21 credits (323 left this cycle).",
+    "Settle-only run: skipped fetching new odds.",
+    "Used 0 credits this run."
   ]
 }
