@@ -4574,5 +4574,16 @@
     "odds": 1.5,
     "prob": 65.8,
     "result": "W"
+  },
+  {
+    "id": "5a63a7925601135e1eca6f91ec27cda6|spread|away|1.5",
+    "date": "2026-12-08",
+    "league": "NHL",
+    "home": "San Jose Sharks",
+    "away": "Seattle Kraken",
+    "selection": "Seattle Kraken +1.5",
+    "odds": 1.53,
+    "prob": 64.3,
+    "result": "W"
   }
 ]

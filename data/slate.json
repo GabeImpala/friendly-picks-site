@@ -1,26 +1,5 @@
 [
   {
-    "id": "5a63a7925601135e1eca6f91ec27cda6",
-    "league": "NHL",
-    "kickoff": "2026-12-09T03:10:00Z",
-    "venue": "",
-    "home": "San Jose Sharks",
-    "away": "Seattle Kraken",
-    "market": "Spread",
-    "selection": "Seattle Kraken +1.5",
-    "odds": 1.53,
-    "openOdds": 1.48,
-    "baseProb": 64.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    }
-  },
-  {
     "id": "1d1338a5a4c07d81b0447543512eebc0",
     "league": "NHL",
     "kickoff": "2026-12-10T00:10:00Z",
