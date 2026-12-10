@@ -1,5 +1,32 @@
 [
   {
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "league": "NFL",
+    "kickoff": "2026-12-11T01:15:00Z",
+    "venue": "",
+    "home": "New England Patriots",
+    "away": "Minnesota Vikings",
+    "market": "Moneyline",
+    "selection": "New England Patriots ML",
+    "odds": 3.05,
+    "openOdds": 2.95,
+    "baseProb": 32.7,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "weather": {
+      "tempF": 39,
+      "windMph": 4.6,
+      "precip": "None",
+      "roof": "open"
+    },
+    "aiHomeProb": 54.2
+  },
+  {
     "id": "9cfc9baa9752f981c0113b26b79b944b",
     "league": "NBA",
     "kickoff": "2026-12-11T00:10:00Z",
@@ -508,32 +535,5 @@
       "type": "h2h",
       "side": "away"
     }
-  },
-  {
-    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
-    "league": "NFL",
-    "kickoff": "2026-12-11T01:15:00Z",
-    "venue": "",
-    "home": "New England Patriots",
-    "away": "Minnesota Vikings",
-    "market": "Moneyline",
-    "selection": "New England Patriots ML",
-    "odds": 3.05,
-    "openOdds": 2.95,
-    "baseProb": 32.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "weather": {
-      "tempF": 39,
-      "windMph": 4.6,
-      "precip": "None",
-      "roof": "open"
-    },
-    "aiHomeProb": 54.2
   }
 ]
