@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "027ce7222f959cf0edd896132754de3b|golden|spread|home|1.5",
+    "day": "2026-12-10",
+    "league": "NHL",
+    "kickoff": "2026-12-11T00:10:00Z",
+    "home": "Buffalo Sabres",
+    "away": "Edmonton Oilers",
+    "market": "Spread",
+    "selection": "Buffalo Sabres +1.5",
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": 1.5
+    },
+    "odds": 1.45,
+    "prob": 67.9,
+    "ev": -0.015,
+    "edge": -1.1,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
