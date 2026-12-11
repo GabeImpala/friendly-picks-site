@@ -4585,5 +4585,38 @@
     "odds": 1.53,
     "prob": 64.3,
     "result": "W"
+  },
+  {
+    "id": "027ce7222f959cf0edd896132754de3b|spread|home|1.5",
+    "date": "2026-12-10",
+    "league": "NHL",
+    "home": "Buffalo Sabres",
+    "away": "Edmonton Oilers",
+    "selection": "Buffalo Sabres +1.5",
+    "odds": 1.44,
+    "prob": 68.6,
+    "result": "L"
+  },
+  {
+    "id": "75b087a69cf460a1ba455cafe487b7d9|spread|away|1.5",
+    "date": "2026-12-10",
+    "league": "NHL",
+    "home": "Ottawa Senators",
+    "away": "Vegas Golden Knights",
+    "selection": "Vegas Golden Knights +1.5",
+    "odds": 1.45,
+    "prob": 67.8,
+    "result": "L"
+  },
+  {
+    "id": "97c753cd144d320869fe16855811442c|h2h|away|",
+    "date": "2026-12-10",
+    "league": "NBA",
+    "home": "Washington Wizards",
+    "away": "Indiana Pacers",
+    "selection": "Indiana Pacers ML",
+    "odds": 1.56,
+    "prob": 62.9,
+    "result": "L"
   }
 ]

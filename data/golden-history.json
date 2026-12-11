@@ -517,5 +517,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "027ce7222f959cf0edd896132754de3b|golden|spread|home|1.5",
+    "date": "2026-12-10",
+    "league": "NHL",
+    "home": "Buffalo Sabres",
+    "away": "Edmonton Oilers",
+    "selection": "Buffalo Sabres +1.5",
+    "odds": 1.45,
+    "prob": 67.9,
+    "result": "L",
+    "models": [
+      "rules"
+    ]
   }
 ]
