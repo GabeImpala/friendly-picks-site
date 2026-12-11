@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1b63a3566be0565c98f62582f98a34e3|golden|total|under|3.5",
+    "day": "2026-12-11",
+    "league": "SERIE A",
+    "kickoff": "2026-12-11T19:45:00Z",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "market": "Total",
+    "selection": "Under 3.5 goals",
+    "bet": {
+      "type": "total",
+      "side": "under",
+      "line": 3.5
+    },
+    "odds": 1.68,
+    "prob": 59.4,
+    "ev": -0.002,
+    "edge": -0.1,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
