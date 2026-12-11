@@ -6338,5 +6338,164 @@
     "publishedAt": "2026-12-08T15:15:20.968Z",
     "result": "L",
     "settledAt": "2026-12-09T06:00:28.477Z"
+  },
+  {
+    "day": "2026-12-10",
+    "legs": [
+      {
+        "eventId": "027ce7222f959cf0edd896132754de3b",
+        "league": "NHL",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "Buffalo Sabres",
+        "away": "Edmonton Oilers",
+        "market": "Spread",
+        "selection": "Buffalo Sabres +1.5",
+        "odds": 1.45,
+        "prob": 67.9,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 1,
+        "awayScore": 3,
+        "result": "L"
+      },
+      {
+        "eventId": "75b087a69cf460a1ba455cafe487b7d9",
+        "league": "NHL",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "Ottawa Senators",
+        "away": "Vegas Golden Knights",
+        "market": "Spread",
+        "selection": "Vegas Golden Knights +1.5",
+        "odds": 1.43,
+        "prob": 67.5,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 5,
+        "awayScore": 2,
+        "result": "L"
+      },
+      {
+        "eventId": "2710c71fe10ea21bfbc69e8c247a63fb",
+        "league": "NHL",
+        "kickoff": "2026-12-11T02:10:00Z",
+        "home": "Utah Mammoth",
+        "away": "St Louis Blues",
+        "market": "Spread",
+        "selection": "St Louis Blues +1.5",
+        "odds": 1.53,
+        "prob": 64.8,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 3,
+        "awayScore": 1,
+        "result": "L"
+      },
+      {
+        "eventId": "97c753cd144d320869fe16855811442c",
+        "league": "NBA",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "Washington Wizards",
+        "away": "Indiana Pacers",
+        "market": "Moneyline",
+        "selection": "Indiana Pacers ML",
+        "odds": 1.56,
+        "prob": 62.9,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 106,
+        "awayScore": 105,
+        "result": "L"
+      },
+      {
+        "eventId": "35dddd31c396b6cd5573b92259be43a0",
+        "league": "NHL",
+        "kickoff": "2026-12-11T02:40:00Z",
+        "home": "Seattle Kraken",
+        "away": "Washington Capitals",
+        "market": "Moneyline",
+        "selection": "Washington Capitals ML",
+        "odds": 1.59,
+        "prob": 62.4,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 3,
+        "awayScore": 6,
+        "result": "W"
+      },
+      {
+        "eventId": "b62920451369fd2629189d8714720a53",
+        "league": "NHL",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "Florida Panthers",
+        "away": "Pittsburgh Penguins",
+        "market": "Moneyline",
+        "selection": "Florida Panthers ML",
+        "odds": 1.59,
+        "prob": 62.3,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 2,
+        "awayScore": 0,
+        "result": "W"
+      },
+      {
+        "eventId": "fdc77c491b14b9cce2d565849c6b7bf9",
+        "league": "NHL",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "Montréal Canadiens",
+        "away": "Anaheim Ducks",
+        "market": "Spread",
+        "selection": "Anaheim Ducks +1.5",
+        "odds": 1.61,
+        "prob": 61.5,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 3,
+        "awayScore": 4,
+        "result": "W"
+      },
+      {
+        "eventId": "f5f6ac810876c8f95af2db0717fdce20",
+        "league": "NHL",
+        "kickoff": "2026-12-11T00:10:00Z",
+        "home": "New York Islanders",
+        "away": "Calgary Flames",
+        "market": "Spread",
+        "selection": "Calgary Flames +1.5",
+        "odds": 1.61,
+        "prob": 61.3,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      }
+    ],
+    "odds": 32.431427843512694,
+    "hitChance": 2.74,
+    "publishedAt": "2026-12-10T15:15:18.684Z",
+    "result": "L",
+    "settledAt": "2026-12-11T06:00:28.698Z"
   }
 ]
