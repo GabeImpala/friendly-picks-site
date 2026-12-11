@@ -1,214 +1,22 @@
 [
   {
-    "id": "1b63a3566be0565c98f62582f98a34e3",
-    "league": "SERIE A",
-    "kickoff": "2026-12-11T19:45:00Z",
+    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+    "league": "NBA",
+    "kickoff": "2026-12-12T01:10:00Z",
     "venue": "",
-    "home": "Udinese",
-    "away": "Frosinone",
-    "market": "Total",
-    "selection": "Under 3.5 goals",
-    "odds": 1.6,
-    "openOdds": 1.74,
-    "baseProb": 59.6,
-    "baselineNote": "Consensus of 6 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 3.5
-    },
-    "locked": true,
-    "publishedOdds": 1.74
-  },
-  {
-    "id": "e7d99229906cb5415e41b96f3e1319bc",
-    "league": "SERIE A",
-    "kickoff": "2026-12-12T14:00:00Z",
-    "venue": "",
-    "home": "Cagliari",
-    "away": "Venezia",
-    "market": "Match result",
-    "selection": "Cagliari to win",
-    "odds": 2.82,
-    "openOdds": 2.84,
-    "baseProb": 36.4,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "56d607f7a2c1f59158ac8ebddcad0d49",
-    "league": "SERIE A",
-    "kickoff": "2026-12-12T17:00:00Z",
-    "venue": "",
-    "home": "Lecce",
-    "away": "Sassuolo",
-    "market": "Match result",
-    "selection": "Draw",
-    "odds": 3.65,
-    "openOdds": 3.65,
-    "baseProb": 27.8,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "draw"
-    }
-  },
-  {
-    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-    "league": "SERIE A",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "venue": "",
-    "home": "Como",
-    "away": "Bologna",
-    "market": "Match result",
-    "selection": "Como to win",
-    "odds": 1.68,
-    "openOdds": 1.64,
-    "baseProb": 59.9,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.64
-  },
-  {
-    "id": "e13b3fcbc90c658c72551d15ac24dbff",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T11:30:00Z",
-    "venue": "",
-    "home": "Lazio",
-    "away": "AS Roma",
-    "market": "Total",
-    "selection": "Over 2.5 goals",
-    "odds": 1.71,
-    "openOdds": 1.71,
-    "baseProb": 58.8,
-    "baselineNote": "Consensus of 10 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 2.5
-    },
-    "locked": true,
-    "publishedOdds": 1.71
-  },
-  {
-    "id": "e13b3fcbc90c658c72551d15ac24dbff",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T11:30:00Z",
-    "venue": "",
-    "home": "Lazio",
-    "away": "AS Roma",
-    "market": "Match result",
-    "selection": "Lazio to win",
-    "odds": 3.85,
-    "openOdds": 3.85,
-    "baseProb": 27.2,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 3.85,
-    "role": "upset"
-  },
-  {
-    "id": "a58eaac8980a07528ed33f8cca1c581b",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T14:00:00Z",
-    "venue": "",
-    "home": "Inter Milan",
-    "away": "Torino",
-    "market": "Total",
-    "selection": "Over 3.5 goals",
-    "odds": 2.08,
-    "openOdds": 2.08,
-    "baseProb": 47.9,
-    "baselineNote": "Consensus of 14 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 3.5
-    }
-  },
-  {
-    "id": "f6f4ca507cfce97686f1805091e6e4d2",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T17:00:00Z",
-    "venue": "",
-    "home": "Parma",
-    "away": "Fiorentina",
-    "market": "Match result",
-    "selection": "Fiorentina to win",
-    "odds": 1.65,
-    "openOdds": 1.65,
-    "baseProb": 60.1,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "market": "Moneyline",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.79,
+    "openOdds": 1.72,
+    "baseProb": 55,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
       "side": "away"
-    }
-  },
-  {
-    "id": "39dfae8b536841370e74bd5579c9808b",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T19:45:00Z",
-    "venue": "",
-    "home": "Napoli",
-    "away": "AC Milan",
-    "market": "Match result",
-    "selection": "AC Milan to win",
-    "odds": 3.3,
-    "openOdds": 3.35,
-    "baseProb": 30.6,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-11T20:00:00Z",
-    "venue": "",
-    "home": "Elche CF",
-    "away": "Sevilla",
-    "market": "Match result",
-    "selection": "Elche CF to win",
-    "odds": 4.2,
-    "openOdds": 4.2,
-    "baseProb": 24,
-    "baselineNote": "Consensus of 21 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
     }
   },
   {
@@ -381,6 +189,175 @@
     }
   },
   {
+    "id": "e7d99229906cb5415e41b96f3e1319bc",
+    "league": "SERIE A",
+    "kickoff": "2026-12-12T14:00:00Z",
+    "venue": "",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "market": "Match result",
+    "selection": "Cagliari to win",
+    "odds": 2.82,
+    "openOdds": 2.84,
+    "baseProb": 36.4,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
+    "id": "56d607f7a2c1f59158ac8ebddcad0d49",
+    "league": "SERIE A",
+    "kickoff": "2026-12-12T17:00:00Z",
+    "venue": "",
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "market": "Match result",
+    "selection": "Draw",
+    "odds": 3.65,
+    "openOdds": 3.65,
+    "baseProb": 27.8,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "draw"
+    }
+  },
+  {
+    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "league": "SERIE A",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "venue": "",
+    "home": "Como",
+    "away": "Bologna",
+    "market": "Match result",
+    "selection": "Como to win",
+    "odds": 1.68,
+    "openOdds": 1.64,
+    "baseProb": 59.9,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.64
+  },
+  {
+    "id": "e13b3fcbc90c658c72551d15ac24dbff",
+    "league": "SERIE A",
+    "kickoff": "2026-12-13T11:30:00Z",
+    "venue": "",
+    "home": "Lazio",
+    "away": "AS Roma",
+    "market": "Total",
+    "selection": "Over 2.5 goals",
+    "odds": 1.71,
+    "openOdds": 1.71,
+    "baseProb": 58.8,
+    "baselineNote": "Consensus of 10 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 2.5
+    },
+    "locked": true,
+    "publishedOdds": 1.71
+  },
+  {
+    "id": "e13b3fcbc90c658c72551d15ac24dbff",
+    "league": "SERIE A",
+    "kickoff": "2026-12-13T11:30:00Z",
+    "venue": "",
+    "home": "Lazio",
+    "away": "AS Roma",
+    "market": "Match result",
+    "selection": "Lazio to win",
+    "odds": 3.85,
+    "openOdds": 3.85,
+    "baseProb": 27.2,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 3.85,
+    "role": "upset"
+  },
+  {
+    "id": "a58eaac8980a07528ed33f8cca1c581b",
+    "league": "SERIE A",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "venue": "",
+    "home": "Inter Milan",
+    "away": "Torino",
+    "market": "Total",
+    "selection": "Over 3.5 goals",
+    "odds": 2.08,
+    "openOdds": 2.08,
+    "baseProb": 47.9,
+    "baselineNote": "Consensus of 14 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 3.5
+    }
+  },
+  {
+    "id": "f6f4ca507cfce97686f1805091e6e4d2",
+    "league": "SERIE A",
+    "kickoff": "2026-12-13T17:00:00Z",
+    "venue": "",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "market": "Match result",
+    "selection": "Fiorentina to win",
+    "odds": 1.65,
+    "openOdds": 1.65,
+    "baseProb": 60.1,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
+    "id": "39dfae8b536841370e74bd5579c9808b",
+    "league": "SERIE A",
+    "kickoff": "2026-12-13T19:45:00Z",
+    "venue": "",
+    "home": "Napoli",
+    "away": "AC Milan",
+    "market": "Match result",
+    "selection": "AC Milan to win",
+    "odds": 3.3,
+    "openOdds": 3.35,
+    "baseProb": 30.6,
+    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
     "id": "4563ee054876f9ae7b70e88f7c86041f",
     "league": "NHL",
     "kickoff": "2026-12-12T00:10:00Z",
@@ -463,23 +440,26 @@
     }
   },
   {
-    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-    "league": "NBA",
-    "kickoff": "2026-12-12T01:10:00Z",
+    "id": "1b63a3566be0565c98f62582f98a34e3",
+    "league": "SERIE A",
+    "kickoff": "2026-12-11T19:45:00Z",
     "venue": "",
-    "home": "Boston Celtics",
-    "away": "San Antonio Spurs",
-    "market": "Moneyline",
-    "selection": "San Antonio Spurs ML",
-    "odds": 1.79,
-    "openOdds": 1.72,
-    "baseProb": 55,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "market": "Total",
+    "selection": "Under 3.5 goals",
+    "odds": 1.74,
+    "openOdds": 1.74,
+    "baseProb": 58.1,
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
+      "type": "total",
+      "side": "under",
+      "line": 3.5
+    },
+    "locked": true,
+    "publishedOdds": 1.74,
+    "live": true
   }
 ]
