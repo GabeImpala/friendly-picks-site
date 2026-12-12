@@ -566,28 +566,6 @@
     }
   },
   {
-    "id": "52a005e23716872fc40b6471bdfcc80f",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-12T20:00:00Z",
-    "venue": "",
-    "home": "Real Betis",
-    "away": "Real Racing Club de Santander",
-    "market": "Match result",
-    "selection": "Real Betis to win",
-    "odds": 1.5,
-    "openOdds": 1.47,
-    "baseProb": 65,
-    "baselineNote": "Consensus of 17 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.47
-  },
-  {
     "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
     "league": "LA LIGA",
     "kickoff": "2026-12-13T13:00:00Z",
@@ -693,28 +671,6 @@
       "side": "over",
       "line": 2.5
     }
-  },
-  {
-    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-    "league": "SERIE A",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "venue": "",
-    "home": "Como",
-    "away": "Bologna",
-    "market": "Match result",
-    "selection": "Como to win",
-    "odds": 1.63,
-    "openOdds": 1.64,
-    "baseProb": 60.4,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.64
   },
   {
     "id": "e13b3fcbc90c658c72551d15ac24dbff",
@@ -867,47 +823,6 @@
     },
     "locked": true,
     "publishedOdds": 1.48
-  },
-  {
-    "id": "a3066dd507a75c9412afe7c8c369591b",
-    "league": "NHL",
-    "kickoff": "2026-12-12T20:40:00Z",
-    "venue": "",
-    "home": "Minnesota Wild",
-    "away": "Winnipeg Jets",
-    "market": "Moneyline",
-    "selection": "Winnipeg Jets ML",
-    "odds": 2.75,
-    "openOdds": 2.71,
-    "baseProb": 35.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "841609ac3b663bebe3c992a14ad278a8",
-    "league": "NHL",
-    "kickoff": "2026-12-12T20:40:00Z",
-    "venue": "",
-    "home": "Tampa Bay Lightning",
-    "away": "Pittsburgh Penguins",
-    "market": "Spread",
-    "selection": "Tampa Bay Lightning -1.5",
-    "odds": 2.72,
-    "openOdds": 2.7,
-    "baseProb": 36.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
   },
   {
     "id": "1b921c60ae6a78a7f450f633028c2b4d",
@@ -1097,26 +1012,47 @@
     }
   },
   {
-    "id": "25ac7d975297fc5f07966b2e275c18df",
-    "league": "NHL",
-    "kickoff": "2026-12-12T18:10:00Z",
+    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "league": "SERIE A",
+    "kickoff": "2026-12-12T19:45:00Z",
     "venue": "",
-    "home": "Columbus Blue Jackets",
-    "away": "Montréal Canadiens",
-    "market": "Spread",
-    "selection": "Columbus Blue Jackets +1.5",
-    "odds": 1.45,
-    "openOdds": 1.45,
-    "baseProb": 68.3,
+    "home": "Como",
+    "away": "Bologna",
+    "market": "Match result",
+    "selection": "Como to win",
+    "odds": 1.64,
+    "openOdds": 1.64,
+    "baseProb": 60.2,
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
+      "type": "h2h",
+      "side": "home"
     },
     "locked": true,
-    "publishedOdds": 1.45,
+    "publishedOdds": 1.64,
+    "live": true
+  },
+  {
+    "id": "52a005e23716872fc40b6471bdfcc80f",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-12T20:00:00Z",
+    "venue": "",
+    "home": "Real Betis",
+    "away": "Real Racing Club de Santander",
+    "market": "Match result",
+    "selection": "Real Betis to win",
+    "odds": 1.47,
+    "openOdds": 1.47,
+    "baseProb": 67.9,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.47,
     "live": true
   }
 ]

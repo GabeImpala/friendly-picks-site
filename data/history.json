@@ -4662,5 +4662,16 @@
     "odds": 1.71,
     "prob": 57.7,
     "result": "W"
+  },
+  {
+    "id": "25ac7d975297fc5f07966b2e275c18df|spread|home|1.5",
+    "date": "2026-12-12",
+    "league": "NHL",
+    "home": "Columbus Blue Jackets",
+    "away": "Montréal Canadiens",
+    "selection": "Columbus Blue Jackets +1.5",
+    "odds": 1.45,
+    "prob": 68.3,
+    "result": "L"
   }
 ]
