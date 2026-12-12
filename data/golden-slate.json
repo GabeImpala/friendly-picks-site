@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "25ac7d975297fc5f07966b2e275c18df|golden|spread|home|1.5",
+    "day": "2026-12-12",
+    "league": "NHL",
+    "kickoff": "2026-12-12T18:10:00Z",
+    "home": "Columbus Blue Jackets",
+    "away": "Montréal Canadiens",
+    "market": "Spread",
+    "selection": "Columbus Blue Jackets +1.5",
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": 1.5
+    },
+    "odds": 1.45,
+    "prob": 68.3,
+    "ev": -0.01,
+    "edge": -0.7,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
