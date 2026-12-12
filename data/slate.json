@@ -336,47 +336,5 @@
       "type": "h2h",
       "side": "away"
     }
-  },
-  {
-    "id": "095c22fcdc6cd93b03694aac1bb73274",
-    "league": "NHL",
-    "kickoff": "2026-12-12T03:10:00Z",
-    "venue": "",
-    "home": "San Jose Sharks",
-    "away": "Los Angeles Kings",
-    "market": "Moneyline",
-    "selection": "San Jose Sharks ML",
-    "odds": 2.2,
-    "openOdds": 2.18,
-    "baseProb": 44.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-    "league": "NBA",
-    "kickoff": "2026-12-12T01:10:00Z",
-    "venue": "",
-    "home": "Boston Celtics",
-    "away": "San Antonio Spurs",
-    "market": "Moneyline",
-    "selection": "San Antonio Spurs ML",
-    "odds": 1.79,
-    "openOdds": 1.72,
-    "baseProb": 55,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.79,
-    "live": true
   }
 ]

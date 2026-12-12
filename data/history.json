@@ -4640,5 +4640,16 @@
     "odds": 1.67,
     "prob": 58.7,
     "result": "L"
+  },
+  {
+    "id": "dbacd94b21acb42d8ed42a76ed0f7a73|h2h|away|",
+    "date": "2026-12-11",
+    "league": "NBA",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.79,
+    "prob": 55,
+    "result": "L"
   }
 ]
