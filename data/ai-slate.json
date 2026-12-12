@@ -14,5 +14,21 @@
     "odds": 1.77,
     "prob": 69,
     "live": false
+  },
+  {
+    "id": "5185ace33aebc87d39074147940f2fa5|ai",
+    "eventId": "5185ace33aebc87d39074147940f2fa5",
+    "league": "NFL",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "home": "New York Jets",
+    "away": "Denver Broncos",
+    "selection": "Denver Broncos ML",
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "odds": 1.67,
+    "prob": 68.3,
+    "live": false
   }
 ]
