@@ -4629,5 +4629,16 @@
     "odds": 1.74,
     "prob": 58.1,
     "result": "L"
+  },
+  {
+    "id": "4563ee054876f9ae7b70e88f7c86041f|spread|away|1.5",
+    "date": "2026-12-11",
+    "league": "NHL",
+    "home": "Philadelphia Flyers",
+    "away": "Calgary Flames",
+    "selection": "Calgary Flames +1.5",
+    "odds": 1.67,
+    "prob": 58.7,
+    "result": "L"
   }
 ]

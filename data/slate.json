@@ -1,25 +1,5 @@
 [
   {
-    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-    "league": "NBA",
-    "kickoff": "2026-12-12T01:10:00Z",
-    "venue": "",
-    "home": "Boston Celtics",
-    "away": "San Antonio Spurs",
-    "market": "Moneyline",
-    "selection": "San Antonio Spurs ML",
-    "odds": 1.79,
-    "openOdds": 1.72,
-    "baseProb": 55,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
     "league": "LA LIGA",
     "kickoff": "2026-12-12T13:00:00Z",
@@ -358,68 +338,6 @@
     }
   },
   {
-    "id": "4563ee054876f9ae7b70e88f7c86041f",
-    "league": "NHL",
-    "kickoff": "2026-12-12T00:10:00Z",
-    "venue": "",
-    "home": "Philadelphia Flyers",
-    "away": "Calgary Flames",
-    "market": "Spread",
-    "selection": "Calgary Flames +1.5",
-    "odds": 1.67,
-    "openOdds": 1.63,
-    "baseProb": 58.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    }
-  },
-  {
-    "id": "c2118d4a94590da00a033fa52ad00cf5",
-    "league": "NHL",
-    "kickoff": "2026-12-12T00:10:00Z",
-    "venue": "",
-    "home": "Carolina Hurricanes",
-    "away": "New York Islanders",
-    "market": "Moneyline",
-    "selection": "New York Islanders ML",
-    "odds": 4.5,
-    "openOdds": 4.5,
-    "baseProb": 22.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "07afdff9a3d27435fe0f66e6b6c563e5",
-    "league": "NHL",
-    "kickoff": "2026-12-12T00:10:00Z",
-    "venue": "",
-    "home": "Detroit Red Wings",
-    "away": "New York Rangers",
-    "market": "Spread",
-    "selection": "Detroit Red Wings -1.5",
-    "odds": 3.24,
-    "openOdds": 3.26,
-    "baseProb": 30.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -1.5
-    }
-  },
-  {
     "id": "095c22fcdc6cd93b03694aac1bb73274",
     "league": "NHL",
     "kickoff": "2026-12-12T03:10:00Z",
@@ -438,5 +356,27 @@
       "type": "h2h",
       "side": "home"
     }
+  },
+  {
+    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+    "league": "NBA",
+    "kickoff": "2026-12-12T01:10:00Z",
+    "venue": "",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "market": "Moneyline",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.79,
+    "openOdds": 1.72,
+    "baseProb": 55,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "locked": true,
+    "publishedOdds": 1.79,
+    "live": true
   }
 ]
