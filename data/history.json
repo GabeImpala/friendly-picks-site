@@ -4651,5 +4651,16 @@
     "odds": 1.79,
     "prob": 55,
     "result": "L"
+  },
+  {
+    "id": "b98705db1a69c7166527803c3fb333fb|h2h|home|",
+    "date": "2026-12-12",
+    "league": "LA LIGA",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "selection": "Villarreal to win",
+    "odds": 1.71,
+    "prob": 57.7,
+    "result": "W"
   }
 ]
