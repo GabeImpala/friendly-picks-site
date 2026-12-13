@@ -4653,6 +4653,17 @@
     "result": "L"
   },
   {
+    "id": "2b8890e5bd604e0c0a81a306d2e26db5|h2h|home|",
+    "date": "2026-12-12",
+    "league": "SERIE A",
+    "home": "Como",
+    "away": "Bologna",
+    "selection": "Como to win",
+    "odds": 1.64,
+    "prob": 60.2,
+    "result": "W"
+  },
+  {
     "id": "b98705db1a69c7166527803c3fb333fb|h2h|home|",
     "date": "2026-12-12",
     "league": "LA LIGA",
@@ -4662,6 +4673,17 @@
     "odds": 1.71,
     "prob": 57.7,
     "result": "W"
+  },
+  {
+    "id": "52a005e23716872fc40b6471bdfcc80f|h2h|home|",
+    "date": "2026-12-12",
+    "league": "LA LIGA",
+    "home": "Real Betis",
+    "away": "Real Racing Club de Santander",
+    "selection": "Real Betis to win",
+    "odds": 1.47,
+    "prob": 67.9,
+    "result": "L"
   },
   {
     "id": "25ac7d975297fc5f07966b2e275c18df|spread|home|1.5",

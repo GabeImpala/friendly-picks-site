@@ -401,27 +401,6 @@
     "aiHomeProb": 73.1
   },
   {
-    "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
-    "league": "NBA",
-    "kickoff": "2026-12-12T22:10:00Z",
-    "venue": "",
-    "home": "Memphis Grizzlies",
-    "away": "Milwaukee Bucks",
-    "market": "Spread",
-    "selection": "Memphis Grizzlies -8.5",
-    "odds": 1.99,
-    "openOdds": 1.99,
-    "baseProb": 49.5,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -8.5
-    }
-  },
-  {
     "id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
     "league": "NBA",
     "kickoff": "2026-12-13T00:10:00Z",
@@ -1010,49 +989,5 @@
       "side": "home",
       "line": 1.5
     }
-  },
-  {
-    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-    "league": "SERIE A",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "venue": "",
-    "home": "Como",
-    "away": "Bologna",
-    "market": "Match result",
-    "selection": "Como to win",
-    "odds": 1.64,
-    "openOdds": 1.64,
-    "baseProb": 60.2,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.64,
-    "live": true
-  },
-  {
-    "id": "52a005e23716872fc40b6471bdfcc80f",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-12T20:00:00Z",
-    "venue": "",
-    "home": "Real Betis",
-    "away": "Real Racing Club de Santander",
-    "market": "Match result",
-    "selection": "Real Betis to win",
-    "odds": 1.47,
-    "openOdds": 1.47,
-    "baseProb": 67.9,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.47,
-    "live": true
   }
 ]
