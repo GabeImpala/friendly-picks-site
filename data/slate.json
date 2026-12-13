@@ -142,46 +142,6 @@
     "aiHomeProb": 73.1
   },
   {
-    "id": "e7d2881a1bd0c61f732933569147c0e1",
-    "league": "NBA",
-    "kickoff": "2026-12-13T20:10:00Z",
-    "venue": "",
-    "home": "Brooklyn Nets",
-    "away": "Boston Celtics",
-    "market": "Moneyline",
-    "selection": "Brooklyn Nets ML",
-    "odds": 3.67,
-    "openOdds": 3.65,
-    "baseProb": 26.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "61b7d7b7751ca34c201d398804342eea",
-    "league": "NBA",
-    "kickoff": "2026-12-13T20:40:00Z",
-    "venue": "",
-    "home": "Oklahoma City Thunder",
-    "away": "Toronto Raptors",
-    "market": "Moneyline",
-    "selection": "Toronto Raptors ML",
-    "odds": 2.66,
-    "openOdds": 2.58,
-    "baseProb": 36.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
     "id": "da1f721bc9aa6db90dd73d1f7796417b",
     "league": "NBA",
     "kickoff": "2026-12-13T22:10:00Z",
@@ -263,27 +223,6 @@
     }
   },
   {
-    "id": "b0e098cb07f4916a905fbc0863b15492",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-13T20:00:00Z",
-    "venue": "",
-    "home": "Real Madrid",
-    "away": "CA Osasuna",
-    "market": "Total",
-    "selection": "Over 3.5 goals",
-    "odds": 1.83,
-    "openOdds": 1.84,
-    "baseProb": 55.6,
-    "baselineNote": "Consensus of 10 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "over",
-      "line": 3.5
-    }
-  },
-  {
     "id": "1d1a2c119065ac2e071edcbb245bed65",
     "league": "LA LIGA",
     "kickoff": "2026-12-14T20:00:00Z",
@@ -302,26 +241,6 @@
       "type": "total",
       "side": "over",
       "line": 2.5
-    }
-  },
-  {
-    "id": "39dfae8b536841370e74bd5579c9808b",
-    "league": "SERIE A",
-    "kickoff": "2026-12-13T19:45:00Z",
-    "venue": "",
-    "home": "Napoli",
-    "away": "AC Milan",
-    "market": "Match result",
-    "selection": "AC Milan to win",
-    "odds": 3.5,
-    "openOdds": 3.35,
-    "baseProb": 28.9,
-    "baselineNote": "Consensus of 25 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
     }
   },
   {
@@ -435,28 +354,6 @@
     }
   },
   {
-    "id": "b3903b03cf419718be3c7cdb35cc803d",
-    "league": "LA LIGA",
-    "kickoff": "2026-12-13T17:30:00Z",
-    "venue": "",
-    "home": "Real Sociedad",
-    "away": "Getafe",
-    "market": "Match result",
-    "selection": "Real Sociedad to win",
-    "odds": 1.62,
-    "openOdds": 1.6,
-    "baseProb": 61.2,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.62,
-    "live": true
-  },
-  {
     "id": "bec99e2f2b4c80e345731d69ee38d831",
     "league": "NFL",
     "kickoff": "2026-12-13T18:00:00Z",
@@ -501,5 +398,28 @@
     "publishedOdds": 1.67,
     "live": true,
     "aiHomeProb": 31.7
+  },
+  {
+    "id": "b0e098cb07f4916a905fbc0863b15492",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-13T20:00:00Z",
+    "venue": "",
+    "home": "Real Madrid",
+    "away": "CA Osasuna",
+    "market": "Total",
+    "selection": "Over 3.5 goals",
+    "odds": 1.83,
+    "openOdds": 1.84,
+    "baseProb": 55.6,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 3.5
+    },
+    "locked": true,
+    "publishedOdds": 1.83,
+    "live": true
   }
 ]
