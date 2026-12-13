@@ -4706,5 +4706,27 @@
     "odds": 1.5,
     "prob": 66.2,
     "result": "W"
+  },
+  {
+    "id": "ce52f05acc97569d227181b0b9bc145d|h2h|home|",
+    "date": "2026-12-12",
+    "league": "NBA",
+    "home": "Philadelphia 76ers",
+    "away": "Orlando Magic",
+    "selection": "Philadelphia 76ers ML",
+    "odds": 1.75,
+    "prob": 56.9,
+    "result": "L"
+  },
+  {
+    "id": "2487a8e959551ef4e5f6ebdffddcf493|spread|away|1.5",
+    "date": "2026-12-12",
+    "league": "NHL",
+    "home": "Colorado Avalanche",
+    "away": "Washington Capitals",
+    "selection": "Washington Capitals +1.5",
+    "odds": 1.53,
+    "prob": 64.3,
+    "result": "W"
   }
 ]
