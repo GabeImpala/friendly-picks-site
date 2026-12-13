@@ -4695,5 +4695,16 @@
     "odds": 1.45,
     "prob": 68.3,
     "result": "L"
+  },
+  {
+    "id": "9b364c91baaa73e1c8f6e30294dcaf0e|spread|away|1.5",
+    "date": "2026-12-12",
+    "league": "NHL",
+    "home": "Ottawa Senators",
+    "away": "Edmonton Oilers",
+    "selection": "Edmonton Oilers +1.5",
+    "odds": 1.5,
+    "prob": 66.2,
+    "result": "W"
   }
 ]
