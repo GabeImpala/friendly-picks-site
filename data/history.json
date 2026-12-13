@@ -4708,6 +4708,17 @@
     "result": "W"
   },
   {
+    "id": "35922eac8c75252400466bad9209f15b|h2h|away|",
+    "date": "2026-12-12",
+    "league": "NBA",
+    "home": "Utah Jazz",
+    "away": "Denver Nuggets",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.51,
+    "prob": 65.8,
+    "result": "W"
+  },
+  {
     "id": "ce52f05acc97569d227181b0b9bc145d|h2h|home|",
     "date": "2026-12-12",
     "league": "NBA",
@@ -4727,6 +4738,17 @@
     "selection": "Washington Capitals +1.5",
     "odds": 1.53,
     "prob": 64.3,
+    "result": "W"
+  },
+  {
+    "id": "651812cd9f87fb995b4d36ecb9475ec6|spread|home|1.5",
+    "date": "2026-12-12",
+    "league": "NHL",
+    "home": "Seattle Kraken",
+    "away": "Nashville Predators",
+    "selection": "Seattle Kraken +1.5",
+    "odds": 1.59,
+    "prob": 62,
     "result": "W"
   }
 ]
