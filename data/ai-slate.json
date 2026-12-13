@@ -13,7 +13,7 @@
     },
     "odds": 1.77,
     "prob": 69,
-    "live": false
+    "live": true
   },
   {
     "id": "5185ace33aebc87d39074147940f2fa5|ai",
@@ -29,6 +29,6 @@
     },
     "odds": 1.67,
     "prob": 68.3,
-    "live": false
+    "live": true
   }
 ]

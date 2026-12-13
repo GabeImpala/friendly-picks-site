@@ -4772,5 +4772,27 @@
     "odds": 3.85,
     "prob": 27.2,
     "result": "W"
+  },
+  {
+    "id": "6bcb14fbbc5d27f1c5554eacb02fb46e|total|over|2.5",
+    "date": "2026-12-13",
+    "league": "LA LIGA",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "selection": "Over 2.5 goals",
+    "odds": 1.77,
+    "prob": 57.6,
+    "result": "W"
+  },
+  {
+    "id": "f6f4ca507cfce97686f1805091e6e4d2|h2h|away|",
+    "date": "2026-12-13",
+    "league": "SERIE A",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "selection": "Fiorentina to win",
+    "odds": 1.8,
+    "prob": 55,
+    "result": "L"
   }
 ]
