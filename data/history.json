@@ -4840,6 +4840,17 @@
     "result": "L"
   },
   {
+    "id": "276ad6717232798cfd35865859193bef|spread|home|1.5",
+    "date": "2026-12-13",
+    "league": "NHL",
+    "home": "St Louis Blues",
+    "away": "Tampa Bay Lightning",
+    "selection": "St Louis Blues +1.5",
+    "odds": 1.45,
+    "prob": 67.9,
+    "result": "L"
+  },
+  {
     "id": "b0e098cb07f4916a905fbc0863b15492|total|over|3.5",
     "date": "2026-12-13",
     "league": "LA LIGA",
