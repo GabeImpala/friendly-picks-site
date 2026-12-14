@@ -4796,6 +4796,28 @@
     "result": "W"
   },
   {
+    "id": "bec99e2f2b4c80e345731d69ee38d831|h2h|home|",
+    "date": "2026-12-13",
+    "league": "NFL",
+    "home": "Baltimore Ravens",
+    "away": "Tampa Bay Buccaneers",
+    "selection": "Baltimore Ravens ML",
+    "odds": 1.77,
+    "prob": 55.4,
+    "result": "L"
+  },
+  {
+    "id": "5185ace33aebc87d39074147940f2fa5|h2h|away|",
+    "date": "2026-12-13",
+    "league": "NFL",
+    "home": "New York Jets",
+    "away": "Denver Broncos",
+    "selection": "Denver Broncos ML",
+    "odds": 1.67,
+    "prob": 58.9,
+    "result": "W"
+  },
+  {
     "id": "f6f4ca507cfce97686f1805091e6e4d2|h2h|away|",
     "date": "2026-12-13",
     "league": "SERIE A",
@@ -4805,5 +4827,16 @@
     "odds": 1.8,
     "prob": 55,
     "result": "L"
+  },
+  {
+    "id": "b0e098cb07f4916a905fbc0863b15492|total|over|3.5",
+    "date": "2026-12-13",
+    "league": "LA LIGA",
+    "home": "Real Madrid",
+    "away": "CA Osasuna",
+    "selection": "Over 3.5 goals",
+    "odds": 1.83,
+    "prob": 55.6,
+    "result": "W"
   }
 ]
