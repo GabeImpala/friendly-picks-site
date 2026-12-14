@@ -4818,6 +4818,17 @@
     "result": "W"
   },
   {
+    "id": "c35f76b7aad73245afb8028e7cd16eac|spread|away|1.5",
+    "date": "2026-12-13",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "Columbus Blue Jackets",
+    "selection": "Columbus Blue Jackets +1.5",
+    "odds": 1.5,
+    "prob": 65.5,
+    "result": "W"
+  },
+  {
     "id": "f6f4ca507cfce97686f1805091e6e4d2|h2h|away|",
     "date": "2026-12-13",
     "league": "SERIE A",
