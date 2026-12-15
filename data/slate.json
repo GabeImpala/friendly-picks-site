@@ -354,27 +354,5 @@
       "side": "away"
     },
     "role": "upset"
-  },
-  {
-    "id": "69e8360e54f526b39c6a48eb5082592d",
-    "league": "SERIE A",
-    "kickoff": "2026-12-14T19:45:00Z",
-    "venue": "",
-    "home": "Juventus",
-    "away": "Monza",
-    "market": "Match result",
-    "selection": "Juventus to win",
-    "odds": 1.48,
-    "openOdds": 1.48,
-    "baseProb": 67.5,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.48,
-    "live": true
   }
 ]

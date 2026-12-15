@@ -4882,5 +4882,16 @@
     "odds": 1.76,
     "prob": 55.8,
     "result": "W"
+  },
+  {
+    "id": "69e8360e54f526b39c6a48eb5082592d|h2h|home|",
+    "date": "2026-12-14",
+    "league": "SERIE A",
+    "home": "Juventus",
+    "away": "Monza",
+    "selection": "Juventus to win",
+    "odds": 1.48,
+    "prob": 67.5,
+    "result": "L"
   }
 ]
