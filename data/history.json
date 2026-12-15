@@ -4893,5 +4893,16 @@
     "odds": 1.48,
     "prob": 67.5,
     "result": "L"
+  },
+  {
+    "id": "c4649c4ee56efffa22f0aad2beac71dc|spread|home|1.5",
+    "date": "2026-12-14",
+    "league": "NHL",
+    "home": "Philadelphia Flyers",
+    "away": "Florida Panthers",
+    "selection": "Philadelphia Flyers +1.5",
+    "odds": 1.48,
+    "prob": 66.7,
+    "result": "W"
   }
 ]
