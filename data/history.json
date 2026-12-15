@@ -4904,5 +4904,38 @@
     "odds": 1.48,
     "prob": 66.7,
     "result": "W"
+  },
+  {
+    "id": "ed41f375a2f17a48806f9238016f5ff9|h2h|home|",
+    "date": "2026-12-14",
+    "league": "NBA",
+    "home": "Houston Rockets",
+    "away": "New York Knicks",
+    "selection": "Houston Rockets ML",
+    "odds": 1.6,
+    "prob": 61.3,
+    "result": "L"
+  },
+  {
+    "id": "7ba233f382e63016355e276684b26426|h2h|away|",
+    "date": "2026-12-14",
+    "league": "NHL",
+    "home": "San Jose Sharks",
+    "away": "Vancouver Canucks",
+    "selection": "Vancouver Canucks ML",
+    "odds": 2.95,
+    "prob": 34.9,
+    "result": "L"
+  },
+  {
+    "id": "7ba233f382e63016355e276684b26426|h2h|home|",
+    "date": "2026-12-14",
+    "league": "NHL",
+    "home": "San Jose Sharks",
+    "away": "Vancouver Canucks",
+    "selection": "San Jose Sharks ML",
+    "odds": 1.51,
+    "prob": 65.1,
+    "result": "W"
   }
 ]

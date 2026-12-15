@@ -6814,5 +6814,107 @@
     "publishedAt": "2026-12-13T15:15:19.243Z",
     "result": "L",
     "settledAt": "2026-12-14T06:00:23.445Z"
+  },
+  {
+    "day": "2026-12-14",
+    "legs": [
+      {
+        "eventId": "69e8360e54f526b39c6a48eb5082592d",
+        "league": "SERIE A",
+        "kickoff": "2026-12-14T19:45:00Z",
+        "home": "Juventus",
+        "away": "Monza",
+        "market": "Match result",
+        "selection": "Juventus to win",
+        "odds": 1.44,
+        "prob": 68.9,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 1,
+        "awayScore": 2,
+        "result": "L"
+      },
+      {
+        "eventId": "c4649c4ee56efffa22f0aad2beac71dc",
+        "league": "NHL",
+        "kickoff": "2026-12-15T00:10:00Z",
+        "home": "Philadelphia Flyers",
+        "away": "Florida Panthers",
+        "market": "Spread",
+        "selection": "Philadelphia Flyers +1.5",
+        "odds": 1.44,
+        "prob": 66.8,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 4,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "7ba233f382e63016355e276684b26426",
+        "league": "NHL",
+        "kickoff": "2026-12-15T03:10:00Z",
+        "home": "San Jose Sharks",
+        "away": "Vancouver Canucks",
+        "market": "Moneyline",
+        "selection": "San Jose Sharks ML",
+        "odds": 1.51,
+        "prob": 65.1,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 5,
+        "awayScore": 2,
+        "result": "W"
+      },
+      {
+        "eventId": "ed41f375a2f17a48806f9238016f5ff9",
+        "league": "NBA",
+        "kickoff": "2026-12-15T01:40:00Z",
+        "home": "Houston Rockets",
+        "away": "New York Knicks",
+        "market": "Moneyline",
+        "selection": "Houston Rockets ML",
+        "odds": 1.57,
+        "prob": 61.9,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 107,
+        "awayScore": 113,
+        "result": "L"
+      },
+      {
+        "eventId": "782e788027c3b83404872cc28710d661",
+        "league": "SERIE A",
+        "kickoff": "2026-12-14T17:30:00Z",
+        "home": "Atalanta BC",
+        "away": "Genoa",
+        "market": "Total",
+        "selection": "Over 2.5 goals",
+        "odds": 1.7,
+        "prob": 57.6,
+        "bet": {
+          "type": "total",
+          "side": "over",
+          "line": 2.5
+        },
+        "homeScore": 3,
+        "awayScore": 0,
+        "result": "W"
+      }
+    ],
+    "odds": 8.357001983999998,
+    "hitChance": 10.68,
+    "publishedAt": "2026-12-14T15:15:18.755Z",
+    "result": "L",
+    "settledAt": "2026-12-15T06:00:24.257Z"
   }
 ]
