@@ -4948,5 +4948,16 @@
     "odds": 1.4,
     "prob": 70.1,
     "result": "W"
+  },
+  {
+    "id": "130069486e99bdf2dc3c88b92df01ba3|spread|away|1.5",
+    "date": "2026-12-15",
+    "league": "NHL",
+    "home": "Minnesota Wild",
+    "away": "Toronto Maple Leafs",
+    "selection": "Toronto Maple Leafs +1.5",
+    "odds": 1.67,
+    "prob": 59,
+    "result": "W"
   }
 ]
