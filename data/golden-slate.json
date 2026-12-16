@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "2d35573021ca035b35bd0414818bedd9|golden|h2h|home|",
+    "day": "2026-12-16",
+    "league": "NBA",
+    "kickoff": "2026-12-17T00:10:00Z",
+    "home": "Detroit Pistons",
+    "away": "Phoenix Suns",
+    "market": "Moneyline",
+    "selection": "Detroit Pistons ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.56,
+    "prob": 63.3,
+    "ev": -0.013,
+    "edge": -0.8,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
