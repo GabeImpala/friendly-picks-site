@@ -4937,5 +4937,16 @@
     "odds": 1.51,
     "prob": 65.1,
     "result": "W"
+  },
+  {
+    "id": "30aea35d6ace20c82f0fea822bb8f3c6|spread|away|1.5",
+    "date": "2026-12-15",
+    "league": "NHL",
+    "home": "Boston Bruins",
+    "away": "Florida Panthers",
+    "selection": "Florida Panthers +1.5",
+    "odds": 1.4,
+    "prob": 70.1,
+    "result": "W"
   }
 ]
