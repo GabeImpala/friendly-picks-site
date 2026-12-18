@@ -4981,5 +4981,16 @@
     "odds": 1.56,
     "prob": 63.3,
     "result": "L"
+  },
+  {
+    "id": "f36d84cfb242735cb3fb2b8cdf3befea|spread|away|1.5",
+    "date": "2026-12-17",
+    "league": "NHL",
+    "home": "Columbus Blue Jackets",
+    "away": "Seattle Kraken",
+    "selection": "Seattle Kraken +1.5",
+    "odds": 1.62,
+    "prob": 60.7,
+    "result": "W"
   }
 ]
