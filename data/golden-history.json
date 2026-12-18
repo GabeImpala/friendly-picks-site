@@ -616,5 +616,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "1dd29cca19d34e7c3ce46c2f17be593f|golden|h2h|home|",
+    "date": "2026-12-17",
+    "league": "NBA",
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.59,
+    "prob": 61.8,
+    "result": "L",
+    "models": [
+      "rules"
+    ]
   }
 ]

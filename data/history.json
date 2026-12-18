@@ -4992,5 +4992,27 @@
     "odds": 1.62,
     "prob": 60.7,
     "result": "W"
+  },
+  {
+    "id": "3bf64a67ae15fbffa53486b06dcd0ffc|spread|home|1.5",
+    "date": "2026-12-17",
+    "league": "NHL",
+    "home": "Utah Mammoth",
+    "away": "Carolina Hurricanes",
+    "selection": "Utah Mammoth +1.5",
+    "odds": 1.7,
+    "prob": 58,
+    "result": "W"
+  },
+  {
+    "id": "1dd29cca19d34e7c3ce46c2f17be593f|h2h|home|",
+    "date": "2026-12-17",
+    "league": "NBA",
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.59,
+    "prob": 61.8,
+    "result": "L"
   }
 ]

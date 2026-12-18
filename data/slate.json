@@ -236,50 +236,5 @@
       "side": "over",
       "line": 2.5
     }
-  },
-  {
-    "id": "3bf64a67ae15fbffa53486b06dcd0ffc",
-    "league": "NHL",
-    "kickoff": "2026-12-18T02:10:00Z",
-    "venue": "",
-    "home": "Utah Mammoth",
-    "away": "Carolina Hurricanes",
-    "market": "Spread",
-    "selection": "Utah Mammoth +1.5",
-    "odds": 1.7,
-    "openOdds": 1.7,
-    "baseProb": 58,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.7,
-    "live": true
-  },
-  {
-    "id": "1dd29cca19d34e7c3ce46c2f17be593f",
-    "league": "NBA",
-    "kickoff": "2026-12-18T02:10:00Z",
-    "venue": "",
-    "home": "Denver Nuggets",
-    "away": "Atlanta Hawks",
-    "market": "Moneyline",
-    "selection": "Denver Nuggets ML",
-    "odds": 1.59,
-    "openOdds": 1.59,
-    "baseProb": 61.8,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.59,
-    "live": true
   }
 ]
