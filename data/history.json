@@ -5014,5 +5014,16 @@
     "odds": 1.59,
     "prob": 61.8,
     "result": "L"
+  },
+  {
+    "id": "2d1953b6e59e78fc4fa48b33501f0ed4|total|under|3.5",
+    "date": "2026-12-18",
+    "league": "SERIE A",
+    "home": "Lecce",
+    "away": "Inter Milan",
+    "selection": "Under 3.5 goals",
+    "odds": 1.75,
+    "prob": 56,
+    "result": "L"
   }
 ]
