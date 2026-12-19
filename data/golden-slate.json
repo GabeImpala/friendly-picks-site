@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8cd25497e7db938f5eb7557c5a4bcb10|golden|spread|away|1.5",
+    "day": "2026-12-19",
+    "league": "NHL",
+    "kickoff": "2026-12-20T00:10:00Z",
+    "home": "Washington Capitals",
+    "away": "St Louis Blues",
+    "market": "Spread",
+    "selection": "St Louis Blues +1.5",
+    "bet": {
+      "type": "spread",
+      "side": "away",
+      "line": 1.5
+    },
+    "odds": 1.62,
+    "prob": 60.5,
+    "ev": -0.02,
+    "edge": -1.2,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
