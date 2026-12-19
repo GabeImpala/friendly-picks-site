@@ -5025,5 +5025,16 @@
     "odds": 1.75,
     "prob": 56,
     "result": "L"
+  },
+  {
+    "id": "a62f407f6e1208dcff81d624346911e9|h2h|away|",
+    "date": "2026-12-18",
+    "league": "NBA",
+    "home": "Charlotte Hornets",
+    "away": "Oklahoma City Thunder",
+    "selection": "Oklahoma City Thunder ML",
+    "odds": 1.61,
+    "prob": 60.9,
+    "result": "L"
   }
 ]
