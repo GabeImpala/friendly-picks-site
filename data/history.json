@@ -5036,5 +5036,27 @@
     "odds": 1.61,
     "prob": 60.9,
     "result": "L"
+  },
+  {
+    "id": "4e063d889e9d5d8bc623315204500961|total|under|3.5",
+    "date": "2026-12-19",
+    "league": "LA LIGA",
+    "home": "Sevilla",
+    "away": "Real Racing Club de Santander",
+    "selection": "Under 3.5 goals",
+    "odds": 1.78,
+    "prob": 56.3,
+    "result": "L"
+  },
+  {
+    "id": "031ed5df797e224f00ff459e454c7013|total|over|2.5",
+    "date": "2026-12-19",
+    "league": "LA LIGA",
+    "home": "CA Osasuna",
+    "away": "Villarreal",
+    "selection": "Over 2.5 goals",
+    "odds": 1.72,
+    "prob": 57.1,
+    "result": "W"
   }
 ]
