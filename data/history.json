@@ -5080,5 +5080,16 @@
     "odds": 1.72,
     "prob": 57.1,
     "result": "W"
+  },
+  {
+    "id": "8cd25497e7db938f5eb7557c5a4bcb10|spread|away|1.5",
+    "date": "2026-12-19",
+    "league": "NHL",
+    "home": "Washington Capitals",
+    "away": "St Louis Blues",
+    "selection": "St Louis Blues +1.5",
+    "odds": 1.62,
+    "prob": 60.5,
+    "result": "W"
   }
 ]
