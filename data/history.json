@@ -5038,6 +5038,17 @@
     "result": "L"
   },
   {
+    "id": "784568b1df055bf7eb8780c110d5e910|h2h|home|",
+    "date": "2026-12-19",
+    "league": "NFL",
+    "home": "Buffalo Bills",
+    "away": "Chicago Bears",
+    "selection": "Buffalo Bills ML",
+    "odds": 1.65,
+    "prob": 59.5,
+    "result": "W"
+  },
+  {
     "id": "609b2e14389497dc5d19d823b8afba64|total|over|2.5",
     "date": "2026-12-19",
     "league": "SERIE A",
@@ -5088,6 +5099,17 @@
     "home": "Washington Capitals",
     "away": "St Louis Blues",
     "selection": "St Louis Blues +1.5",
+    "odds": 1.62,
+    "prob": 60.5,
+    "result": "W"
+  },
+  {
+    "id": "f804559f7a84c9dfcf69df29367704eb|spread|home|1.5",
+    "date": "2026-12-19",
+    "league": "NHL",
+    "home": "Vancouver Canucks",
+    "away": "San Jose Sharks",
+    "selection": "Vancouver Canucks +1.5",
     "odds": 1.62,
     "prob": 60.5,
     "result": "W"

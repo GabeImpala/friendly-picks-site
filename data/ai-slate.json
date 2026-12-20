@@ -1,21 +1,5 @@
 [
   {
-    "id": "784568b1df055bf7eb8780c110d5e910|ai",
-    "eventId": "784568b1df055bf7eb8780c110d5e910",
-    "league": "NFL",
-    "kickoff": "2026-12-20T01:20:00Z",
-    "home": "Buffalo Bills",
-    "away": "Chicago Bears",
-    "selection": "Buffalo Bills ML",
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "odds": 1.65,
-    "prob": 57.4,
-    "live": true
-  },
-  {
     "id": "29211b6e78461220a2833184233f70e5|ai",
     "eventId": "29211b6e78461220a2833184233f70e5",
     "league": "NFL",

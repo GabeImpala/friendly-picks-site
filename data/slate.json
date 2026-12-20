@@ -593,49 +593,5 @@
     },
     "locked": true,
     "publishedOdds": 1.77
-  },
-  {
-    "id": "f804559f7a84c9dfcf69df29367704eb",
-    "league": "NHL",
-    "kickoff": "2026-12-20T03:10:00Z",
-    "venue": "",
-    "home": "Vancouver Canucks",
-    "away": "San Jose Sharks",
-    "market": "Spread",
-    "selection": "Vancouver Canucks +1.5",
-    "odds": 1.62,
-    "openOdds": 1.62,
-    "baseProb": 60.5,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    }
-  },
-  {
-    "id": "784568b1df055bf7eb8780c110d5e910",
-    "league": "NFL",
-    "kickoff": "2026-12-20T01:20:00Z",
-    "venue": "",
-    "home": "Buffalo Bills",
-    "away": "Chicago Bears",
-    "market": "Moneyline",
-    "selection": "Buffalo Bills ML",
-    "odds": 1.65,
-    "openOdds": 1.65,
-    "baseProb": 59.5,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.65,
-    "live": true,
-    "aiHomeProb": 57.4
   }
 ]

@@ -570,5 +570,16 @@
     "odds": 1.67,
     "prob": 68.3,
     "result": "W"
+  },
+  {
+    "id": "784568b1df055bf7eb8780c110d5e910|ai",
+    "date": "2026-12-19",
+    "league": "NFL",
+    "home": "Buffalo Bills",
+    "away": "Chicago Bears",
+    "selection": "Buffalo Bills ML",
+    "odds": 1.65,
+    "prob": 57.4,
+    "result": "W"
   }
 ]
