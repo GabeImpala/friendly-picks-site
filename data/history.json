@@ -5179,5 +5179,16 @@
     "odds": 3.6,
     "prob": 29,
     "result": "L"
+  },
+  {
+    "id": "124c32e5f826762c85287a696d138fc0|spread|away|1.5",
+    "date": "2026-12-20",
+    "league": "NHL",
+    "home": "New Jersey Devils",
+    "away": "Nashville Predators",
+    "selection": "Nashville Predators +1.5",
+    "odds": 1.59,
+    "prob": 62,
+    "result": "W"
   }
 ]
