@@ -581,5 +581,16 @@
     "odds": 1.65,
     "prob": 57.4,
     "result": "W"
+  },
+  {
+    "id": "29211b6e78461220a2833184233f70e5|ai",
+    "date": "2026-12-20",
+    "league": "NFL",
+    "home": "Houston Texans",
+    "away": "Jacksonville Jaguars",
+    "selection": "Jacksonville Jaguars ML",
+    "odds": 2.55,
+    "prob": 64.6,
+    "result": "W"
   }
 ]

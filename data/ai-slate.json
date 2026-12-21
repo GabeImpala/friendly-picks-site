@@ -1,21 +1,5 @@
 [
   {
-    "id": "29211b6e78461220a2833184233f70e5|ai",
-    "eventId": "29211b6e78461220a2833184233f70e5",
-    "league": "NFL",
-    "kickoff": "2026-12-20T18:00:00Z",
-    "home": "Houston Texans",
-    "away": "Jacksonville Jaguars",
-    "selection": "Jacksonville Jaguars ML",
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "odds": 2.55,
-    "prob": 64.6,
-    "live": true
-  },
-  {
     "id": "b34897a0368d570291d44e176c0c2331|ai",
     "eventId": "b34897a0368d570291d44e176c0c2331",
     "league": "NFL",
