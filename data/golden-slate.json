@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "757d17128db67ba3b3eb351149229ff8|golden|total|over|2.5",
+    "day": "2026-12-21",
+    "league": "LA LIGA",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "market": "Total",
+    "selection": "Over 2.5 goals",
+    "bet": {
+      "type": "total",
+      "side": "over",
+      "line": 2.5
+    },
+    "odds": 1.65,
+    "prob": 60.1,
+    "ev": -0.008,
+    "edge": -0.5,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
