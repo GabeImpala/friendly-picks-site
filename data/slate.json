@@ -34,26 +34,6 @@
     }
   },
   {
-    "id": "0f149fbe9cee55717a879f879613bbc2",
-    "league": "NBA",
-    "kickoff": "2026-12-21T03:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Clippers",
-    "away": "Indiana Pacers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Clippers ML",
-    "odds": 2.71,
-    "openOdds": 2.71,
-    "baseProb": 36.1,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "757d17128db67ba3b3eb351149229ff8",
     "league": "LA LIGA",
     "kickoff": "2026-12-21T20:00:00Z",
@@ -75,50 +55,5 @@
     },
     "locked": true,
     "publishedOdds": 1.78
-  },
-  {
-    "id": "b34897a0368d570291d44e176c0c2331",
-    "league": "NFL",
-    "kickoff": "2026-12-21T01:20:00Z",
-    "venue": "",
-    "home": "Minnesota Vikings",
-    "away": "Detroit Lions",
-    "market": "Moneyline",
-    "selection": "Minnesota Vikings ML",
-    "odds": 1.51,
-    "openOdds": 1.51,
-    "baseProb": 65,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.51,
-    "live": true,
-    "aiHomeProb": 76.6
-  },
-  {
-    "id": "b1721a91fff98ad0e9ea93c9efdff72e",
-    "league": "NBA",
-    "kickoff": "2026-12-21T01:10:00Z",
-    "venue": "",
-    "home": "Milwaukee Bucks",
-    "away": "Golden State Warriors",
-    "market": "Moneyline",
-    "selection": "Golden State Warriors ML",
-    "odds": 1.57,
-    "openOdds": 1.57,
-    "baseProb": 62.8,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.57,
-    "live": true
   }
 ]

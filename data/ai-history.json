@@ -592,5 +592,16 @@
     "odds": 2.55,
     "prob": 64.6,
     "result": "W"
+  },
+  {
+    "id": "b34897a0368d570291d44e176c0c2331|ai",
+    "date": "2026-12-20",
+    "league": "NFL",
+    "home": "Minnesota Vikings",
+    "away": "Detroit Lions",
+    "selection": "Minnesota Vikings ML",
+    "odds": 1.51,
+    "prob": 76.6,
+    "result": "L"
   }
 ]

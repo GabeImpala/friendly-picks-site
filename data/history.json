@@ -5170,6 +5170,17 @@
     "result": "L"
   },
   {
+    "id": "b34897a0368d570291d44e176c0c2331|h2h|home|",
+    "date": "2026-12-20",
+    "league": "NFL",
+    "home": "Minnesota Vikings",
+    "away": "Detroit Lions",
+    "selection": "Minnesota Vikings ML",
+    "odds": 1.51,
+    "prob": 65,
+    "result": "L"
+  },
+  {
     "id": "e37452b3e3fadd50727efd890672c99b|h2h|away|",
     "date": "2026-12-20",
     "league": "LA LIGA",
@@ -5179,6 +5190,17 @@
     "odds": 3.6,
     "prob": 29,
     "result": "L"
+  },
+  {
+    "id": "b1721a91fff98ad0e9ea93c9efdff72e|h2h|away|",
+    "date": "2026-12-20",
+    "league": "NBA",
+    "home": "Milwaukee Bucks",
+    "away": "Golden State Warriors",
+    "selection": "Golden State Warriors ML",
+    "odds": 1.57,
+    "prob": 62.8,
+    "result": "W"
   },
   {
     "id": "124c32e5f826762c85287a696d138fc0|spread|away|1.5",

@@ -658,5 +658,20 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "b34897a0368d570291d44e176c0c2331|golden|h2h|home|",
+    "date": "2026-12-20",
+    "league": "NFL",
+    "home": "Minnesota Vikings",
+    "away": "Detroit Lions",
+    "selection": "Minnesota Vikings ML",
+    "odds": 1.52,
+    "prob": 70.6,
+    "result": "L",
+    "models": [
+      "rules",
+      "ai"
+    ]
   }
 ]

@@ -7076,5 +7076,161 @@
     "publishedAt": "2026-12-19T15:15:23.897Z",
     "result": "L",
     "settledAt": "2026-12-20T06:00:29.095Z"
+  },
+  {
+    "day": "2026-12-20",
+    "legs": [
+      {
+        "eventId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+        "league": "NFL",
+        "kickoff": "2026-12-20T21:05:00Z",
+        "home": "Arizona Cardinals",
+        "away": "New York Jets",
+        "market": "Moneyline",
+        "selection": "New York Jets ML",
+        "odds": 1.48,
+        "prob": 66.3,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 14,
+        "awayScore": 35,
+        "result": "W"
+      },
+      {
+        "eventId": "29211b6e78461220a2833184233f70e5",
+        "league": "NFL",
+        "kickoff": "2026-12-20T18:00:00Z",
+        "home": "Houston Texans",
+        "away": "Jacksonville Jaguars",
+        "market": "Moneyline",
+        "selection": "Houston Texans ML",
+        "odds": 1.5,
+        "prob": 64.7,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 10,
+        "awayScore": 16,
+        "result": "L"
+      },
+      {
+        "eventId": "b34897a0368d570291d44e176c0c2331",
+        "league": "NFL",
+        "kickoff": "2026-12-21T01:20:00Z",
+        "home": "Minnesota Vikings",
+        "away": "Detroit Lions",
+        "market": "Moneyline",
+        "selection": "Minnesota Vikings ML",
+        "odds": 1.52,
+        "prob": 64.5,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 24,
+        "awayScore": 27,
+        "result": "L"
+      },
+      {
+        "eventId": "b1721a91fff98ad0e9ea93c9efdff72e",
+        "league": "NBA",
+        "kickoff": "2026-12-21T01:10:00Z",
+        "home": "Milwaukee Bucks",
+        "away": "Golden State Warriors",
+        "market": "Moneyline",
+        "selection": "Golden State Warriors ML",
+        "odds": 1.57,
+        "prob": 62.8,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 101,
+        "awayScore": 116,
+        "result": "W"
+      },
+      {
+        "eventId": "124c32e5f826762c85287a696d138fc0",
+        "league": "NHL",
+        "kickoff": "2026-12-21T00:10:00Z",
+        "home": "New Jersey Devils",
+        "away": "Nashville Predators",
+        "market": "Spread",
+        "selection": "Nashville Predators +1.5",
+        "odds": 1.59,
+        "prob": 62,
+        "bet": {
+          "type": "spread",
+          "side": "away",
+          "line": 1.5
+        },
+        "homeScore": 2,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "000fc688beb4fc004ecdad115d9adb1c",
+        "league": "NFL",
+        "kickoff": "2026-12-20T18:00:00Z",
+        "home": "Carolina Panthers",
+        "away": "Cincinnati Bengals",
+        "market": "Moneyline",
+        "selection": "Cincinnati Bengals ML",
+        "odds": 1.6,
+        "prob": 61.7,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 45,
+        "awayScore": 20,
+        "result": "L"
+      },
+      {
+        "eventId": "28bfbdee12aebdbb2d7447d3b355f1ef",
+        "league": "LA LIGA",
+        "kickoff": "2026-12-20T13:00:00Z",
+        "home": "Rayo Vallecano",
+        "away": "Málaga",
+        "market": "Match result",
+        "selection": "Rayo Vallecano to win",
+        "odds": 1.65,
+        "prob": 59.9,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 3,
+        "awayScore": 2,
+        "result": "W"
+      },
+      {
+        "eventId": "2876473402d898662157c4c2fbf7a033",
+        "league": "SERIE A",
+        "kickoff": "2026-12-20T17:00:00Z",
+        "home": "Genoa",
+        "away": "Udinese",
+        "market": "Total",
+        "selection": "Under 2.5 goals",
+        "odds": 1.67,
+        "prob": 59,
+        "bet": {
+          "type": "total",
+          "side": "under",
+          "line": 2.5
+        },
+        "homeScore": 0,
+        "awayScore": 2,
+        "result": "W"
+      }
+    ],
+    "odds": 37.137591697536,
+    "hitChance": 2.35,
+    "publishedAt": "2026-12-20T15:15:20.100Z",
+    "result": "L",
+    "settledAt": "2026-12-21T06:00:32.947Z"
   }
 ]
