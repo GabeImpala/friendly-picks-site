@@ -1,5 +1,66 @@
 [
   {
+    "id": "d21907eacb8c50d2d52ce084bc76c9e6",
+    "league": "NBA",
+    "kickoff": "2026-12-23T00:10:00Z",
+    "venue": "",
+    "home": "Washington Wizards",
+    "away": "Toronto Raptors",
+    "market": "Moneyline",
+    "selection": "Toronto Raptors ML",
+    "odds": 2.05,
+    "openOdds": 2.05,
+    "baseProb": 48,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
+    "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+    "league": "NBA",
+    "kickoff": "2026-12-23T01:10:00Z",
+    "venue": "",
+    "home": "Oklahoma City Thunder",
+    "away": "Detroit Pistons",
+    "market": "Spread",
+    "selection": "Detroit Pistons +1.5",
+    "odds": 1.97,
+    "openOdds": 1.97,
+    "baseProb": 49.6,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "away",
+      "line": 1.5
+    }
+  },
+  {
+    "id": "579feb8412bfc62b1689f8f81b86796d",
+    "league": "NBA",
+    "kickoff": "2026-12-23T03:40:00Z",
+    "venue": "",
+    "home": "Golden State Warriors",
+    "away": "Dallas Mavericks",
+    "market": "Moneyline",
+    "selection": "Dallas Mavericks ML",
+    "odds": 2.28,
+    "openOdds": 2.28,
+    "baseProb": 42.7,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    }
+  },
+  {
     "id": "1a16a5553f43a8db58b0709871d52d6b",
     "league": "NHL",
     "kickoff": "2026-12-23T00:07:00Z",
@@ -224,67 +285,6 @@
     "bet": {
       "type": "h2h",
       "side": "home"
-    }
-  },
-  {
-    "id": "d21907eacb8c50d2d52ce084bc76c9e6",
-    "league": "NBA",
-    "kickoff": "2026-12-23T00:10:00Z",
-    "venue": "",
-    "home": "Washington Wizards",
-    "away": "Toronto Raptors",
-    "market": "Moneyline",
-    "selection": "Toronto Raptors ML",
-    "odds": 2.05,
-    "openOdds": 2.05,
-    "baseProb": 48,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
-    "league": "NBA",
-    "kickoff": "2026-12-23T01:10:00Z",
-    "venue": "",
-    "home": "Oklahoma City Thunder",
-    "away": "Detroit Pistons",
-    "market": "Spread",
-    "selection": "Detroit Pistons +1.5",
-    "odds": 1.97,
-    "openOdds": 1.97,
-    "baseProb": 49.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 1.5
-    }
-  },
-  {
-    "id": "579feb8412bfc62b1689f8f81b86796d",
-    "league": "NBA",
-    "kickoff": "2026-12-23T03:40:00Z",
-    "venue": "",
-    "home": "Golden State Warriors",
-    "away": "Dallas Mavericks",
-    "market": "Moneyline",
-    "selection": "Dallas Mavericks ML",
-    "odds": 2.28,
-    "openOdds": 2.28,
-    "baseProb": 42.7,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
     }
   }
 ]
