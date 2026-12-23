@@ -5223,5 +5223,27 @@
     "odds": 1.78,
     "prob": 56.1,
     "result": "W"
+  },
+  {
+    "id": "ef50e8971b9ce8ebd505fdb998876cb6|spread|home|1.5",
+    "date": "2026-12-22",
+    "league": "NHL",
+    "home": "Columbus Blue Jackets",
+    "away": "Montréal Canadiens",
+    "selection": "Columbus Blue Jackets +1.5",
+    "odds": 1.59,
+    "prob": 61.7,
+    "result": "W"
+  },
+  {
+    "id": "1a16a5553f43a8db58b0709871d52d6b|spread|home|1.5",
+    "date": "2026-12-22",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "New Jersey Devils",
+    "selection": "New York Rangers +1.5",
+    "odds": 1.59,
+    "prob": 61.7,
+    "result": "W"
   }
 ]

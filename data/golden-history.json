@@ -687,5 +687,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "1a16a5553f43a8db58b0709871d52d6b|golden|spread|home|1.5",
+    "date": "2026-12-22",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "New Jersey Devils",
+    "selection": "New York Rangers +1.5",
+    "odds": 1.59,
+    "prob": 61.7,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]
