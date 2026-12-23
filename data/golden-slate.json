@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "1331ce0cfba4f97459eee111124cdf66|golden|h2h|home|",
+    "day": "2026-12-23",
+    "league": "NBA",
+    "kickoff": "2026-12-24T03:10:00Z",
+    "home": "Los Angeles Lakers",
+    "away": "Denver Nuggets",
+    "market": "Moneyline",
+    "selection": "Los Angeles Lakers ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.59,
+    "prob": 62.6,
+    "ev": -0.005,
+    "edge": -0.3,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
