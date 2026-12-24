@@ -5245,5 +5245,16 @@
     "odds": 1.59,
     "prob": 61.7,
     "result": "W"
+  },
+  {
+    "id": "1331ce0cfba4f97459eee111124cdf66|h2h|home|",
+    "date": "2026-12-23",
+    "league": "NBA",
+    "home": "Los Angeles Lakers",
+    "away": "Denver Nuggets",
+    "selection": "Los Angeles Lakers ML",
+    "odds": 1.59,
+    "prob": 62.6,
+    "result": "L"
   }
 ]

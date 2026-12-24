@@ -108,66 +108,6 @@
     "aiHomeProb": 63.3
   },
   {
-    "id": "7ad4333a30fe80a84de777d5dd36bf15",
-    "league": "NBA",
-    "kickoff": "2026-12-24T03:10:00Z",
-    "venue": "",
-    "home": "Sacramento Kings",
-    "away": "Dallas Mavericks",
-    "market": "Moneyline",
-    "selection": "Sacramento Kings ML",
-    "odds": 3.25,
-    "openOdds": 3.25,
-    "baseProb": 30.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "1331ce0cfba4f97459eee111124cdf66",
-    "league": "NBA",
-    "kickoff": "2026-12-24T03:10:00Z",
-    "venue": "",
-    "home": "Los Angeles Lakers",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Los Angeles Lakers ML",
-    "odds": 1.59,
-    "openOdds": 1.59,
-    "baseProb": 62.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "869555c0d043b4f1e82dd6bba2a02ee4",
-    "league": "NBA",
-    "kickoff": "2026-12-24T03:40:00Z",
-    "venue": "",
-    "home": "Los Angeles Clippers",
-    "away": "Golden State Warriors",
-    "market": "Moneyline",
-    "selection": "Los Angeles Clippers ML",
-    "odds": 2.6,
-    "openOdds": 2.6,
-    "baseProb": 37.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "a6555e8b7252dfb32f1817fc8c59ad83",
     "league": "NBA",
     "kickoff": "2026-12-25T17:00:00Z",
