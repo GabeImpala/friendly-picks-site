@@ -6,25 +6,32 @@
     "venue": "",
     "home": "Philadelphia Eagles",
     "away": "Houston Texans",
-    "market": "Moneyline",
-    "selection": "Philadelphia Eagles ML",
-    "odds": 4.1,
-    "openOdds": 4.1,
-    "baseProb": 24.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
+    "market": "Total",
+    "selection": "Under 35.5",
+    "odds": 1.95,
+    "openOdds": 1.95,
+    "baseProb": 49.9,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [
+      {
+        "kind": "weather",
+        "label": "Light rain at kickoff",
+        "detail": "Wet conditions tend to lower scoring slightly.",
+        "points": 1
+      }
+    ],
     "injuries": [],
     "bet": {
-      "type": "h2h",
-      "side": "home"
+      "type": "total",
+      "side": "under",
+      "line": 35.5
     },
     "weather": {
-      "tempF": 56.3,
-      "windMph": 13.9,
-      "precip": "Heavy rain",
+      "tempF": 57,
+      "windMph": 11.5,
+      "precip": "Light rain",
       "roof": "open"
-    },
-    "aiHomeProb": 54.7
+    }
   },
   {
     "id": "2828c07018dfafbe96aba205809cc7ac",
@@ -33,25 +40,25 @@
     "venue": "",
     "home": "Chicago Bears",
     "away": "Green Bay Packers",
-    "market": "Spread",
-    "selection": "Chicago Bears -3.5",
-    "odds": 2.05,
-    "openOdds": 2.05,
-    "baseProb": 48.8,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "market": "Moneyline",
+    "selection": "Chicago Bears ML",
+    "odds": 1.58,
+    "openOdds": 1.57,
+    "baseProb": 62.1,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -3.5
+      "type": "h2h",
+      "side": "home"
     },
     "weather": {
-      "tempF": 31.8,
-      "windMph": 14.3,
+      "tempF": 26.4,
+      "windMph": 15.6,
       "precip": "None",
       "roof": "open"
-    }
+    },
+    "aiHomeProb": 76.5
   },
   {
     "id": "126f27c71e8130ef87de0d137e833d9b",
@@ -62,9 +69,9 @@
     "away": "Buffalo Bills",
     "market": "Moneyline",
     "selection": "Buffalo Bills ML",
-    "odds": 1.61,
+    "odds": 1.6,
     "openOdds": 1.61,
-    "baseProb": 60.9,
+    "baseProb": 61.5,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
@@ -73,11 +80,13 @@
       "side": "away"
     },
     "weather": {
-      "tempF": 47.7,
-      "windMph": 4.9,
+      "tempF": 57.4,
+      "windMph": 6.7,
       "precip": "None",
       "roof": "open"
     },
+    "locked": true,
+    "publishedOdds": 1.61,
     "aiHomeProb": 46.2
   },
   {
@@ -89,9 +98,9 @@
     "away": "Los Angeles Rams",
     "market": "Moneyline",
     "selection": "Los Angeles Rams ML",
-    "odds": 2.7,
+    "odds": 2.74,
     "openOdds": 2.7,
-    "baseProb": 36.4,
+    "baseProb": 36.2,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
@@ -100,12 +109,66 @@
       "side": "away"
     },
     "weather": {
-      "tempF": 42.4,
-      "windMph": 7.7,
-      "precip": "Light rain",
+      "tempF": 41.8,
+      "windMph": 5.2,
+      "precip": "None",
       "roof": "open"
     },
     "aiHomeProb": 63.3
+  },
+  {
+    "id": "ca8982dccb6c3ae01525800317287f02",
+    "league": "NFL",
+    "kickoff": "2026-12-26T21:30:00Z",
+    "venue": "",
+    "home": "Indianapolis Colts",
+    "away": "Cincinnati Bengals",
+    "market": "Moneyline",
+    "selection": "Indianapolis Colts ML",
+    "odds": 4.15,
+    "openOdds": 4.15,
+    "baseProb": 23.9,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "weather": {
+      "tempF": 72,
+      "windMph": 0,
+      "precip": "None",
+      "roof": "dome"
+    },
+    "aiHomeProb": 31.5
+  },
+  {
+    "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+    "league": "NFL",
+    "kickoff": "2026-12-27T01:00:00Z",
+    "venue": "",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "market": "Spread",
+    "selection": "Washington Commanders +7",
+    "odds": 1.99,
+    "openOdds": 1.99,
+    "baseProb": 49.9,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "away",
+      "line": 7
+    },
+    "weather": {
+      "tempF": 72,
+      "windMph": 0,
+      "precip": "None",
+      "roof": "dome"
+    }
   },
   {
     "id": "a6555e8b7252dfb32f1817fc8c59ad83",
@@ -115,16 +178,16 @@
     "home": "New York Knicks",
     "away": "San Antonio Spurs",
     "market": "Moneyline",
-    "selection": "New York Knicks ML",
-    "odds": 2.43,
-    "openOdds": 2.43,
-    "baseProb": 40.3,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.56,
+    "openOdds": 1.63,
+    "baseProb": 63.2,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
-      "side": "home"
+      "side": "away"
     }
   },
   {
@@ -134,17 +197,18 @@
     "venue": "",
     "home": "Boston Celtics",
     "away": "Miami Heat",
-    "market": "Moneyline",
-    "selection": "Miami Heat ML",
-    "odds": 3.05,
-    "openOdds": 3.05,
-    "baseProb": 32.7,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "market": "Spread",
+    "selection": "Boston Celtics -6.5",
+    "odds": 1.99,
+    "openOdds": 1.94,
+    "baseProb": 49.8,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "h2h",
-      "side": "away"
+      "type": "spread",
+      "side": "home",
+      "line": -6.5
     }
   },
   {
@@ -155,16 +219,16 @@
     "home": "Los Angeles Lakers",
     "away": "Philadelphia 76ers",
     "market": "Moneyline",
-    "selection": "Philadelphia 76ers ML",
-    "odds": 3.7,
-    "openOdds": 3.7,
-    "baseProb": 27.8,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "selection": "Los Angeles Lakers ML",
+    "odds": 1.67,
+    "openOdds": 1.36,
+    "baseProb": 58.8,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
       "type": "h2h",
-      "side": "away"
+      "side": "home"
     }
   },
   {
@@ -174,18 +238,17 @@
     "venue": "",
     "home": "Minnesota Timberwolves",
     "away": "Oklahoma City Thunder",
-    "market": "Spread",
-    "selection": "Oklahoma City Thunder +4.5",
-    "odds": 1.99,
-    "openOdds": 1.99,
-    "baseProb": 50,
-    "baselineNote": "Consensus of 5 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "market": "Moneyline",
+    "selection": "Oklahoma City Thunder ML",
+    "odds": 2.85,
+    "openOdds": 2.43,
+    "baseProb": 35,
+    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": 4.5
+      "type": "h2h",
+      "side": "away"
     }
   },
   {
@@ -195,18 +258,17 @@
     "venue": "",
     "home": "Golden State Warriors",
     "away": "Denver Nuggets",
-    "market": "Spread",
-    "selection": "Denver Nuggets -1.5",
-    "odds": 1.99,
-    "openOdds": 1.99,
-    "baseProb": 48.9,
-    "baselineNote": "Consensus of 6 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "market": "Moneyline",
+    "selection": "Denver Nuggets ML",
+    "odds": 1.73,
+    "openOdds": 1.87,
+    "baseProb": 57.4,
+    "baselineNote": "Consensus of 7 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
     "bet": {
-      "type": "spread",
-      "side": "away",
-      "line": -1.5
+      "type": "h2h",
+      "side": "away"
     }
   }
 ]
