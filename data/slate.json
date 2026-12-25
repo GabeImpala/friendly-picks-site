@@ -1,39 +1,5 @@
 [
   {
-    "id": "3f226ec5402c6ec4d84a59be80c2fa67",
-    "league": "NFL",
-    "kickoff": "2026-12-25T01:15:00Z",
-    "venue": "",
-    "home": "Philadelphia Eagles",
-    "away": "Houston Texans",
-    "market": "Total",
-    "selection": "Under 35.5",
-    "odds": 1.95,
-    "openOdds": 1.95,
-    "baseProb": 49.9,
-    "baselineNote": "Consensus of 8 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [
-      {
-        "kind": "weather",
-        "label": "Light rain at kickoff",
-        "detail": "Wet conditions tend to lower scoring slightly.",
-        "points": 1
-      }
-    ],
-    "injuries": [],
-    "bet": {
-      "type": "total",
-      "side": "under",
-      "line": 35.5
-    },
-    "weather": {
-      "tempF": 57,
-      "windMph": 11.5,
-      "precip": "Light rain",
-      "roof": "open"
-    }
-  },
-  {
     "id": "2828c07018dfafbe96aba205809cc7ac",
     "league": "NFL",
     "kickoff": "2026-12-25T18:00:00Z",
