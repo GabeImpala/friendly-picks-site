@@ -30,5 +30,21 @@
     "odds": 1.58,
     "prob": 76.5,
     "live": false
+  },
+  {
+    "id": "29425f5c68826d615277cf9be2b82e00|ai",
+    "eventId": "29425f5c68826d615277cf9be2b82e00",
+    "league": "NFL",
+    "kickoff": "2026-12-27T21:05:00Z",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "selection": "Las Vegas Raiders ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.68,
+    "prob": 66.8,
+    "live": false
   }
 ]

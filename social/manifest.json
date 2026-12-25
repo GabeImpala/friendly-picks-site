@@ -1,4 +1,27 @@
 {
   "day": "2026-12-25",
-  "posts": []
+  "posts": [
+    {
+      "id": "golden",
+      "file": "2026-12-25-golden.png",
+      "caption": "Developer's Choice for Friday, December 25\nChicago Bears ML (Moneyline) - Green Bay Packers at Chicago Bears, NFL, 12:00 PM CT\nBest price found: 1.58 | Chance: 69% | 2 of 3 methods agree\nRecord so far: 31-20 (-2.4u). Wins and losses are all public on the site.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "summary",
+      "file": "2026-12-25-summary.png",
+      "caption": "Today's picks - Friday, December 25\n- San Antonio Spurs ML (San Antonio Spurs at New York Knicks) @ 1.53, 64%\n- Chicago Bears ML (Green Bay Packers at Chicago Bears) @ 1.58, 62%\n- Buffalo Bills ML (Buffalo Bills at Denver Broncos) @ 1.57, 62%\n- Los Angeles Lakers ML (Philadelphia 76ers at Los Angeles Lakers) @ 2.00, 49%\nOriginal model record: 278-196-4 (+17.2u). Wins and losses are all public.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    },
+    {
+      "id": "learn",
+      "key": "edu-2026-12-25",
+      "file": "2026-12-25-learn-implied-1.png",
+      "files": [
+        "2026-12-25-learn-implied-1.png",
+        "2026-12-25-learn-implied-2.png",
+        "2026-12-25-learn-implied-3.png",
+        "2026-12-25-learn-implied-4.png"
+      ],
+      "caption": "Learn: Reading odds as probabilities\nDecimal odds are a chance in disguise.\n\nDivide 1 by the odds.\nOdds 1.50 = 66.7%\nOdds 1.91 = 52.4%\nOdds 2.00 = 50%\nOdds 3.00 = 33.3%\n\nMarket vs. model.\nThe odds are what the market thinks will happen.\nOur cards show our chance next to the market chance, so you can see where we disagree and by how much.\n\nOdds tell you what the market believes. The real question is whether it is right.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    }
+  ]
 }
