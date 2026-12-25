@@ -1,139 +1,5 @@
 [
   {
-    "id": "a6555e8b7252dfb32f1817fc8c59ad83",
-    "league": "NBA",
-    "kickoff": "2026-12-25T17:00:00Z",
-    "venue": "",
-    "home": "New York Knicks",
-    "away": "San Antonio Spurs",
-    "market": "Moneyline",
-    "selection": "San Antonio Spurs ML",
-    "odds": 1.53,
-    "openOdds": 1.63,
-    "baseProb": 64,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.56
-  },
-  {
-    "id": "d60e7fc0690e4dff121a086395e24de4",
-    "league": "NBA",
-    "kickoff": "2026-12-25T19:30:00Z",
-    "venue": "",
-    "home": "Boston Celtics",
-    "away": "Miami Heat",
-    "market": "Moneyline",
-    "selection": "Miami Heat ML",
-    "odds": 2.95,
-    "openOdds": 3.05,
-    "baseProb": 33.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    }
-  },
-  {
-    "id": "dfd908bad3a3bfcae9e08bf128273b18",
-    "league": "NBA",
-    "kickoff": "2026-12-25T22:00:00Z",
-    "venue": "",
-    "home": "Los Angeles Lakers",
-    "away": "Philadelphia 76ers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Lakers ML",
-    "odds": 2,
-    "openOdds": 1.36,
-    "baseProb": 48.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.67
-  },
-  {
-    "id": "2b7218aa25cf98318a40e6f2469a5c5d",
-    "league": "NBA",
-    "kickoff": "2026-12-26T01:00:00Z",
-    "venue": "",
-    "home": "Minnesota Timberwolves",
-    "away": "Oklahoma City Thunder",
-    "market": "Spread",
-    "selection": "Minnesota Timberwolves -4.5",
-    "odds": 1.98,
-    "openOdds": 1.95,
-    "baseProb": 49.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -4.5
-    }
-  },
-  {
-    "id": "85a2379bc49135f2759709e55af0c4c6",
-    "league": "NBA",
-    "kickoff": "2026-12-26T03:30:00Z",
-    "venue": "",
-    "home": "Golden State Warriors",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Golden State Warriors ML",
-    "odds": 2.7,
-    "openOdds": 1.98,
-    "baseProb": 36.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "2828c07018dfafbe96aba205809cc7ac",
-    "league": "NFL",
-    "kickoff": "2026-12-25T18:00:00Z",
-    "venue": "",
-    "home": "Chicago Bears",
-    "away": "Green Bay Packers",
-    "market": "Moneyline",
-    "selection": "Chicago Bears ML",
-    "odds": 1.58,
-    "openOdds": 1.57,
-    "baseProb": 62.3,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "weather": {
-      "tempF": 30.3,
-      "windMph": 15.2,
-      "precip": "None",
-      "roof": "open"
-    },
-    "locked": true,
-    "publishedOdds": 1.58,
-    "aiHomeProb": 76.5
-  },
-  {
     "id": "126f27c71e8130ef87de0d137e833d9b",
     "league": "NFL",
     "kickoff": "2026-12-25T21:30:00Z",
@@ -487,6 +353,69 @@
     "aiHomeProb": 29.8
   },
   {
+    "id": "dfd908bad3a3bfcae9e08bf128273b18",
+    "league": "NBA",
+    "kickoff": "2026-12-25T22:00:00Z",
+    "venue": "",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "market": "Moneyline",
+    "selection": "Los Angeles Lakers ML",
+    "odds": 2,
+    "openOdds": 1.36,
+    "baseProb": 48.6,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.67
+  },
+  {
+    "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+    "league": "NBA",
+    "kickoff": "2026-12-26T01:00:00Z",
+    "venue": "",
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
+    "market": "Spread",
+    "selection": "Minnesota Timberwolves -4.5",
+    "odds": 1.98,
+    "openOdds": 1.95,
+    "baseProb": 49.9,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "spread",
+      "side": "home",
+      "line": -4.5
+    }
+  },
+  {
+    "id": "85a2379bc49135f2759709e55af0c4c6",
+    "league": "NBA",
+    "kickoff": "2026-12-26T03:30:00Z",
+    "venue": "",
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
+    "market": "Moneyline",
+    "selection": "Golden State Warriors ML",
+    "odds": 2.7,
+    "openOdds": 1.98,
+    "baseProb": 36.4,
+    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    }
+  },
+  {
     "id": "a8e5bf71e712f21d9f3973c9c69023aa",
     "league": "NHL",
     "kickoff": "2026-12-26T23:00:00Z",
@@ -713,5 +642,28 @@
       "side": "away",
       "line": -1.5
     }
+  },
+  {
+    "id": "2828c07018dfafbe96aba205809cc7ac",
+    "league": "NFL",
+    "kickoff": "2026-12-25T18:00:00Z",
+    "venue": "",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "market": "Moneyline",
+    "selection": "Chicago Bears ML",
+    "odds": 1.58,
+    "openOdds": 1.57,
+    "baseProb": 62.1,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "locked": true,
+    "publishedOdds": 1.58,
+    "live": true,
+    "aiHomeProb": 76.5
   }
 ]

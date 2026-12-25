@@ -5256,5 +5256,16 @@
     "odds": 1.59,
     "prob": 62.6,
     "result": "L"
+  },
+  {
+    "id": "a6555e8b7252dfb32f1817fc8c59ad83|h2h|away|",
+    "date": "2026-12-25",
+    "league": "NBA",
+    "home": "New York Knicks",
+    "away": "San Antonio Spurs",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.56,
+    "prob": 63.2,
+    "result": "W"
   }
 ]
