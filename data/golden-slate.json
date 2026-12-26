@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "9128196a21d38371bc9caae9e2b5c446|golden|h2h|home|",
+    "day": "2026-12-26",
+    "league": "NHL",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "home": "Montréal Canadiens",
+    "away": "Toronto Maple Leafs",
+    "market": "Moneyline",
+    "selection": "Montréal Canadiens ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.61,
+    "prob": 62,
+    "ev": -0.002,
+    "edge": -0.1,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]

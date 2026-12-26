@@ -14,5 +14,21 @@
     "odds": 1.68,
     "prob": 66.8,
     "live": false
+  },
+  {
+    "id": "0f23afce92c2f0af28973c0a7533763e|ai",
+    "eventId": "0f23afce92c2f0af28973c0a7533763e",
+    "league": "NFL",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "selection": "Baltimore Ravens ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.64,
+    "prob": 67.2,
+    "live": false
   }
 ]
