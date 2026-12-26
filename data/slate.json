@@ -1,34 +1,5 @@
 [
   {
-    "id": "126f27c71e8130ef87de0d137e833d9b",
-    "league": "NFL",
-    "kickoff": "2026-12-25T21:30:00Z",
-    "venue": "",
-    "home": "Denver Broncos",
-    "away": "Buffalo Bills",
-    "market": "Moneyline",
-    "selection": "Buffalo Bills ML",
-    "odds": 1.57,
-    "openOdds": 1.61,
-    "baseProb": 61.5,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "weather": {
-      "tempF": 54.4,
-      "windMph": 6.9,
-      "precip": "None",
-      "roof": "open"
-    },
-    "locked": true,
-    "publishedOdds": 1.61,
-    "aiHomeProb": 46.2
-  },
-  {
     "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
     "league": "NFL",
     "kickoff": "2026-12-26T01:15:00Z",
@@ -353,28 +324,6 @@
     "aiHomeProb": 29.8
   },
   {
-    "id": "dfd908bad3a3bfcae9e08bf128273b18",
-    "league": "NBA",
-    "kickoff": "2026-12-25T22:00:00Z",
-    "venue": "",
-    "home": "Los Angeles Lakers",
-    "away": "Philadelphia 76ers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Lakers ML",
-    "odds": 2,
-    "openOdds": 1.36,
-    "baseProb": 48.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.67
-  },
-  {
     "id": "2b7218aa25cf98318a40e6f2469a5c5d",
     "league": "NBA",
     "kickoff": "2026-12-26T01:00:00Z",
@@ -644,17 +593,40 @@
     }
   },
   {
-    "id": "2828c07018dfafbe96aba205809cc7ac",
+    "id": "126f27c71e8130ef87de0d137e833d9b",
     "league": "NFL",
-    "kickoff": "2026-12-25T18:00:00Z",
+    "kickoff": "2026-12-25T21:30:00Z",
     "venue": "",
-    "home": "Chicago Bears",
-    "away": "Green Bay Packers",
+    "home": "Denver Broncos",
+    "away": "Buffalo Bills",
     "market": "Moneyline",
-    "selection": "Chicago Bears ML",
-    "odds": 1.58,
-    "openOdds": 1.57,
-    "baseProb": 62.1,
+    "selection": "Buffalo Bills ML",
+    "odds": 1.61,
+    "openOdds": 1.61,
+    "baseProb": 60.9,
+    "factors": [],
+    "injuries": [],
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "locked": true,
+    "publishedOdds": 1.61,
+    "live": true,
+    "aiHomeProb": 46.2
+  },
+  {
+    "id": "dfd908bad3a3bfcae9e08bf128273b18",
+    "league": "NBA",
+    "kickoff": "2026-12-25T22:00:00Z",
+    "venue": "",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "market": "Moneyline",
+    "selection": "Los Angeles Lakers ML",
+    "odds": 1.67,
+    "openOdds": 1.36,
+    "baseProb": 58.8,
     "factors": [],
     "injuries": [],
     "bet": {
@@ -662,8 +634,7 @@
       "side": "home"
     },
     "locked": true,
-    "publishedOdds": 1.58,
-    "live": true,
-    "aiHomeProb": 76.5
+    "publishedOdds": 1.67,
+    "live": true
   }
 ]

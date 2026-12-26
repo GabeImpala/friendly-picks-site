@@ -715,5 +715,20 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "2828c07018dfafbe96aba205809cc7ac|golden|h2h|home|",
+    "date": "2026-12-25",
+    "league": "NFL",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "selection": "Chicago Bears ML",
+    "odds": 1.58,
+    "prob": 69.4,
+    "result": "W",
+    "models": [
+      "rules",
+      "ai"
+    ]
   }
 ]

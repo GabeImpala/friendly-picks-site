@@ -13,22 +13,6 @@
     },
     "odds": 1.61,
     "prob": 53.8,
-    "live": false
-  },
-  {
-    "id": "2828c07018dfafbe96aba205809cc7ac|ai",
-    "eventId": "2828c07018dfafbe96aba205809cc7ac",
-    "league": "NFL",
-    "kickoff": "2026-12-25T18:00:00Z",
-    "home": "Chicago Bears",
-    "away": "Green Bay Packers",
-    "selection": "Chicago Bears ML",
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "odds": 1.58,
-    "prob": 76.5,
     "live": true
   },
   {

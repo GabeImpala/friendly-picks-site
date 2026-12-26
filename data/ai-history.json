@@ -603,5 +603,16 @@
     "odds": 1.51,
     "prob": 76.6,
     "result": "L"
+  },
+  {
+    "id": "2828c07018dfafbe96aba205809cc7ac|ai",
+    "date": "2026-12-25",
+    "league": "NFL",
+    "home": "Chicago Bears",
+    "away": "Green Bay Packers",
+    "selection": "Chicago Bears ML",
+    "odds": 1.58,
+    "prob": 76.5,
+    "result": "W"
   }
 ]
