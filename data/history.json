@@ -5258,6 +5258,17 @@
     "result": "L"
   },
   {
+    "id": "126f27c71e8130ef87de0d137e833d9b|h2h|away|",
+    "date": "2026-12-25",
+    "league": "NFL",
+    "home": "Denver Broncos",
+    "away": "Buffalo Bills",
+    "selection": "Buffalo Bills ML",
+    "odds": 1.61,
+    "prob": 60.9,
+    "result": "W"
+  },
+  {
     "id": "2828c07018dfafbe96aba205809cc7ac|h2h|home|",
     "date": "2026-12-25",
     "league": "NFL",
@@ -5278,5 +5289,16 @@
     "odds": 1.56,
     "prob": 63.2,
     "result": "W"
+  },
+  {
+    "id": "dfd908bad3a3bfcae9e08bf128273b18|h2h|home|",
+    "date": "2026-12-25",
+    "league": "NBA",
+    "home": "Los Angeles Lakers",
+    "away": "Philadelphia 76ers",
+    "selection": "Los Angeles Lakers ML",
+    "odds": 1.67,
+    "prob": 58.8,
+    "result": "L"
   }
 ]

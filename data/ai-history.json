@@ -605,6 +605,17 @@
     "result": "L"
   },
   {
+    "id": "126f27c71e8130ef87de0d137e833d9b|ai",
+    "date": "2026-12-25",
+    "league": "NFL",
+    "home": "Denver Broncos",
+    "away": "Buffalo Bills",
+    "selection": "Buffalo Bills ML",
+    "odds": 1.61,
+    "prob": 53.8,
+    "result": "W"
+  },
+  {
     "id": "2828c07018dfafbe96aba205809cc7ac|ai",
     "date": "2026-12-25",
     "league": "NFL",

@@ -7232,5 +7232,87 @@
     "publishedAt": "2026-12-20T15:15:20.100Z",
     "result": "L",
     "settledAt": "2026-12-21T06:00:32.947Z"
+  },
+  {
+    "day": "2026-12-25",
+    "legs": [
+      {
+        "eventId": "a6555e8b7252dfb32f1817fc8c59ad83",
+        "league": "NBA",
+        "kickoff": "2026-12-25T17:00:00Z",
+        "home": "New York Knicks",
+        "away": "San Antonio Spurs",
+        "market": "Moneyline",
+        "selection": "San Antonio Spurs ML",
+        "odds": 1.53,
+        "prob": 64,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 91,
+        "awayScore": 93,
+        "result": "W"
+      },
+      {
+        "eventId": "2828c07018dfafbe96aba205809cc7ac",
+        "league": "NFL",
+        "kickoff": "2026-12-25T18:00:00Z",
+        "home": "Chicago Bears",
+        "away": "Green Bay Packers",
+        "market": "Moneyline",
+        "selection": "Chicago Bears ML",
+        "odds": 1.58,
+        "prob": 62.3,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 21,
+        "awayScore": 19,
+        "result": "W"
+      },
+      {
+        "eventId": "126f27c71e8130ef87de0d137e833d9b",
+        "league": "NFL",
+        "kickoff": "2026-12-25T21:30:00Z",
+        "home": "Denver Broncos",
+        "away": "Buffalo Bills",
+        "market": "Moneyline",
+        "selection": "Buffalo Bills ML",
+        "odds": 1.57,
+        "prob": 61.5,
+        "bet": {
+          "type": "h2h",
+          "side": "away"
+        },
+        "homeScore": 20,
+        "awayScore": 24,
+        "result": "W"
+      },
+      {
+        "eventId": "dfd908bad3a3bfcae9e08bf128273b18",
+        "league": "NBA",
+        "kickoff": "2026-12-25T22:00:00Z",
+        "home": "Los Angeles Lakers",
+        "away": "Philadelphia 76ers",
+        "market": "Moneyline",
+        "selection": "Los Angeles Lakers ML",
+        "odds": 2,
+        "prob": 48.6,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 104,
+        "awayScore": 126,
+        "result": "L"
+      }
+    ],
+    "odds": 7.590636000000001,
+    "hitChance": 11.92,
+    "publishedAt": "2026-12-25T15:15:26.770Z",
+    "result": "L",
+    "settledAt": "2026-12-26T03:00:32.470Z"
   }
 ]

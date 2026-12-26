@@ -1,32 +1,5 @@
 [
   {
-    "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "league": "NFL",
-    "kickoff": "2026-12-26T01:15:00Z",
-    "venue": "",
-    "home": "Seattle Seahawks",
-    "away": "Los Angeles Rams",
-    "market": "Moneyline",
-    "selection": "Los Angeles Rams ML",
-    "odds": 2.76,
-    "openOdds": 2.7,
-    "baseProb": 36.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "weather": {
-      "tempF": 43,
-      "windMph": 5.4,
-      "precip": "None",
-      "roof": "open"
-    },
-    "aiHomeProb": 63.3
-  },
-  {
     "id": "ca8982dccb6c3ae01525800317287f02",
     "league": "NFL",
     "kickoff": "2026-12-26T21:30:00Z",
@@ -324,27 +297,6 @@
     "aiHomeProb": 29.8
   },
   {
-    "id": "2b7218aa25cf98318a40e6f2469a5c5d",
-    "league": "NBA",
-    "kickoff": "2026-12-26T01:00:00Z",
-    "venue": "",
-    "home": "Minnesota Timberwolves",
-    "away": "Oklahoma City Thunder",
-    "market": "Spread",
-    "selection": "Minnesota Timberwolves -4.5",
-    "odds": 1.98,
-    "openOdds": 1.95,
-    "baseProb": 49.9,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": -4.5
-    }
-  },
-  {
     "id": "85a2379bc49135f2759709e55af0c4c6",
     "league": "NBA",
     "kickoff": "2026-12-26T03:30:00Z",
@@ -591,50 +543,5 @@
       "side": "away",
       "line": -1.5
     }
-  },
-  {
-    "id": "126f27c71e8130ef87de0d137e833d9b",
-    "league": "NFL",
-    "kickoff": "2026-12-25T21:30:00Z",
-    "venue": "",
-    "home": "Denver Broncos",
-    "away": "Buffalo Bills",
-    "market": "Moneyline",
-    "selection": "Buffalo Bills ML",
-    "odds": 1.61,
-    "openOdds": 1.61,
-    "baseProb": 60.9,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.61,
-    "live": true,
-    "aiHomeProb": 46.2
-  },
-  {
-    "id": "dfd908bad3a3bfcae9e08bf128273b18",
-    "league": "NBA",
-    "kickoff": "2026-12-25T22:00:00Z",
-    "venue": "",
-    "home": "Los Angeles Lakers",
-    "away": "Philadelphia 76ers",
-    "market": "Moneyline",
-    "selection": "Los Angeles Lakers ML",
-    "odds": 1.67,
-    "openOdds": 1.36,
-    "baseProb": 58.8,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    },
-    "locked": true,
-    "publishedOdds": 1.67,
-    "live": true
   }
 ]
