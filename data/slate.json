@@ -297,26 +297,6 @@
     "aiHomeProb": 29.8
   },
   {
-    "id": "85a2379bc49135f2759709e55af0c4c6",
-    "league": "NBA",
-    "kickoff": "2026-12-26T03:30:00Z",
-    "venue": "",
-    "home": "Golden State Warriors",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Golden State Warriors ML",
-    "odds": 2.7,
-    "openOdds": 1.98,
-    "baseProb": 36.4,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "a8e5bf71e712f21d9f3973c9c69023aa",
     "league": "NHL",
     "kickoff": "2026-12-26T23:00:00Z",
