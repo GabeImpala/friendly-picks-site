@@ -7314,5 +7314,87 @@
     "publishedAt": "2026-12-25T15:15:26.770Z",
     "result": "L",
     "settledAt": "2026-12-26T03:00:32.470Z"
+  },
+  {
+    "day": "2026-12-26",
+    "legs": [
+      {
+        "eventId": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+        "league": "NHL",
+        "kickoff": "2026-12-27T01:00:00Z",
+        "home": "Washington Capitals",
+        "away": "Columbus Blue Jackets",
+        "market": "Moneyline",
+        "selection": "Washington Capitals ML",
+        "odds": 1.52,
+        "prob": 63.7,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 6,
+        "awayScore": 4,
+        "result": "W"
+      },
+      {
+        "eventId": "9128196a21d38371bc9caae9e2b5c446",
+        "league": "NHL",
+        "kickoff": "2026-12-27T00:00:00Z",
+        "home": "Montréal Canadiens",
+        "away": "Toronto Maple Leafs",
+        "market": "Moneyline",
+        "selection": "Montréal Canadiens ML",
+        "odds": 1.61,
+        "prob": 62,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 3,
+        "awayScore": 2,
+        "result": "W"
+      },
+      {
+        "eventId": "20565efdaf22f0c9642cd9ff2475a188",
+        "league": "NHL",
+        "kickoff": "2026-12-27T03:00:00Z",
+        "home": "Calgary Flames",
+        "away": "Vancouver Canucks",
+        "market": "Moneyline",
+        "selection": "Calgary Flames ML",
+        "odds": 1.62,
+        "prob": 61,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 2,
+        "awayScore": 1,
+        "result": "W"
+      },
+      {
+        "eventId": "c93e7c4124dedbbbdae8c014f49b46ce",
+        "league": "NBA",
+        "kickoff": "2026-12-27T01:10:00Z",
+        "home": "Dallas Mavericks",
+        "away": "Phoenix Suns",
+        "market": "Moneyline",
+        "selection": "Dallas Mavericks ML",
+        "odds": 1.69,
+        "prob": 58,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 117,
+        "awayScore": 109,
+        "result": "W"
+      }
+    ],
+    "odds": 6.69994416,
+    "hitChance": 13.97,
+    "publishedAt": "2026-12-26T15:15:24.308Z",
+    "result": "W",
+    "settledAt": "2026-12-27T06:00:30.527Z"
   }
 ]
