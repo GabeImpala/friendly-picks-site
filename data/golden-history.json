@@ -744,5 +744,20 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "0f23afce92c2f0af28973c0a7533763e|golden|h2h|home|",
+    "date": "2026-12-27",
+    "league": "NFL",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "selection": "Baltimore Ravens ML",
+    "odds": 1.67,
+    "prob": 63.2,
+    "result": "W",
+    "models": [
+      "rules",
+      "ai"
+    ]
   }
 ]

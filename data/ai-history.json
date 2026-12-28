@@ -625,5 +625,16 @@
     "odds": 1.58,
     "prob": 76.5,
     "result": "W"
+  },
+  {
+    "id": "0f23afce92c2f0af28973c0a7533763e|ai",
+    "date": "2026-12-27",
+    "league": "NFL",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "selection": "Baltimore Ravens ML",
+    "odds": 1.64,
+    "prob": 67.2,
+    "result": "W"
   }
 ]
