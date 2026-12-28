@@ -7396,5 +7396,88 @@
     "publishedAt": "2026-12-26T15:15:24.308Z",
     "result": "W",
     "settledAt": "2026-12-27T06:00:30.527Z"
+  },
+  {
+    "day": "2026-12-27",
+    "legs": [
+      {
+        "eventId": "903eac20c92f817eacf35a864df3740e",
+        "league": "NHL",
+        "kickoff": "2026-12-28T01:10:00Z",
+        "home": "Anaheim Ducks",
+        "away": "Colorado Avalanche",
+        "market": "Spread",
+        "selection": "Anaheim Ducks +1.5",
+        "odds": 1.65,
+        "prob": 59.5,
+        "bet": {
+          "type": "spread",
+          "side": "home",
+          "line": 1.5
+        },
+        "homeScore": 4,
+        "awayScore": 3,
+        "result": "W"
+      },
+      {
+        "eventId": "0f23afce92c2f0af28973c0a7533763e",
+        "league": "NFL",
+        "kickoff": "2026-12-27T18:00:00Z",
+        "home": "Baltimore Ravens",
+        "away": "Cleveland Browns",
+        "market": "Moneyline",
+        "selection": "Baltimore Ravens ML",
+        "odds": 1.67,
+        "prob": 59.2,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 23,
+        "awayScore": 20,
+        "result": "W"
+      },
+      {
+        "eventId": "29425f5c68826d615277cf9be2b82e00",
+        "league": "NFL",
+        "kickoff": "2026-12-27T21:05:00Z",
+        "home": "Las Vegas Raiders",
+        "away": "Tennessee Titans",
+        "market": "Moneyline",
+        "selection": "Las Vegas Raiders ML",
+        "odds": 1.65,
+        "prob": 58.8,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 16,
+        "awayScore": 10,
+        "result": "W"
+      },
+      {
+        "eventId": "669a7b568c2a64f9a136dadb0eda1da8",
+        "league": "NFL",
+        "kickoff": "2026-12-27T18:00:00Z",
+        "home": "New York Jets",
+        "away": "New England Patriots",
+        "market": "Moneyline",
+        "selection": "New York Jets ML",
+        "odds": 1.78,
+        "prob": 55.7,
+        "bet": {
+          "type": "h2h",
+          "side": "home"
+        },
+        "homeScore": 34,
+        "awayScore": 0,
+        "result": "W"
+      }
+    ],
+    "odds": 8.092903499999998,
+    "hitChance": 11.54,
+    "publishedAt": "2026-12-27T15:15:25.285Z",
+    "result": "W",
+    "settledAt": "2026-12-28T06:00:32.426Z"
   }
 ]

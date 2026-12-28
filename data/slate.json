@@ -25,28 +25,5 @@
       "roof": "dome"
     },
     "aiHomeProb": 49.1
-  },
-  {
-    "id": "903eac20c92f817eacf35a864df3740e",
-    "league": "NHL",
-    "kickoff": "2026-12-28T01:10:00Z",
-    "venue": "",
-    "home": "Anaheim Ducks",
-    "away": "Colorado Avalanche",
-    "market": "Spread",
-    "selection": "Anaheim Ducks +1.5",
-    "odds": 1.65,
-    "openOdds": 1.65,
-    "baseProb": 59.5,
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "spread",
-      "side": "home",
-      "line": 1.5
-    },
-    "locked": true,
-    "publishedOdds": 1.65,
-    "live": true
   }
 ]
