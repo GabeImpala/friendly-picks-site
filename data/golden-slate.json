@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "1aeb9d5e195d1cea9881837f6ec2f450|golden|h2h|home|",
+    "day": "2026-12-29",
+    "league": "NHL",
+    "kickoff": "2026-12-30T00:10:00Z",
+    "home": "New York Rangers",
+    "away": "Detroit Red Wings",
+    "market": "Moneyline",
+    "selection": "New York Rangers ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.67,
+    "prob": 58.2,
+    "ev": -0.028,
+    "edge": -1.7,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
