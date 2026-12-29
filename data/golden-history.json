@@ -759,5 +759,19 @@
       "rules",
       "ai"
     ]
+  },
+  {
+    "id": "48793bcb274ba526dc7fcec8f236566c|golden|h2h|home|",
+    "date": "2026-12-28",
+    "league": "NHL",
+    "home": "Washington Capitals",
+    "away": "Edmonton Oilers",
+    "selection": "Washington Capitals ML",
+    "odds": 1.65,
+    "prob": 59.8,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]
