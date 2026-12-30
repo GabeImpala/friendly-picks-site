@@ -773,5 +773,19 @@
     "models": [
       "rules"
     ]
+  },
+  {
+    "id": "1aeb9d5e195d1cea9881837f6ec2f450|golden|h2h|home|",
+    "date": "2026-12-29",
+    "league": "NHL",
+    "home": "New York Rangers",
+    "away": "Detroit Red Wings",
+    "selection": "New York Rangers ML",
+    "odds": 1.67,
+    "prob": 58.2,
+    "result": "W",
+    "models": [
+      "rules"
+    ]
   }
 ]
