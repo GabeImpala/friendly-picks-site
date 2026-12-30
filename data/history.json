@@ -5388,5 +5388,27 @@
     "odds": 1.68,
     "prob": 58.5,
     "result": "W"
+  },
+  {
+    "id": "7403b7533f0b37572dcc9e58e54b7bff|h2h|home|",
+    "date": "2026-12-29",
+    "league": "NHL",
+    "home": "Tampa Bay Lightning",
+    "away": "Nashville Predators",
+    "selection": "Tampa Bay Lightning ML",
+    "odds": 1.63,
+    "prob": 60.7,
+    "result": "L"
+  },
+  {
+    "id": "0fbfb5212bfa372cab98c23f8177d015|h2h|away|",
+    "date": "2026-12-29",
+    "league": "NBA",
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "selection": "San Antonio Spurs ML",
+    "odds": 1.61,
+    "prob": 61,
+    "result": "W"
   }
 ]
