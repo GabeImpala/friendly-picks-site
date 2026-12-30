@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "3a1916abebfd93832e2e4509c09135a8|golden|h2h|away|",
+    "day": "2026-12-30",
+    "league": "NBA",
+    "kickoff": "2026-12-31T02:10:00Z",
+    "home": "Utah Jazz",
+    "away": "New York Knicks",
+    "market": "Moneyline",
+    "selection": "New York Knicks ML",
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "odds": 1.53,
+    "prob": 64.5,
+    "ev": -0.013,
+    "edge": -0.9,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
