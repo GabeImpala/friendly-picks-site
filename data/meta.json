@@ -1,13 +1,16 @@
 {
-  "updatedAt": "2026-12-31T12:00:07.967Z",
+  "updatedAt": "2026-12-31T15:15:21.294Z",
   "modelVersion": "heuristic-v0",
   "timezone": "America/Chicago",
-  "fullRunAt": "2026-12-30T15:15:28.068Z",
+  "fullRunAt": "2026-12-31T15:15:21.294Z",
   "notice": "Experimental model. The factor weights are simple rules that have not been tested against past results.",
-  "creditsRemaining": 35,
+  "creditsRemaining": 29,
   "info": [
     "This run could spend up to 10 credits (10 left this cycle).",
-    "Settle-only run: skipped fetching new odds.",
-    "Used 0 credits this run."
+    "NFL: kept the previous picks this run to stay within the credit budget.",
+    "LA LIGA: no games in the next 36 hours, no credits used.",
+    "SERIE A: no games in the next 36 hours, no credits used.",
+    "Golden Pick: none today. no model produced a bet to choose from.",
+    "Used 6 credits this run."
   ]
 }
