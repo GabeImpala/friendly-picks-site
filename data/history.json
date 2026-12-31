@@ -5421,5 +5421,27 @@
     "odds": 1.77,
     "prob": 55.7,
     "result": "W"
+  },
+  {
+    "id": "07ccd6d514e65a8a31a3dd41323b6560|spread|away|1.5",
+    "date": "2026-12-30",
+    "league": "NHL",
+    "home": "Florida Panthers",
+    "away": "Buffalo Sabres",
+    "selection": "Buffalo Sabres +1.5",
+    "odds": 1.62,
+    "prob": 60.5,
+    "result": "W"
+  },
+  {
+    "id": "3a1916abebfd93832e2e4509c09135a8|h2h|away|",
+    "date": "2026-12-30",
+    "league": "NBA",
+    "home": "Utah Jazz",
+    "away": "New York Knicks",
+    "selection": "New York Knicks ML",
+    "odds": 1.53,
+    "prob": 64.5,
+    "result": "W"
   }
 ]
