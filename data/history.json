@@ -5410,5 +5410,16 @@
     "odds": 1.61,
     "prob": 61,
     "result": "W"
+  },
+  {
+    "id": "82accebb69088402498766087ab25628|h2h|away|",
+    "date": "2026-12-30",
+    "league": "NHL",
+    "home": "New York Islanders",
+    "away": "Washington Capitals",
+    "selection": "Washington Capitals ML",
+    "odds": 1.77,
+    "prob": 55.7,
+    "result": "W"
   }
 ]

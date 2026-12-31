@@ -149,28 +149,6 @@
     }
   },
   {
-    "id": "82accebb69088402498766087ab25628",
-    "league": "NHL",
-    "kickoff": "2026-12-30T21:10:00Z",
-    "venue": "",
-    "home": "New York Islanders",
-    "away": "Washington Capitals",
-    "market": "Moneyline",
-    "selection": "Washington Capitals ML",
-    "odds": 1.72,
-    "openOdds": 1.77,
-    "baseProb": 56.6,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "away"
-    },
-    "locked": true,
-    "publishedOdds": 1.77
-  },
-  {
     "id": "07ccd6d514e65a8a31a3dd41323b6560",
     "league": "NHL",
     "kickoff": "2026-12-31T00:10:00Z",
