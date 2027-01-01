@@ -27,46 +27,6 @@
     }
   },
   {
-    "id": "ca33b55d99e905c3ed048ef900ce25c4",
-    "league": "NBA",
-    "kickoff": "2026-12-31T21:10:00Z",
-    "venue": "",
-    "home": "Minnesota Timberwolves",
-    "away": "Denver Nuggets",
-    "market": "Moneyline",
-    "selection": "Minnesota Timberwolves ML",
-    "odds": 2.14,
-    "openOdds": 2.14,
-    "baseProb": 45.8,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "b7ccf8b2dade04b0ca055b43a1591b9b",
-    "league": "NBA",
-    "kickoff": "2026-12-31T23:10:00Z",
-    "venue": "",
-    "home": "Sacramento Kings",
-    "away": "Brooklyn Nets",
-    "market": "Moneyline",
-    "selection": "Sacramento Kings ML",
-    "odds": 2.71,
-    "openOdds": 2.71,
-    "baseProb": 36.2,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
     "id": "676fea61db81a60da331758e3f6c434b",
     "league": "NBA",
     "kickoff": "2027-01-01T01:10:00Z",
@@ -119,26 +79,6 @@
     "odds": 2.23,
     "openOdds": 2.23,
     "baseProb": 45,
-    "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
-    "factors": [],
-    "injuries": [],
-    "bet": {
-      "type": "h2h",
-      "side": "home"
-    }
-  },
-  {
-    "id": "91d9b5450820012394d4b3a0bd87590e",
-    "league": "NHL",
-    "kickoff": "2026-12-31T23:10:00Z",
-    "venue": "",
-    "home": "Utah Mammoth",
-    "away": "Colorado Avalanche",
-    "market": "Moneyline",
-    "selection": "Utah Mammoth ML",
-    "odds": 2.12,
-    "openOdds": 2.12,
-    "baseProb": 46.1,
     "baselineNote": "Consensus of 9 sportsbooks with the margin removed. The odds shown are the best price found.",
     "factors": [],
     "injuries": [],
