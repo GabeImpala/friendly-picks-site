@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "08abdb683fcb6d77f66baed136f47283|ai",
+    "eventId": "08abdb683fcb6d77f66baed136f47283",
+    "league": "NFL",
+    "kickoff": "2027-01-03T21:06:00Z",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "selection": "Las Vegas Raiders ML",
+    "bet": {
+      "type": "h2h",
+      "side": "away"
+    },
+    "odds": 1.46,
+    "prob": 56.1,
+    "live": false
+  },
+  {
+    "id": "12089441cea51add4694cdde98b4a5b7|ai",
+    "eventId": "12089441cea51add4694cdde98b4a5b7",
+    "league": "NFL",
+    "kickoff": "2027-01-03T21:26:00Z",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "selection": "Chicago Bears ML",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.43,
+    "prob": 70.3,
+    "live": false
+  }
+]

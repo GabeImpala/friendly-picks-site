@@ -1,4 +1,17 @@
 {
   "day": "2027-01-01",
-  "posts": []
+  "posts": [
+    {
+      "id": "learn",
+      "key": "edu-2027-01-01",
+      "file": "2027-01-01-learn-sample-1.png",
+      "files": [
+        "2027-01-01-learn-sample-1.png",
+        "2027-01-01-learn-sample-2.png",
+        "2027-01-01-learn-sample-3.png",
+        "2027-01-01-learn-sample-4.png"
+      ],
+      "caption": "Learn: Small samples lie\n10 picks tell you almost nothing.\n\nLuck dominates short runs.\nPicks that win 60% will still win 4 or fewer out of 10 about 17% of the time.\nOut of 20 picks, 9 or fewer wins still happens about 13% of the time.\n\nWhat to look at instead.\nHundreds of picks, not dozens.\nActual win rate versus the chance we said.\nROI, not just the record.\n\nThat is why the site shows what the model said next to the actual win rate.\n\nFor entertainment only. Not betting advice, no pick is guaranteed. 21+. Problem gambling? 1-800-GAMBLER.\n\nfriendlypicks.net\n\n#sportsanalytics #dailypicks #friendlypicks"
+    }
+  ]
 }

@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2027-01-01T12:21:21.510Z",
+  "updatedAt": "2027-01-01T15:15:20.901Z",
   "modelVersion": "heuristic-v0",
   "timezone": "America/Chicago",
-  "fullRunAt": "2026-12-31T15:15:21.294Z",
+  "fullRunAt": "2027-01-01T15:15:20.901Z",
   "notice": "Experimental model. The factor weights are simple rules that have not been tested against past results.",
+  "creditsRemaining": 487,
   "info": [
     "This run could spend up to 22 credits (475 left this cycle).",
-    "Settle-only run: skipped fetching new odds.",
-    "Used 0 credits this run."
+    "Golden Pick: none today. 12 bets from the models, but none for a game still ahead today.",
+    "Used 13 credits this run."
   ]
 }
