@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "548e3a827dcbe0ca258fc8b87c6cf651|golden|h2h|home|",
+    "day": "2027-01-02",
+    "league": "SERIE A",
+    "kickoff": "2027-01-02T17:00:00Z",
+    "home": "AS Roma",
+    "away": "Frosinone",
+    "market": "Match result",
+    "selection": "AS Roma to win",
+    "bet": {
+      "type": "h2h",
+      "side": "home"
+    },
+    "odds": 1.46,
+    "prob": 67.9,
+    "ev": -0.009,
+    "edge": -0.6,
+    "stakePct": 0,
+    "models": [
+      "rules"
+    ],
+    "live": false
+  }
+]
